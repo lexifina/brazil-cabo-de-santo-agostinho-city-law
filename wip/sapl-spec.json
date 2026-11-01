@@ -1,0 +1,17 @@
+{
+ "folder": "brazil-cabo-de-santo-agostinho-city-law",
+ "host": "sapl.cabodesantoagostinho.pe.leg.br",
+ "city": "Cabo de Santo Agostinho",
+ "uf": "PE",
+ "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+ "slug": "brazil-cabo-de-santo-agostinho-city",
+ "tz": "America/Recife",
+ "email_domain": "cabodesantoagostinho.pe.leg.br",
+ "laws": true,
+ "norma": 540,
+ "ta": 543,
+ "lom_date": "1990-04-03",
+ "lom_year": 1990,
+ "lom_label": "Lei Orgânica do Município de Cabo de Santo Agostinho, de 3 de abril de 1990",
+ "lom_title": "Lei Orgânica do Município de Cabo de Santo Agostinho"
+}
