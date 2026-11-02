@@ -2,7 +2,7 @@
  "check": {
   "acts": 1,
   "backwards": 0,
-  "corpus_sha256": "5530c3fb978a86005acc53a21ade3304150bcb2044606d76319c25bfe06ab4d6",
+  "corpus_sha256": "2630c16311a0a37f0f55ab9fcc41cd8903c2647f2831e01c9106479b634f911d",
   "future_dated": 0,
   "merges": 0,
   "mismatches": 0,
