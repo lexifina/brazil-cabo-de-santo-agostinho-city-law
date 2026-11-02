@@ -1,0 +1,203 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "3 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-04109": {
+   "label": "Lei nº 4.109, de 1 de dezembro de 2025",
+   "title": "Dispõe sobre a implantação de faixa de retenção e recuo exclusiva para motocicletas nos semáforos do Município do Cabo de Santo Agostinho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-12-01",
+   "published": "2026-04-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2701",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04092": {
+   "label": "Lei nº 4.092, de 28 de outubro de 2025",
+   "title": "Ementa: Institui a criação da Medalha Ecológica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2025-10-28",
+   "published": "2026-04-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2652",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-04088": {
+   "label": "Lei nº 4.088, de 22 de outubro de 2025",
+   "title": "Ementa: Declara a Literatura de cordel como Patrimônio Cultural Imaterial do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2025-10-22",
+   "published": "2026-04-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2654",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-04109",
+   "short": "Lei 4109/2025",
+   "title": "Lei nº 4.109, de 1 de dezembro de 2025",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2701",
+   "first_law": "lei-2025-04109",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2025/2701/lei_4109_2025.pdf",
+     "sha256": "c719cc8b88a2aec1155e87d0c3b378b9a1c5c2ee4d47d423e3857829577722ed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.109, DE 1º DE DEZEMBRO DE 2025 Ementa: Dispõe sobre a implantação de faixa de retenção e recuo exclusiva para motocicletas nos semáforos do Município do Cabo de Santo Agostinho e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Ficam instituídas faixas de retenção e recuo, exclusivas para motocicletas, motonetas e ciclomotores, nas vias públicas do Município do Cabo de Santo Agostinho equipadas com semáforos, especialmente naquelas de grande fluxo de trânsito.\nParágrafo único. A sinalização das faixas de que trata o caput será realizada conforme normas fixadas pela Resolução nº 550, de 17 de setembro de 2015, do Conselho Nacional de Trânsito - CONTRAN, ANEXO I, que define \"Área de Espera\" como o espaço delimitado por 2 (duas) linhas de retenção, destinado exclusivamente à espera de veículos de duas rodas motorizados, junto à aproximação semafórica, imediatamente à frente da linha de retenção dos demais veículos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A implantação das faixas deverá observar critérios técnicos e estatísticos de segurança viária, levando em conta o volume de tráfego, a frequência de acidentes e a viabilidade de intervenção urbanística.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Caberá ao Poder Executivo adotar as medidas necessárias à regulamentação e eventual implementação desta Lei, observadas as competências técnicas e orçamentárias pertinentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta Lei entrará em vigor na data de sua publicação.\nCabo de Santo Agostinho, 1º de dezembro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.109, de 1 de dezembro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04092",
+   "short": "Lei 4092/2025",
+   "title": "Lei nº 4.092, de 28 de outubro de 2025",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2652",
+   "first_law": "lei-2025-04092",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2025/2652/lei_4.092.pdf",
+     "sha256": "2b7d31f374f35ee05eb9233b93132f3e9a231564c18628415d9e8ea0b6b0b392",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.092, DE 28 DE OUTUBRO DE 2025 Ementa:\nInstitui a criação da Medalha Ecológica, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito municipal a Medalha Ecológica, destinada a agraciar pessoas, entidades, instituições e empresas que tenham prestado serviços relevantes a ecologia e ao meio ambiente no município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A medalha será concedida anualmente, sempre no dia 05 de junho, por ocasião do Dia Nacional do Meio Ambiente, em sessão solene na Câmara Municipal do Cabo de Santo Agostinho ou em outro local, desde que seja em uma área pública.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A escolha da pessoa, entidade, instituição ou empresa agraciada pela Medalha Ecológica será feita pelo Conselho Municipal de Meio Ambiente, entre pessoas que busquem trabalho de preservação do meio ambiente.\nParágrafo único. Os critérios para escolha da pessoa, entidade, instituição ou empresa a serem agraciados serão definidos pelo Conselho Municipal de Meio Ambiente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Poder Executivo Municipal fica autorizado a abrir concurso público para escolher a arte, bem como providenciar a confecção da Medalha Ecológica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 28 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.092, de 28 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-04088",
+   "short": "Lei 4088/2025",
+   "title": "Lei nº 4.088, de 22 de outubro de 2025",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2654",
+   "first_law": "lei-2025-04088",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-04-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2025/2654/lei_4.088.pdf",
+     "sha256": "bf2470262a1e200b4eca69ed824d80ded727de58c9db38e63b4cc1dc78d295ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.088, DE 22 DE OUTUBRO DE 2025 Ementa: Declara a Literatura de cordel como Patrimônio Cultural Imaterial do Cabo de Santo Agostinho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica a Literatura de Cordel declarada Patrimônio Cultural Imaterial do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 22 de outubro de 2025\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.088, de 22 de outubro de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

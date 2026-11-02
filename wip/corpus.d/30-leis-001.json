@@ -1,0 +1,1353 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "23 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2026-04254": {
+   "label": "Lei nº 4.254, de 14 de julho de 2026",
+   "title": "iretrizes para a implantação da iniciativa cultura \"Luz do Cabo\", cinema em praças públicas, no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-14",
+   "published": "2026-07-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3978",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04253": {
+   "label": "Lei nº 4.253, de 14 de julho de 2026",
+   "title": "Institui no âmbito da rede pública municipal de ensino a Semana da História Cabense, denominada: \"Revisitando o Cabo - 5 Séculos de História em Uma Semana\".",
+   "kind": "law",
+   "enacted": "2026-07-14",
+   "published": "2026-07-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3998",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04252": {
+   "label": "Lei nº 4.252, de 14 de julho de 2026",
+   "title": "Institui a Política Municipal de Divulgação de Informações de Serviços Públicos por Bairro no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-14",
+   "published": "2026-07-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3999",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04251": {
+   "label": "Lei nº 4.251, de 14 de julho de 2026",
+   "title": "Institui a Política Municipal de Educação Sexual nas escolas da rede pública de ensino do Município do Cabo de Santo Agostinho, e dá outras providências",
+   "kind": "law",
+   "enacted": "2026-07-14",
+   "published": "2026-07-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4001",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04250": {
+   "label": "Lei nº 4.250, de 14 de julho de 2026",
+   "title": "Dispõe sobre a concessão de prioridade na matrícula e na escolha de unidade escolar para filhos de mães atípicas na rede pública Municipal de Ensino do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-07-14",
+   "published": "2026-07-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4002",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04227": {
+   "label": "Lei nº 4.227, de 20 de maio de 2026",
+   "title": "Dá nome ao Centro Educacional Materno Infantil - CMEI, localizado na rua Vicente Yañez Pinzón, ao lado da Escola Maria José Paiva, de Centro Educacional Professora Célia Larena Brandão.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": "2026-05-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3831",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04226": {
+   "label": "Lei nº 4.226, de 20 de maio de 2026",
+   "title": "Institui a Política Municipal de Prevenção e Redução de Riscos (PMPRR), com foco na mitigação de deslizamentos de barreiras e desastres associados a eventos climáticos extremos, no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": "2026-05-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3830",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04225": {
+   "label": "Lei nº 4.225, de 20 de maio de 2026",
+   "title": "Institui o Programa do Cardápio Municipal Sustentável no âmbito da administração pública municipal com vistas a programação de uma alimentação saudável, sustentável e socialmente responsável.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": "2026-05-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3829",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04224": {
+   "label": "Lei nº 4.224, de 20 de maio de 2026",
+   "title": "Dispõe sobre a instalação da bandeira do Município do Cabo de Santo Agostinho na entrada principal da cidade, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-20",
+   "published": "2026-05-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3828",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04217": {
+   "label": "Lei nº 4.217, de 7 de maio de 2026",
+   "title": "Institui o Programa Municipal de Apoio e Assistência Psicológica para Mulheres Diagnosticadas com Câncer no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-05-07",
+   "published": "2026-07-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3967",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04198": {
+   "label": "Lei nº 4.198, de 19 de março de 2026",
+   "title": "Denomina Praça Linaldo Jorge da Silva (Paulo da Barraca), a praça localizada na avenida Conde da Boa Vista, em Pontezinha.",
+   "kind": "law",
+   "enacted": "2026-03-19",
+   "published": "2026-07-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3966",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04187": {
+   "label": "Lei nº 4.187, de 18 de março de 2026",
+   "title": "Dá o nome de Posto Maria de Lourdes Araújo Chateaubriand, ao Posto de Enseada dos Corais, localizado na avenida Jornalista Egnaldo Luiz de Souza Júnior, em Enseada dos Corais, neste Município.",
+   "kind": "law",
+   "enacted": "2026-03-18",
+   "published": "2026-03-24",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3091",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04186": {
+   "label": "Lei nº 4.186, de 18 de março de 2026",
+   "title": "Institui a Política Municipal de Proteção à Criança com Desenvolvimento Neuro Atípico e de Apoio a seus Familiares no município do Cabo de Santo Agostinho/PE, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2026-03-18",
+   "published": "2026-03-24",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3086",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04182": {
+   "label": "Lei nº 4.182, de 5 de março de 2026",
+   "title": "INSTITUI O PROGRAMA \"A SAÚDE COMEÇA PELA BOCA\" PARA A REDE MUNICIPAL DE ENSINO DO CABO DE SANTO AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2999",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04181": {
+   "label": "Lei nº 4.181, de 5 de março de 2026",
+   "title": "DÁ NOME A ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL I PROFESSORA ALZIRA SENA, A SER CONSTRUÍDA NA VILA CLAUDETE, BAIRRO GARAPU",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2991",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04179": {
+   "label": "Lei nº 4.179, de 5 de março de 2026",
+   "title": "DÁ NOME A RUA EM GARAPU, ATUALMENTE CONHECIDA COM RUA CENTO E SESSENTA E TRÊS, PASSANDO A SE CHAMAR DE RUA AYRTON GONÇALVES CARDOSO DOS SANTOS, LOCALIZADA NO BAIRRO DE GARAPU, NESTE MUNICÍPIO",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2988",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04178": {
+   "label": "Lei nº 4.178, de 5 de março de 2026",
+   "title": "INSTITUI A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE OS RISCOS DA EXPOSIÇÃO INFANTIL NA INTERNET, E CRIA A CAMPANHA PERMANENTE DE PROTEÇÃO DIGITAL DA INFÂNCIA NO ÂMBITO DE MUNICÍPIO DO CABO DE SANTO AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2997",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04176": {
+   "label": "Lei nº 4.176, de 5 de março de 2026",
+   "title": "DÁ O NOME DE RUA CHUVA DE OURO, A RUA CONHECIDA COMO RUA 01, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2996",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04175": {
+   "label": "Lei nº 4.175, de 5 de março de 2026",
+   "title": "DÁ O NOME DE RUA FRUTA DA CONDESSA, A RUA CONHECIDA COMO RUA 02, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-05",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2992",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04173": {
+   "label": "Lei nº 4.173, de 4 de março de 2026",
+   "title": "DÁ O NOME DE RUA JABOTICABEIRA, A RUA CONHECIDA COMO RUA 03, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2994",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04172": {
+   "label": "Lei nº 4.172, de 4 de março de 2026",
+   "title": "DÁ O NOME DE RUA PAU D\"ALHO, A RUA CONHECIDA COMO RUA 04, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2998",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04166": {
+   "label": "Lei nº 4.166, de 4 de março de 2026",
+   "title": "DECLARA DE UTILIDADE PÚBLICA O ENCONTRO DE FORROZEIROS DO CABO DE SANTO AGOSTINHO, COM SEDE NO MUNICÍPIO DO CABO DE SANTO AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2993",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2026-04165": {
+   "label": "Lei nº 4.165, de 4 de março de 2026",
+   "title": "ALTERA O ART. 1º DA LEI Nº 4.059, DE 17 DE SETEMBRO DE 2025, QUE DENOMINA PRAÇA LOCALIZADA NA AVENIDA BOM CONSELHO, NO MUNICÍPIO DO CABO DE SANTO AGOSTINHO",
+   "kind": "law",
+   "enacted": "2026-03-04",
+   "published": "2026-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2990",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2026-04254",
+   "short": "Lei 4254/2026",
+   "title": "Lei nº 4.254, de 14 de julho de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3978",
+   "first_law": "lei-2026-04254",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3978/lei-4254-julho-2026.pdf",
+     "sha256": "712458f958bc05f7e72dd621dcda77ab99878ac072f57127951f84204e7de9ec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.254, DE 14 DE JULHO DE 2026 Ementa Institui diretrizes para a implantação da iniciativa cultura \"Luz do Cabo\", cinema em praças públicas, no município do Cabo de Santo Agostinho, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei institui diretrizes para a implantação da iniciativa cultural \"Luz do Cabo: cinema em praças públicas do município do Cabo de Santo Agostinho\", com o objetivo de ampliar o acesso da população a atividades culturais, educativas e de lazer.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A implantação de cinemas em praças públicas observará, sempre que possível, as seguintes diretrizes:\nI - promoção do acesso democrático ao cinema e à produção audiovisual;\nII - estímulo à formação cultural, artística e educativa da população;\nIII - valorização da cultura local e regional, com incentivo à exibição de produções audiovisuais pernambucanas e brasileiras;\nIV - utilização de equipamentos e estruturas adequadas para projeção audiovisual em espaços públicos;\nV - promoção de sessões gratuitas voltadas à comunidade;\nVI - incentivo à realização de atividades culturais complementares, com debates, oficinas e mostras temáticas; e\nVII - priorização de espaços públicos que permitam acesso amplo e seguro à população.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para a implementação das diretrizes previstas nesta Lei, o Poder Executivo poderá:\nI - promover parcerias com instituições culturais, educacionais e organizações da sociedade civil:\nII - firmar cooperação com instituições de ensino, produtoras audiovisuais e entidades culturais;\nIII - celebrar parcerias com a iniciativa privada, observado o disposto na legislação vigente; e\nIV - promover programas e eventos culturais voltados à difusão do cinema e do audiovisual em espaços públicos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações decorrentes desta Lei poderão integrar políticas públicas municipais relacionadas a cultura, educação, lazer e inclusão social.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A implementação das ações previstas nesta Lei observará a disponibilidade orçamentária e financeira do Município.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá regulamentar esta Lei no que couber.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de julho de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.254, de 14 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04253",
+   "short": "Lei 4253/2026",
+   "title": "Lei nº 4.253, de 14 de julho de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3998",
+   "first_law": "lei-2026-04253",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3998/lei-4253-julho-2026.pdf",
+     "sha256": "eebd58ba0eb83f5921f1ea6e0e79b42de7be1fc082c30d5baa24a8cbe7c93eab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.253, DE 14 DE JULHO DE 2026 Ementa Institui no âmbito da rede pública municipal de ensino a Semana da História Cabense, denominada: \"Revisitando o Cabo - 5 Séculos de História em Uma Semana\".\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no âmbito da rede pública municipal de ensino a Semana de História Cabense com a denominação:\nRevisitando o Cabo - 5 Séculos de História em uma Semana, com o objetivo de difundir e estimular a memória cultural e pretérita do Município.\nParágrafo único. A iniciativa contempla preferencialmente os alunos do 9º ano do ensino fundamental, sem prejuízo de ser ampliado aos estudantes dos anos anteriores.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A mencionada data será comemorada na terceira semana do mês de março, em alusão ao início da Insurreição Pernambucana, ocorrida também em terras do Município.\n§1º É parte integrante desta Lei o anexo único.\n§2º Na referida semana, deverão ser proporcionados aos alunos concluintes do ensino fundamental visitas aos locais que compõem o patrimônio do Município, os quais contribuíram para seu processo e evolução ao longo da colonização, do Império e da República, a exemplo dos constantes no anexo.\n§3º Poderão ser promovidas palestras, audiências públicas, congressos e quaisquer outras atividades educativas e culturais com a participação de alunos, pais, professores e a população em geral, buscando preservar e promover a história do Cabo de Santo Agostinho.\n§4º As visitas contarão como atividades extracurriculares, visando o desenvolvimento pessoal e profissional dos estudantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Compete à Secretaria Municipal de Cultura, à Secretaria Municipal de Educação e ao Conselho Municipal de Educação o trabalho em conjunto, acompanhando e assegurando as condições necessárias para a efetivação da medida.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de julho de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.253, de 14 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04252",
+   "short": "Lei 4252/2026",
+   "title": "Lei nº 4.252, de 14 de julho de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3999",
+   "first_law": "lei-2026-04252",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3999/lei-4252-julho-2026.pdf",
+     "sha256": "a50b013657b24434d3b50f75eb43206451a04974caea2e819debaf1f6f8b0fe1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.252, DE 14 DE JULHO DE 2026 Ementa Institui a Política Municipal de Divulgação de Informações de Serviços Públicos por Bairro no município do Cabo de Santo Agostinho, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Política Municipal de Divulgação de Informações de Serviços Públicos por Bairro, com o objetivo de garantir à população acesso claro e antecipado às informações sobre serviços públicos realizados no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo deverá divulgar, em canais oficiais de comunicação já existentes no Município, as seguintes informações organizadas por bairro:\nI - cronograma da coleta de lixo;\nII - manutenção e reparo da iluminação pública;\nIII - cronograma de obras públicas;\nIV - serviços de limpeza urbana e capinação; e\nV - ações de manutenção urbana realizadas pela prefeitura.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As informações deverão ser divulgadas por meio de:\nI - site oficial da prefeitura;\nII - redes sociais oficiais do Município;\nIII - outros meios digitais institucionais já utilizados pela administração pública.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Sempre que possível a divulgação deverá conter:\nI - bairro onde o serviço será realizado;\nII - data prevista da execução; e\nIII - órgão ou secretaria responsável pelo serviço.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo deverá disponibilizar canal digital para que a população acompanhe, sugira ou informe demandas relacionadas aos serviços urbanos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A implementação desta Lei deverá ocorrer sem criação de novas despesas, utilizando-se da estrutura administrativa e dos meios de comunicações já existentes.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de julho de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.252, de 14 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04251",
+   "short": "Lei 4251/2026",
+   "title": "Lei nº 4.251, de 14 de julho de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4001",
+   "first_law": "lei-2026-04251",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/4001/lei-4251-julho-2026.pdf",
+     "sha256": "23ba68b1101ebefa337ec606fa602d6cf80d7b0780cc362618d32ae863267998",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.251, DE 14 DE JULHO DE 2026 Ementa Institui a Política Municipal de Educação Sexual nas escolas da rede pública de ensino do Município do Cabo de Santo Agostinho, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída no âmbito da rede pública municipal de ensino, a Política Municipal de Educação Sexual, com a finalidade de promover o conhecimento sobre o corpo humano, saúde sexual e reprodutiva, prevenção de infecções sexualmente transmissíveis (ISTS), prevenção da gravidez na adolescência e ações de enfrentamento à violência sexual e outras formas de abuso.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Programa Municipal de Educação Sexual previsto nesta Lei será desenvolvido como componente transversal das atividades pedagógicas, adequada a cada faixa etária e alinhada às diretrizes da Base Nacional Comum Curricular (BNCC) e ao Projeto Político-Pedagógico de cada unidade escolar.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos da Política Municipal de Educação Sexual:\nI - promover o conhecimento sobre o corpo, desenvolvimento humano e autonomia corporal;\nII - orientar sobre saúde sexual e reprodutiva, de maneira técnica, clara e adequada à idade;\nIII - prevenir infecções sexualmente transmissíveis (ISTs) e outras condições relacionadas à saúde sexual;\nIV - contribuir para a redução da gravidez na adolescência;\nV - promover valores como respeito, igualdade, diversidade e responsabilidade afetiva;\nVI - prevenir e identificar situações de violência sexual, abuso e exploração;\nVII - orientar estudantes sobre canais de proteção, denúncia e acolhimento;\nVIII - fortalecer o diálogo entre escola, família e comunidade escolar; e IX - combater discriminações baseadas em gênero, sexualidade, raça, corpo ou identidade\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As atividades de Educação Sexual serão realizadas por profissionais da educação capacitados e poderão contar com o apoio de equipes multidisciplinares da rede municipal, bem como de órgãos públicos de saúde, assistência social, proteção à infância e entidades civis especializadas.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A abordagem pedagógica obedecerá aos seguintes princípios:\nI - respeito absoluto às especificidades da infância e adolescência;\nII - linguagem técnica, adequada e não sexualizadora;\nIII - valorização da família como núcleo fundamental de orientação;\nIV - garantia da proteção integral prevista no Estatuto da Criança e do Adolescente; e\nV - promoção de ambiente seguro, inclusivo e livre de discriminação.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá firmar parcerias com instituições públicas e privadas, universidades, organizações da sociedade civil e órgãos governamentais para o desenvolvimento das ações previstas nesta Lei.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de julho de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.251, de 14 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04250",
+   "short": "Lei 4250/2026",
+   "title": "Lei nº 4.250, de 14 de julho de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4002",
+   "first_law": "lei-2026-04250",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/4002/lei-4250-julho-2026.pdf",
+     "sha256": "8b975fab7a7b5bd2775e2990530f6d3580c50f5cc7044d9f17280508da699754",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.250, DE 14 DE JULHO DE 2026 Ementa Dispõe sobre a concessão de prioridade na matrícula e na escolha de unidade escolar para filhos de mães atípicas na rede pública Municipal de Ensino do Cabo de Santo Agostinho, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica assegurada a prioridade na matrícula e na escolha da unidade escolar na rede pública municipal de ensino do Cabo de Santo Agostinho para os filhos de mães atípicas, assim entendidas aquelas responsáveis por crianças com deficiência, Transtorno do Espectro Autista (TEA), doenças raras outras condições que demandem cuidados contínuos e específicos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A mãe atípica poderá optar pela unidade escolar que melhor atenda às suas necessidades e às da criança, considerando, entre outros critérios:\nI - a proximidade da residência familiar; e\nII - a adequação à sua logística diária, especialmente em razão de deslocamentos para o trabalho, tratamentos médicos, terapias ou acompanhamentos especializados da criança.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A comprovação da condição de mãe atípica será realizada mediante a apresentação de laudo médico, atestado ou relatório multiprofissional, emitido por profissional habilitado, que indique a condição da criança e a necessidade de acompanhamento contínuo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A prioridade de matrícula prevista nesta Lei deverá ser garantida no ato do processo de inscrição escolar, respeitada a capacidade de atendimento da unidade escolar escolhida, bem como observados os princípios de equidade, inclusão, razoabilidade e interesse superior da criança.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de julho de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.250, de 14 de julho de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04227",
+   "short": "Lei 4227/2026",
+   "title": "Lei nº 4.227, de 20 de maio de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3831",
+   "first_law": "lei-2026-04227",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3831/lei-4227-maio-2026.pdf",
+     "sha256": "23b6b6f72b98ad903b59ca07d3075e026cb1d4efb143c0e4fb56a6dfa685b82c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.227, DE 20 DE MAIO DE 2026 Ementa: Dá nome ao Centro Educacional Materno Infantil - CMEI, localizado na rua Vicente Yañez Pinzón, ao lado da Escola Maria José Paiva, de Centro Educacional Professora Célia Larena Brandão.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá nome ao Centro Educacional Materno Infantil - CMEI, localizado na rua Vicente Yañez Pinzón, ao lado da Escola Maria José Paiva, de Centro Educacional Professora Célia Larena Brandão.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 20 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.227, de 20 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04226",
+   "short": "Lei 4226/2026",
+   "title": "Lei nº 4.226, de 20 de maio de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3830",
+   "first_law": "lei-2026-04226",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3830/lei-4226-maio-2026.pdf",
+     "sha256": "ce135d08886e4f8c7ab24c44472bd8bf8aadb6e17ab5d264ca0488fb6ed3cf4f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.226, DE 20 DE MAIO DE 2026 Ementa: Institui a Política Municipal de Prevenção e Redução de Riscos (PMPRR), com foco na mitigação de deslizamentos de barreiras e desastres associados a eventos climáticos extremos, no município do Cabo de Santo Agostinho, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam instituídas, no âmbito do Município do Cabo de Santo Agostinho, as diretrizes gerais da Política Municipal de Prevenção e Redução de Riscos (PMPRR), com o objetivo de fomentar ações destinadas a prevenção, mitigação e resposta a deslizamentos de barreiras, inundações, erosões e demais eventos adversos intensificados pelas mudanças climáticas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A PMPRR observará os seguintes princípios e diretrizes:\nI - identificação, mapeamento e monitoramento de áreas suscetíveis a desastres naturais;\nII - incentivo a adoção de ações permanentes e integradas de redução de riscos;\nIII - promoção de estratégias de adaptação climática, espeicalmente em áreas vulneráveis;\nIV - estímulo a resiliência urbana e comunitária;\nV - articulação intersetorial entre órgãos públicos; e VI - particpação comunitária na gestão de riscos socioambientais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo fica autorizado a elaborar e manter atualizado o Mapa Municipal de Riscos Geológicos e Hidrológicos, contendo a classificação de áreas por grau de risco e vulnerabilidade social, observadas as normas federais e estaduais pertinentes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Mapa Municipal de Riscos, caso elaborado, poderá ser utilizado para:\nI - orientar intervenções de contenção e drenagem;\nII - subsidiar o planejamento urbano e ambiental;\nIII - apoiar ações de Defesa Civil e respostas emergenciais; e\nIV - orientar políticas habitacionais e processos de relocação assistida.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá adotar, conforme disponibilidade técnica e orçamentária, mecanismos de monitoramento das áreas de risco, que incluam:\nI - visitas técnicas e avaliações periódicas;\nII - implantação ou aprimoramento de sistemas de alerta;\nIII - uso de dados metereológicos, sensores remotos e tecnologias correlatas; e\nIV - ações de acompanhamento comunitário com agentes locais capacitados.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A implementação de medidas preventivas e estruturais poderá considerar, entre outras ações:\nI - obras de contenção de encostas;\nII - melhoria de drenagem urbana;\nIII - limpeza de canais, galerias e barreiras;\nIV - reflorestamento e estabilização vegetal; e\nV - intervenções emergenciais em áreas críticas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As intervenção urbanísticas e socioambientais poderão priorizar territórios identificados como de maior vulnerabilidade, com base em estudos técnicos e indicadores socioambientais.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder executivo fica autorizado a promover ações de educação ambiental e preparação comunitária para riscos climáticos, tais como:\nI - campanhas públicas de prevenção;\nII - apoio a criação ou fortalecimento de Núcleos Comunitários de Defesa Civil (NUDEC);\nIII - capacitação em primeiros socorros e evacuação; e\nIV - divulgação de rotas de fuga e pontos de abrigo.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Fica o Poder Executivo autorizado a instituir mecanismos de articulação intersetorial para a gestão de riscos e desastres, podendo integrar secretarias municipais, órgãos públicos e entidades parceiras, respeitada a organização administrativa vigente.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 As ações previstas nesta Lei observarão, quando aplicável, os protocolos, diretrizes e instrumentos estabelecidos pelos Sistema Nacional de Proteção e Defesa Civil (SINPDEC).\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 O Poder Executivo poderá celebrar convênios com órgãos estaduais, federais, universidades centros de pesquisa e organizações da sociedade civil para apoio às ações previstas nesta Lei.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 As despesas decorrentes da execução desta lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas se necessário.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 20 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.226, de 20 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04225",
+   "short": "Lei 4225/2026",
+   "title": "Lei nº 4.225, de 20 de maio de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3829",
+   "first_law": "lei-2026-04225",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3829/lei-4225-maio-2026.pdf",
+     "sha256": "663a7126fb3f34663c64bcd55e3b80f41f14a3f8daff2f67edf848794663fe52",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.225, DE 20 DE MAIO DE 2026 Ementa: Institui o Programa do Cardápio Municipal Sustentável no âmbito da administração pública municipal com vistas a programação de uma alimentação saudável, sustentável e socialmente responsável.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Programa de Incentivo ao Cardápio Municipal Sustentável, programa voltado a o fomento, oferta e incentivo ao consumo de preparações e receitas a base de alimentos sustentáveis, garantindo diversidades, qualidade nutricional e valorização da produção local e regional.\n§1º O cardápio municipal sustentável deverá ser ofertado de forma regular, ao menos uma vez por semana, nas refeições no âmbito da administração pública municipal, conforme planejamento do órgão competente.\n§2º As preparações deverão assegurar o aporte adequando de macro e micronutrientes, observando as necessidades específicas das diferentes faixas etárias e dos grupos atendidos, em conformidade com parâmetros técnicos de saúde e nutrição.Art. 2º São objetivos do Cardápio Municipal Sustentável:\nI - promover hábitos alimentares mais saudáveis e sustentáveis;\nII - incentivar o consumos de leguminosas, grãos, verduras, frutas, legumes e plantas alimentícias não convencionais - PANCS;\nIII - ampliar a diversidade alimentar e reduzir o consumo de alimentos ultraprocessados;\nIV - contribuir para a preservação ambiental mediante a redução do consumo de alimentos de alto impacto ambiental;\nV - valorizar e fortalecer a agricultura familiar e sistemas de produção agroecológicos;\nVI - estimular o aproveitamento integral dos alimentos e a redução do desperdício;\nVIII - incentivar o resgate e a difusão de receitas regionais, sazonais e baseadas em insumos locais;\nIX - colaborar para a mitigação dos desertos alimentares no Município, ampliando o acesso da população, especialmente em áreas de maior vulnerabilidade, a alimentos frescos, nutritivos e de qualidade.Art. 3º As ações decorrentes desta Lei observarão as diretrizes do Guia Alimentar para a População Brasileira e demais parâmetros técnicos aplicáveis de saúde, nutrição e sustentabilidade\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para os fins desta Lei, considera-se:\nI - alimento sustentável: todo aquele produzido e distribuído de forma a minimizar impactos ambientais promover a saúde humana e valorizar aspectos sociais e econômicos locais, priorizando alimentos in natura ou minimamente processados, de origem vegetal, obtidos preferencialmente por sistemas agroecológicos, orgânicos ou de baixo impacto ambiental, provenientes da agricultura familiar ou de produtores locais;\nII - agricultura familiar: forma de organização produtiva de base familiar que prioriza práticas sustentáveis, valorizando a biodiversidade e o equilíbrio ecológico;\nIII - sistema de produção agroecológico: modelo agrícola que integra práticas ambientalmente responsáveis, valorizando a biodiversidade e o equilíbrio ecológico; e\nIV - aproveitamento integral dos alimentos: utilização de todas as partes comestíveis, como cascas, folhas e sementes, de modo a reduzir o desperdício.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Constituiem diretrizes do Programa Cardápio Municipal Sustentável, a serem regulamentadas e implementadas pelo Poder Executivo:\nI - a elaboração de cardápios balanceados, sob supervisão de nutricionistas, assegurando qualidade nutricional, sustentabilidade ambiental aceitação sensorial pelo público-alvo;\nII - a promoção de capacitação contínua de merendeiras, cozinheiros, e demais profissionais envolvidos;\nIII - o incentivo ao cultivo de hortas urbanas e escolares, incluíndo espécies de plantas alimentícias não convencionais - PANCS;\nIV - a priorização, sempre que possível, da aquisição de gêneros alimentícios da agricultura familiar e de produtores locais, especialmente de base agroecológica;\nV - o desenvolvimento de ações de educação alimentar nutricional integradas as políticas municipais de saúde, educação, assistência social, meio ambiente e segurança alimentar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo poderá firmar parcerias e convênios com organizações da sociedade civil, cooperativas, associações, instituições de ensino, entidades representativas para implementação, acompanhamento e monitoramento do Cardápio Municipal Sustentável.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º O Programa de Cardápio Municipal Sustentável deverá observar, em sua regulamentação e implementação pelo Poder Executivo, as seguintes diretrizes:\nI - elaboração e avaliação de cardápios que assegurem diversidade nutricional, priorizando alimentos in natura ou minimamente processados, como legumes, frutas, verduras, grãos, leguminosas e plantas alimentícias não concencionais (PANCS), valorizando insumos locais e sazonais;\nII - estabelecimento de mecanismos de acompanhamento e avaliação da execução do programa, a fim de garantir qualidade nutricional, sustemtabilidade e adequação ao público atendido;\nIII - utilização de indicadores de impacto que permitam aferir os resultados nutricionais, sociais, econômicos e ambientais relacionados a execução do programa;\nIV - promoção da transparência e da divulgação periódica dos resultados obtidos, de forma a possibilitar o controle social e o monitoramento da efetividade do Programa Cardápio Municipal Sustentável.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 20 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.225, de 20 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04224",
+   "short": "Lei 4224/2026",
+   "title": "Lei nº 4.224, de 20 de maio de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3828",
+   "first_law": "lei-2026-04224",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-05-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3828/lei-4224-maio-2026.pdf",
+     "sha256": "fbef58859d3c85ad63bcc845e0374aa63d7677119fd7380fefde829eb0da447a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.224, DE 20 DE MAIO DE 2026 Ementa: Dispõe sobre a instalação da bandeira do Município do Cabo de Santo Agostinho na entrada principal da cidade, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica determinada a instalação da bandeira oficial do Município do Cabo de Santo Agostinho na entrada principal da cidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A bandeira deverá ser hasteada em local visível, de fácil acesso e em conformidade com normas de uso dos símbolos municipais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo poderá, mediante regulamentação própria, definir o local exato e dos critérios técnicos para instalação e manutenção da bandeira.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 20 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.224, de 20 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04217",
+   "short": "Lei 4217/2026",
+   "title": "Lei nº 4.217, de 7 de maio de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3967",
+   "first_law": "lei-2026-04217",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3967/lei-4217-julho-2026.pdf",
+     "sha256": "3dcdaeddb4e9cde6133c89823d0bed316710892f2f3fd3828861b523a4a5888b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.217, DE 07 DE MAIO DE 2026 Ementa: Institui o Programa Municipal de Apoio e Assistência Psicológica para Mulheres Diagnosticadas com Câncer no município do Cabo de Santo Agostinho, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído, no âmbito do município do Cabo de Santo Agostinho, o Programa Municipal de Apoio e Assistência Psicológica para as Mulheres Diagnosticadas com Câncer, com o objetivo de oferecer acompanhamento emocional e psicológico durante o tratamento, e no período pós-tratamento da doença.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O atendimento psicológico de que trata esta lei será disponibilizado gratuitamente às mulheres residentes no Município que paresentm diagnóstico confirmado de qualquer tipo de câncer, mediante encaminhamento médico ou solicitação direta a Secretaria Muncipal de Saúde.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O programa deverá ter como objetivos específicos:\nI - oferecer suporte psicológico individual e em grupo às mulheres em tratamento oncológico;\nII - contribuir para a melhoria da qualidade de vida e da adesão ao tratamento;\nIII - auxiliar na prevenção e no enfrentamento de quadros de ansiedade e depressão decorrentes da doença;\nIV - promover o fortalecimento da autoestima e o apoio emocional às famílias das pacientes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A execução do programa poderá firmar parcerias com instituições públicas, privadas, universidades e organizações da sociedade civil, a fim de garantir a oferta de profissionais qualificados e a ampliação do atendimento.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 07 de maio de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.217, de 7 de maio de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04198",
+   "short": "Lei 4198/2026",
+   "title": "Lei nº 4.198, de 19 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3966",
+   "first_law": "lei-2026-04198",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-07-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3966/lei-4198-julho-2026.pdf",
+     "sha256": "5160220c88b7789495e287843d473c8e4ebceff1e5f284820b92ddddc2736e0d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.198, DE 19 DE MARÇO DE 2026 Ementa: Denomina Praça Linaldo Jorge da Silva (Paulo da Barraca), a praça localizada na avenida Conde da Boa Vista, em Pontezinha.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada como Praça Linaldo Jorge da Silva, Paulo da Barraca, a praça localizada na avenida Conde da Boa Vista, em Pontezinha.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Incumbe ao Poder Executivo Municipal as medidas administrativas necessárias ao disposto nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor a na data de sua publicação.\nCabo de Santo Agostinho, 19 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.198, de 19 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04187",
+   "short": "Lei 4187/2026",
+   "title": "Lei nº 4.187, de 18 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3091",
+   "first_law": "lei-2026-04187",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3091/lei.4187-26.pdf",
+     "sha256": "9e27644fb15cb2630ebc089a61f27851003a2cec621347b526d86abbb6bca2b4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.187, DE 18 DE MARÇO DE 2026 Ementa: Dá o nome de Posto Maria de Lourdes Araújo Chateaubriand, ao Posto de Enseada dos Corais, localizado na avenida Jornalista Egnaldo Luiz de Souza Júnior, em Enseada dos Corais, neste Município.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome de Posto Maria de Lourdes Araújo Chateaubriand, ao Posto de Enseada dos Corais, localizado na avenida Jornalista Egnaldo Luiz de Souza Júnior, em Enseada dos Corais, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor a na data de sua publicação.\nCabo de Santo Agostinho, 18 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.187, de 18 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04186",
+   "short": "Lei 4186/2026",
+   "title": "Lei nº 4.186, de 18 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3086",
+   "first_law": "lei-2026-04186",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-24",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/3086/lei.4186-26.pdf",
+     "sha256": "5794761c1ae021df401c0a2c9bf15913d4410205e7724bc14596fc2fd312ec34",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.186, DE 18 DE MARÇO DE 2026 Ementa: Institui a Política Municipal de Proteção à Criança com Desenvolvimento Neuro Atípico e de Apoio a seus Familiares no município do Cabo de Santo Agostinho/PE, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito do município do Cabo de Santo Agostinho a Política Municipal de Proteção à Criança com Desenvolvimento Neuro Atípico e de Apoio aos seus familiares, com os seguintes objetivos:\nI - promover a integração cadastral das crianças com desenvolvimento neuro atípico entre os sistemas de saúde, educação e assistência social;\nII - garantir o atendimento prioritário e contínuo, preferencialmente próximo à residência da criança\nIII - assegurar a escuta ativa da população diretamente afetada, mediante processos permanentes de consulta e participação social;\nIV - disponibilizar atendimento psicossocial às famílias e cuidadores das crianças neuro atípicas; e\nV - estabelecer a política como ação permanente do poder público, com caráter intersetorial, inclusivo e participativo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta Lei, considera-se criança com desenvolvimento neuro atípico aquela diagnosticada ou em processo de avaliação por condições como Transtorno do Espectro Autista (TRA), Transtorno de Déficit de Atenção com Hiperatividade (TDAH), dislexia, entre outros transtornos do neurodesenvolvimento reconhecidos pela Classificação Estatística Internacional de Doenças e Problemas Relacionados com a Saúde (CID) vigente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A integração cadastral que trata o inciso I do art. 1º será realizada por meio de sistema unificado de informação, observando-se a proteção de dados pessoais e o sigilo profissional nos termos da legislação vigente. Os dados unificados deverão servir de base para a formulação de políticas públicas integradas e para o monitoramento das ações.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A política instituída por esta Lei deverá observar o princípio da descentralização, priorizando o atendimento das crianças em equipamentos públicos situados nas imediações de sua residência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Administração Municipal garantirá, diretamente ou por meio de convênios com entidades especializadas, a oferta de apoio psicossocial contínuo às famílias e responsáveis pelas crianças com desenvolvimento neuro atípico, com foco em acolhimento, orientação e fortalecimento do núcleo familiar.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º As diretrizes e ações desta política deverão ser discutidas periodicamente com a sociedade civil, especialmente com representantes das famílias, associações de apoio, conselhos de direitos e profissionais da rede de atendimento.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, podendo ser suplementadas, se necessário.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º O Poder Executivo regulamentará esta Lei no prazo de 90 (noventa) dias, contados da data de sua publicação.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Esta lei entra em vigor a na data de sua publicação.\nCabo de Santo Agostinho, 18 de março de 2026\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.186, de 18 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04182",
+   "short": "Lei 4182/2026",
+   "title": "Lei nº 4.182, de 5 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2999",
+   "first_law": "lei-2026-04182",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2999/lei.4182-26.pdf",
+     "sha256": "0f27bba8df474673ef2013f68eb721dc23eba0732bdf901187d4d0090dd5660f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.182, DE 05 DE MARÇO DE 2026 INSTITUI O PROGRAMA \"A SAÚDE COMEÇA PELA BOCA\" PARA A REDE MUNICIPAL DE ENSINO DO CABO DE SANTO AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído na rede municipal de ensino o Programa \"A Saúde Começa pela Boca\". O programa trata da distribuição de itens de higiene bucal como: escovas de dente, creme dental e fio dental.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Secretaria Municipal de Educação poderá, em observância à disponibilidade orçamentária, definir os valores a serem repassados às escolas por mio do programa de transferência de recursos financeiros para a execução do previsto nesta Lei, bem como traçar orientações às unidades escolares, para aquisição e acompanhamento da frequência dos estudantes\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Secretaria Municipal de Educação poderá, ainda, orientar para que as unidades educacionais promovam rodas de conversa ou outras formas de diálogo para a conscientização dos estudantes acerca dos cuidados com a própria saúde e de questões envolvendo a importância da saúde bucal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Secretaria Municipal de Educação poderá estabelecer parcerias com instituições públicas e privadas para viabilizar a obtenção de recursos financeiros, tecnológicos e humanos necessários a implantação e manutenção do programa.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.182, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04181",
+   "short": "Lei 4181/2026",
+   "title": "Lei nº 4.181, de 5 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2991",
+   "first_law": "lei-2026-04181",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2991/lei.4181-26.pdf",
+     "sha256": "71f32b3fe860aa47f916754945a2c1e172d502df413240d843a56c259439b5d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.181, DE 05 DE MARÇO DE 2026 DÁ NOME A ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL I PROFESSORA ALZIRA SENA, A SER CONSTRUÍDA NA VILA CLAUDETE, BAIRRO GARAPU O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá nome a Escola Municipal de Ensino Fundamental I Professora Alzira Sena, localizada na Vila Claudete, bairro Garapu.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor a na data de sua publicação.\nPalácio Joaquim Nabuco, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.181, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04179",
+   "short": "Lei 4179/2026",
+   "title": "Lei nº 4.179, de 5 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2988",
+   "first_law": "lei-2026-04179",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2988/lei.4179-26.pdf",
+     "sha256": "9c7699a6f91e7aac9cef0505df21458fb2cb0c0cfd5f21fb505b9f94ed640b88",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.179, DE 05 DE MARÇO DE 2026 DÁ NOME A RUA EM GARAPU, ATUALMENTE CONHECIDA COM RUA CENTO E SESSENTA E TRÊS, PASSANDO A SE CHAMAR DE RUA AYRTON GONÇALVES CARDOSO DOS SANTOS, LOCALIZADA NO BAIRRO DE GARAPU, NESTE MUNICÍPIO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica alterada a denominação da rua Cento e Sessenta e Três, localizada no bairro de Garapu, que passará a ser denomina a Rua Ayrton Gonçalves Cardoso dos Santos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Poder Executivo providenciará a atualização das placas de identificação e a devida comunicação aos órgãos competentes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor a na data de sua publicação.\nPalácio Joaquim Nabuco, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.179, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04178",
+   "short": "Lei 4178/2026",
+   "title": "Lei nº 4.178, de 5 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2997",
+   "first_law": "lei-2026-04178",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2997/lei.4178-26.pdf",
+     "sha256": "e5e9db11acd5e98e2d23f466af9dab84f0c07bf822972864ddc22393be725f04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.178, DE 05 DE MARÇO DE 2026 INSTITUI A SEMANA MUNICIPAL DE CONSCIENTIZAÇÃO SOBRE OS RISCOS DA EXPOSIÇÃO INFANTIL NA INTERNET, E CRIA A CAMPANHA PERMANENTE DE PROTEÇÃO DIGITAL DA INFÂNCIA NO ÂMBITO DE MUNICÍPIO DO CABO DE SANTO AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída, no âmbito do Município do Cabo de Santo Agostinho, a \"Semana Municipal de Conscientização sobre os Riscos da Exposição Infantil na Internet\", a ser realizada, anualmente, na segunda semana de outubro, com o objetivo de informar e sensibilizar a população sobre os perigos e consequências da exposição excessiva ou inadequada de crianças e adolescentes no ambiente digital.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A semana municipal contará com palestras, debates, oficinas, atividades escolares, produção de material educativo e ações interativas, podendo ser executadas de forma presencial ou virtual, de acordo com a realidade e as possibilidades do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica instituída a \"Campanha Permanente de Proteção digital da Infância\", a ser desenvolvida de forma contínua durante todo o ano, com o intuito de prevenir, orientar e conscientizar famílias, educadores e responsáveis legais sobre condutas seguras e proteção de dados de crianças e adolescentes nas redes sociais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As ações da Campanha Permanente deverão contemplar:\nI - capacitação de professores e profissionais da rede municipal de ensino e saúde;\nII - produção e distribuição de cartilhas e guias educativos;\nIII - veiculação de mensagens de utilidade pública nos canais oficiais da prefeitura; e\nIV - articulação com órgãos e entidades de proteção à infância, como Conselhos Tutelares, Ministério Público, Delegacias Especializadas e organizações da sociedade civil.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo poderá firmar parcerias com instituições públicas e privadas, universidades, entidades não governamentais e especialistas da área para a execução das ações previstas nesta Lei.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor a na data de sua publicação.\nPalácio Joaquim Nabuco, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.178, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04176",
+   "short": "Lei 4176/2026",
+   "title": "Lei nº 4.176, de 5 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2996",
+   "first_law": "lei-2026-04176",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2996/lei.4176-26.pdf",
+     "sha256": "69a57837670e0ae78598c2c29b80383281cce45ef4d837f6aa5b980cfb0a59d0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.176, DE 05 DE MARÇO DE 2026 DÁ O NOME DE RUA CHUVA DE OURO, A RUA CONHECIDA COMO RUA 01, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome de rua Chuva de Ouro, a rua conhecida como rua 01, localizada no bairro de Enseada dos Corais, Setor IV, no município do Cabo de Santos Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.176, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04175",
+   "short": "Lei 4175/2026",
+   "title": "Lei nº 4.175, de 5 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2992",
+   "first_law": "lei-2026-04175",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2992/lei.4175-26.pdf",
+     "sha256": "fa80797c5bcb22c92741a238f0f5dc11474274d3bd6e0fecc285240630536df9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.175, DE 05 DE MARÇO DE 2026 DÁ O NOME DE RUA FRUTA DA CONDESSA, A RUA CONHECIDA COMO RUA 02, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome de rua Fruta da Condessa, a rua conhecida como rua 02, localizada no bairro de Enseada dos Corais, Setor IV, no município do Cabo de Santos Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 05 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.175, de 5 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04173",
+   "short": "Lei 4173/2026",
+   "title": "Lei nº 4.173, de 4 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2994",
+   "first_law": "lei-2026-04173",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2994/lei.4173-26.pdf",
+     "sha256": "aeef17bac18404eba5ee57f4272053ace5db5e1b45136585ccf1e1192cf0d61c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.173, DE 04 DE MARÇO DE 2026 DÁ O NOME DE RUA JABOTICABEIRA, A RUA CONHECIDA COMO RUA 03, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome de rua Jaboticabeira, a rua conhecida como rua 03, localizada no bairro de Enseada dos Corais, Setor IV, no município do Cabo de Santos Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 04 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.173, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04172",
+   "short": "Lei 4172/2026",
+   "title": "Lei nº 4.172, de 4 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2998",
+   "first_law": "lei-2026-04172",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2998/lei.4172-26.pdf",
+     "sha256": "e8d5673928c42c3536693be3855ba51d3709f93ff2614891da8a550a5ddcf678",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.172, DE 04 DE MARÇO DE 2026 DÁ O NOME DE RUA PAU D\"ALHO, A RUA CONHECIDA COMO RUA 04, LOCALIZADA NO BAIRRO DE ENSEADA DOS CORAIS, SETOR IV, NO MUNICÍPIO DO CABO DE SANTOS AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome de rua Pau D'Alho, a rua conhecida como rua 04, localizada no bairro de Enseada dos Corais, Setor IV, no município do Cabo de Santos Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 04 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.172, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04166",
+   "short": "Lei 4166/2026",
+   "title": "Lei nº 4.166, de 4 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2993",
+   "first_law": "lei-2026-04166",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2993/lei.4166-26.pdf",
+     "sha256": "c984808bd188be72b7583122a47952b274896fa0e61fd9c941be0919bcfad315",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.166, DE 04 DE MARÇO DE 2026 DECLARA DE UTILIDADE PÚBLICA O ENCONTRO DE FORROZEIROS DO CABO DE SANTO AGOSTINHO, COM SEDE NO MUNICÍPIO DO CABO DE SANTO AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º É declarada de Utilidade Pública o Encontro de Forrozeiros do Cabo de Santo Agostinho com sede nesta cidade do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 04 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.166, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2026-04165",
+   "short": "Lei 4165/2026",
+   "title": "Lei nº 4.165, de 4 de março de 2026",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2990",
+   "first_law": "lei-2026-04165",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2026-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2026/2990/lei.4165-26.pdf",
+     "sha256": "cbf5f28ae0c177eaeb87fa620834ade583a201bc96b09b45f705a5fcd766e1a3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 4.165, DE 04 DE MARÇO DE 2026 ALTERA O ART. 1º DA LEI Nº 4.059, DE 17 DE SETEMBRO DE 2025, QUE DENOMINA PRAÇA LOCALIZADA NA AVENIDA BOM CONSELHO, NO MUNICÍPIO DO CABO DE SANTO AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 1º da Lei nº 4.059, de 17 de setembro de 2025, passa a vigorar com a seguinte redação:\n\"Art. 1º Dá-se à praça localizada na avenida Bom Conselho o nome de Praça Clara Maria do Café Carvalhista.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor a na data de sua publicação.\nPalácio Joaquim Nabuco, 04 de março de 2026.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 4.165, de 4 de março de 2026; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

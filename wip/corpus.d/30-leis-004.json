@@ -1,0 +1,139 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-02",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "2 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-03991": {
+   "label": "Lei nº 3.991, de 17 de julho de 2025",
+   "title": "AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÕES DE CRÉDITO EXTERNO JUNTO AO BANCO DE DESENVOLVIMENTO DA AMÉRICA LATINA E CARIBE - CAF - CORPORAÇÃO ANDINA DE FOMENTO, COM A GARANTIA DA UNIÃO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-07-17",
+   "published": "2025-07-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2651",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-03984": {
+   "label": "Lei nº 3.984, de 11 de junho de 2025",
+   "title": "DÁ O NOME ANDRÉ LUIZ CASIMIRO CORRÊA À NOVA PRAÇA LOCALIZADA NA AVENIDA ESCRITOR ISRAEL FELIPE, SITUADA NO BAIRRO DE SANTO INÁCIO, NO MUNICÍPIO DO CABO DE SANTO AGOSTINHO",
+   "kind": "law",
+   "enacted": "2025-06-11",
+   "published": "2025-09-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2722",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-03991",
+   "short": "Lei 3991/2025",
+   "title": "Lei nº 3.991, de 17 de julho de 2025",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2651",
+   "first_law": "lei-2025-03991",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-07-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2025/2651/lei_3991_2025.pdf",
+     "sha256": "4e4126fdc372f3cc86b5d1a972575195bb9a4b96b9061a73a833f53473e7266d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.991, DE 17 DE JULHO DE 2025 AUTORIZA O PODER EXECUTIVO A CONTRATAR OPERAÇÕES DE CRÉDITO EXTERNO JUNTO AO BANCO DE DESENVOLVIMENTO DA AMÉRICA LATINA E CARIBE - CAF - CORPORAÇÃO ANDINA DE FOMENTO, COM A GARANTIA DA UNIÃO, E DÁ OUTRAS PROVIDÊNCIAS.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operações de crédito junto ao Banco de Desenvolvimento da América Latina e Caribe - CAF - Corporação Andina de Fomento, com garantia da União, até o valor de US$ 96.000.00 (noventa e seis milhões de dólares), destinados ao Programa de Infraestrutura e Desenvolvimento Urbano do Cabo de Santo Agostinho/PE, observada a legislação vigente, em especial as disposições da Lei Complementar nº 101, de 04 de maio de 2020.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, a operação de crédito de que trata esta lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as receitas a que se referem os artigos 158 e 159, inciso I, alíneas \"b\", \"d\" e \"e\" complementadas pelas receitas tributárias estabelecidas no artigo 156, nos termos do § 4º do art. 167 da Constituição Federal, no que couber, bem como outras garantias admitidas em direito.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no Orçamento ou em créditos adicionais, nos termos do inc. II, § 1º, art. 32, da Lei Complementar 101/2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais, relativos aos contratos de financiamento a que se refere o artigo primeiro.Art. 5º Fica o Chefe do Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data da sua publicação.\nPalácio Joaquim Nabuco, 17 de julho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.991, de 17 de julho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-03984",
+   "short": "Lei 3984/2025",
+   "title": "Lei nº 3.984, de 11 de junho de 2025",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2722",
+   "first_law": "lei-2025-03984",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-09-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2025/2722/lei_3984-2025.pdf",
+     "sha256": "3672cdf3b20d608915b3f16485ce0ae70c23f955c320ef32d5c40897082810a1",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.984, DE 11 JUNHO DE 2025 DÁ O NOME ANDRÉ LUIZ CASIMIRO CORRÊA À NOVA PRAÇA LOCALIZADA NA AVENIDA ESCRITOR ISRAEL FELIPE, SITUADA NO BAIRRO DE SANTO INÁCIO, NO MUNICÍPIO DO CABO DE SANTO AGOSTINHO O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\nArt. Dá o nome André Luiz Casimiro Corrêa à nova praça da Vila Roca, localizada na Avenida Escritor Israel Felipe, situada no bairro de Santo Inácio em frente ao CRAS Vila Roca, no Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 11 de junho de 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.984, de 11 de junho de 2025; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
