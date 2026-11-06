@@ -1,8 +1,2 @@
-{
- "commits": 106,
- "tags": 212,
- "laws": 29,
- "unexplained": 0,
- "future": 0,
- "main": "a9dd9cd28b51ee1e3c804c8fc931a5462281d609"
-}
+corpus.json has problems:
+  act slug 'lei-2022-03748' must be unique lowercase ASCII and not data/tools

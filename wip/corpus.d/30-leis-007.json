@@ -1,0 +1,1389 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "12 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2023-03818": {
+   "label": "Lei nº 3.818, de 8 de fevereiro de 2023",
+   "title": "Declara de utilidade pública o Instituto Educacional Menino Jesus, com sede nesta cidade do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2023-02-08",
+   "published": "2023-03-02",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1940",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03815": {
+   "label": "Lei nº 3.815, de 26 de dezembro de 2022",
+   "title": "Autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S.A., com a garantia da União, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2023-01-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1873",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03814": {
+   "label": "Lei nº 3.814, de 26 de dezembro de 2022",
+   "title": "Altera a Lei Municipal nº 3.426, de 08 de abril de 2019, e seus Anexos.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2023-01-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1872",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03813": {
+   "label": "Lei nº 3.813, de 26 de dezembro de 2022",
+   "title": "Altera as atribuições do cargo de Supervisor de Auditoria, criado pela Lei Ordinária nº 2.343, de 11 de julho de 2006, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-12-26",
+   "published": "2023-01-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4860",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03811": {
+   "label": "Lei nº 3.811, de 26 de outubro de 2022",
+   "title": "Dá o nome Maria Nazilde Cabral ao posto de saúde localizado em Barbalho, neste Município.",
+   "kind": "law",
+   "enacted": "2022-10-26",
+   "published": "2022-11-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1875",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03810": {
+   "label": "Lei nº 3.810, de 26 de outubro de 2022",
+   "title": "Cria a Comissão Permanente de Sindicância e de Inquérito Administrativo, regulamenta o Processo Administrativo Disciplinar, institui o Termo de Ajustamento de Conduta e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-10-26",
+   "published": "2022-11-08",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03809": {
+   "label": "Lei nº 3.809, de 6 de outubro de 2022",
+   "title": "Estabelece as diretrizes orçamentárias do Município do Cabo de Santo Agostinho para o exercício de 2023 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-10-06",
+   "published": "2022-10-27",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03807": {
+   "label": "Lei nº 3.807, de 20 de setembro de 2022",
+   "title": "Modifica os artigos 24 e 32, incisos I e II, alíneas a), b) e c) da Lei Municipal nº 2.280/2005 (Estatuto do Magistério); os Parágrafos 1º e 2º do artigo 14, PROFESSOR I, da Lei Municipal nº 1.994/2001 (PCR - Plano de Carreira e Remuneração), inclui a alínea a) ao Parágrafo 1º do artigo 14, PROFESSOR I, da Lei Municipal nº 1.994/2001 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-09-20",
+   "published": "2022-09-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03804": {
+   "label": "Lei nº 3.804, de 31 de agosto de 2022",
+   "title": "Dá nome a rua VL 03, setor 01, no bairro de Enseada dos Corais, passando a ser denominada rua Abílio Serafim Correia.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2023-04-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2021",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03803": {
+   "label": "Lei nº 3.803, de 31 de agosto de 2022",
+   "title": "Dá nome a rua 01, no loteamento Bom Conselho, em Ponte dos Carvalhos, Cabo de Santo Agostinho, passando a ser denominada rua Marlene de Oliveira Cunha.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2023-04-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2031",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03801": {
+   "label": "Lei nº 3.801, de 31 de agosto de 2022",
+   "title": "Institui o Dia Municipal do Doador de Sangue e a semana municipal do doador de sangue e dispõe sobre incentivos a doação de sangue em âmbito municipal.",
+   "kind": "law",
+   "enacted": "2022-08-31",
+   "published": "2023-04-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2025",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03798": {
+   "label": "Lei nº 3.798, de 30 de agosto de 2022",
+   "title": "Dá o nome Professora Lúcia Farias Cabral Romeu ao Centro Municipal de Educação Infantil localizado na Rua Manoel Queiroz da Silva, no bairro Torrinha, no município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1880",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2023-03818",
+   "short": "Lei 3818/2023",
+   "title": "Lei nº 3.818, de 8 de fevereiro de 2023",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1940",
+   "first_law": "lei-2023-03818",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-03-02",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2023/1940/lei_no_3818_2023_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "87375b0737c8bb217e470d94c507f9d2ac2a97330503f845feba4e4c55e8db99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.818 DE 08 DE FEVEREIRO DE 2023.\nEmenta: Declara de utilidade pública o Instituto Educacional Menino Jesus, com sede nesta cidade do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarada de utilidade pública o Instituto Educacional Menino Jesus, com sede nesta cidade do Cabo de Santo Agostinho, na Rua São Sebastião, nº 213, Centro, inscrita no CNPJ sob o nº 25.202.951/0001-74, cujo estatuto foi registrado no 1º Serviço Notarial e Registral do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 08 de fevereiro de 2023.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.818, de 8 de fevereiro de 2023; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03815",
+   "short": "Lei 3815/2022",
+   "title": "Lei nº 3.815, de 26 de dezembro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1873",
+   "first_law": "lei-2022-03815",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1873/lei.3815-22.pdf",
+     "sha256": "e81dd11253fda2a1fec4f57f44e3a88d35994318c280923367b8ced62615223f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.815 DE 26 DE DEZEMBRO DE 2022.\nEmenta: Autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S.A., com a garantia da União, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a contratar operação de crédito junto ao Banco do Brasil S.A., com a garantia da União, até o valor de R$ 120.000.000,00 (cento e vinte milhões de reais), no âmbito do PROGRAMA DE EFICIÊNCIA MUNICIPAL, nos termos da Resolução CMN nº 4.995, de 24.03.2022, e suas alterações, destinado à obras em edificação públicas e obras em infraestrutura, observada a legislação vigente, em especial as disposições da Lei Complementar nº 101, de 04 de maio de 2000.\nParágrafo único. Os recursos provenientes da operação de crédito autorizada serão obrigatoriamente aplicados na execução dos empreendimentos previstos no caput deste artigo, sendo vedada a aplicação de tais recursos em despesas correntes, em consonância com o §1º do art. 35 da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União, à operação de crédito de que trata esta Lei, em caráter irrevogável e irretratável, a modo \"pro solvendo\", as cotas de repartição das receitas tributárias, previstas nos artigos 158 e 159, inciso I, alíneas \"b\", \"d\" e \"e\" complementadas pelas receitas próprias de impostos estabelecidas no artigo 156 da Constituição Federal, nos termos do §4º, do artigo 167, bem como outras garantias em direito admitidas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Os recursos provenientes da operação de crédito a que se refere esta Lei deverão ser consignados como receita no orçamento ou em créditos adicionais, nos termos do inc. II, §1º, art. 32, da Lei Complementar 101/2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os orçamentos ou os créditos adicionais deverão consignar, anualmente, as dotações necessárias às amortizações e aos pagamentos dos encargos, relativos aos contratos de financiamento a que se refere o artigo primeiro.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nPalácio Joaquim Nabuco, em 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.815, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03814",
+   "short": "Lei 3814/2022",
+   "title": "Lei nº 3.814, de 26 de dezembro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1872",
+   "first_law": "lei-2022-03814",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1872/lei.3814-22.pdf",
+     "sha256": "96eeb2eed895b69be5cc4d1710df2a4e69e4d66de1700cf0af66fc2c3e7bf1d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.814 DE 26 DE DEZEMBRO DE 2022.\nEmenta: Altera a Lei Municipal nº 3.426, de 08 de abril de 2019, e seus Anexos.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o vencimento base (vencimento individual mensal) do cargo de Advogado, previsto no Anexo II, Quadro I, da Lei Municipal nº 3.426/2019, para o valor de R$ 8.000,00 (oito mil reais).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Altera o vencimento base (vencimento individual mensal) do cargo de Secretária (o), previsto no Anexo, II, Quadro I, da Lei Municipal nº3.426/2019, para o valor de R$1.650,00 (um mil seiscentos e cinquenta reais).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Altera o Anexo I, Quadro I, Item I, da Lei Municipal nº 3.426/2019, que passa a vigorar com a seguinte redação:\n\"I - Advogado - prestar assistência jurídica em áreas relacionadas à aplicação de leis, decretos e regulamentos, examinando processos específicos, emitindo pareceres e elaborando documentos jurídicos de interesse da Câmara Municipal; Pesquisar, analisar e interpretar a legislação e regulamentos em vigor; Examinar processos específicos, emitir pareceres e elaborar documentos jurídicos pertinentes;\nPesquisar jurisprudência, doutrina e analogia; Prestar informação jurídica aos Vereadores, à Administração da Câmara Municipal e aos servidores, quando solicitado; Executar outras tarefas compatíveis com as previstas no cargo e/ou com as necessidades da Câmara municipal; participar de treinamento, quando indicado.\nRequisitos: nível superior com habilitação em Direito e inscrição na Ordem dos Advogados do Brasil - OAB;\nCarga horária: 30h semanais;\nCondições de Trabalho: o exercício do cargo poderá exigir a prestação de serviços em horários e dias diversos do funcionamento normal do Poder Legislativo, bem como, fora da sede do Poder Legislativo, incluindo trabalho na modalidade home office\".\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Altera a denominação do cargo de \"Advogado\", previsto na Lei Municipal nº 3.426/2019 e seus Anexos, para \"Procurador Legislativo\".\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Altera o anexo II, quadro I, disposto no artigo 12 da Lei nº 3.426, de 08 de abril de 2019 em relação aos quantitativos dos cargos de Auxiliar de Manutenção - Eletricista encanador, Auxiliar de Serviços Gerais, Guarda Patrimonial, Jardineiro, Técnico de Informática e Técnico de Som, no qual passará ao quantitativo geral de:\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta lei entra em vigor na data da sua publicação. Os efeitos dos artigos 1º e 2º desta Lei ocorrerá a partir de 21 de fevereiro de 2023.\nPalácio Joaquim Nabuco, em 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.814, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03813",
+   "short": "Lei 3813/2022",
+   "title": "Lei nº 3.813, de 26 de dezembro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4860",
+   "first_law": "lei-2022-03813",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-01-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4860/lei-3.813-2022..pdf",
+     "sha256": "6957fae543945a9ff3cb5d513001d7eada1c9947797fec5e093fdd84d8d61587",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.813 DE 26 DE DEZEMBRO DE 2022.\nEmenta: Altera as atribuições do cargo de Supervisor de Auditoria, criado pela Lei Ordinária nº 2.343, de 11 de julho de 2006, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam alteradas as atribuições do cargo de Supervisor de Auditoria, criado pela Lei Ordinária nº 2.343, de 11 de julho de 2006.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As atribuições do cargo de Supervisor de Auditoria, criado pela Lei Ordinária nº 2.343, de 11 de julho de 2006, são:\nI - Apreciar a legalidade, economicidade e razoabilidade de contratos e outros instrumentos congêneres relativos à prestação de serviços ou doação de qualquer natureza de responsabilidade do SUS;\nII - realizar auditorias, analisar relatórios gerenciais do SAI e SIH/SUS;\nIII - fundamentar a imposição de penalidades a contratados ou credenciados pelo SUS municipal;\nIV - realizar outras atividades correlatas a função;\nV - apurar e avaliar custos dos procedimentos de forma a evidenciar os resultados, acompanhar a execução técnica e financeira dos contratos, convênios e ajustes entre o SUS do município e as pessoas físicas e jurídicas prestadoras de serviços;\nVI - fornecer esclarecimentos aos prestadores de serviços, quando necessário, impugnar, mediante representação, qualquer ato relativo à assistência à saúde, indicadas nas proibições legais, comunicando à autoridade competente para a apuração e identificação de responsabilidade;\nVII - sugerir medidas para correção das distorções identificadas, para uniformização de procedimentos, revisão e alteração de normas e realização de outras atividades correlatas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 26 de dezembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.813, de 26 de dezembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03811",
+   "short": "Lei 3811/2022",
+   "title": "Lei nº 3.811, de 26 de outubro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1875",
+   "first_law": "lei-2022-03811",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1875/lei_no_3.811_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "532bf50bd29630e8cd9edeb365a34e75188e695b6e302ed207d39e984ad07288",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.811 DE 26 DE OUTUBRO DE 2022.\nEmenta: Dá o nome Maria Nazilde Cabral ao posto de saúde localizado em Barbalho, neste Município.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Dá o nome Maria Nazilde Cabral ao posto de saúde localizado em Barbalho, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 26 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.811, de 26 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03810",
+   "short": "Lei 3810/2022",
+   "title": "Lei nº 3.810, de 26 de outubro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4880",
+   "first_law": "lei-2022-03810",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-11-08",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4880/lei-3.810-2022.pdf",
+     "sha256": "de83a52dd8dd8e5250354f2ce3202b2a6131efca0b3800052d21ec3c435be374",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.810 DE 26 DE OUTUBRO DE 2022.\nEmenta: Cria a Comissão Permanente de Sindicância e de Inquérito Administrativo, regulamenta o Processo Administrativo Disciplinar, institui o Termo de Ajustamento de Conduta e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## TÍTULO I DA COMISSÃO PERMANENTE DE SINDICÂNCIA E INQUÉRITO ADMINISTRATIVO - CSIND\n## CAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 1º. A presente Lei institui a Comissão Permanente de Sindicância e Inquérito Administrativo do Cabo de Santo Agostinho - CSIND - órgão vinculado à Secretaria Municipal de Assuntos Jurídicos - SMAJ, responsável pela apuração, mediante processo administrativo disciplinar, de todas as irregularidades de natureza funcional ocorridas no âmbito da administração direta do Poder Executivo Municipal.\nParágrafo único. A Comissão seguirá os princípios constitucionais da legalidade, impessoalidade, moralidade, publicidade e eficiência e demais princípios gerais do direito, assegurando ao investigado o direito ao contraditório e à ampla defesa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Todas as irregularidades de natureza funcional ocorridas no âmbito da administração direta do Poder Executivo deverão ser encaminhadas para a SMAJ, cujo titular da referida pasta fará a análise dos fatos noticiados e terá a atribuição de decidir sobre a abertura do processo administrativo disciplinar pertinente, expedindo portaria e determinando a apuração imediata dos fatos.\nParágrafo único. A apuração de que trata este artigo será atribuição exclusiva daCSIND, obedecidos os prazos indicados nesta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Deverão todos os órgãos da administração direta do Poder Executivo empreender esforços no sentido de contribuir com o andamento dos processos administrativos disciplinares aqui referidos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Caberá àCSIND, após a conclusão da investigação, elaborar relatório circunstanciado, apontando, se for o caso, os responsáveis pelas irregularidades e sugerindo as medidas que deverão ser adotadas pela Administração, e, se funcionário público efetivo, indicar, ainda, a eventual aplicação das sanções previstas no\n"
+      },
+      "art-0199": {
+       "label": "Art. 199",
+       "kind": "article",
+       "text": "Art. 199 e seguintes da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990, encaminhando-o para a análise da autoridade que solicitou a sua instauração, para decisão no prazo de 30 (trinta) dias.\nParágrafo único. Nos processos que se referirem a servidores comissionados e/ou contratados, as penalidades serão estabelecidas pelas autoridades competentes para sua aplicação.\nCAPÍTULO II DA COMPOSIÇÃO E SUAS ATRIBUIÇÕES\nArt. 5º. A Comissão será constituída por 03 (três) membros, designados por Decreto do Prefeito do Município do Cabo de Santo Agostinho, dentre servidores efetivos e estáveis do quadro funcional deste Poder Executivo Municipal.\nParágrafo único. No Decreto de nomeação da Comissão, o Prefeito indicará dentre os seus membros, o presidente, o secretário e o vogal.\nArt. 6º. O(a) presidente da Comissão deverá possuir ensino superior completo, preferencialmente em Direito, e terá como atribuições:\nI - Receber a solicitação de abertura de sindicância ou inquérito administrativo, bem como tomar as providências necessárias para apuração das irregularidades;\nII - Observar e atestar a validade das portarias, citações e todos os documentos dos autos, respeitando os dispositivos e os prazos legais;\nIII - Coordenar os trabalhos e reuniões da Comissão, dirigir as perguntas no interrogatório do investigado, e a oitiva de testemunhas, proceder diligências em geral, além de adotar outras medidas imprescindíveis ao funcionamento da Comissão e instrução do respectivo procedimento;\nIV - Emitir e assinar notificações, intimações, citações, editais, cartas e demais atos dirigidos ao investigado, testemunhas e terceiros interessados, e ainda coordenar a elaboração e assinar junto com os demais membros da Comissão o relatório final e publicar o termo de encerramento dos trabalhos; e\nV - Encaminhar o inquérito ou a sindicância para a autoridade julgadora competente.\nArt. 7º. O(a) Secretário(a) deverá possuir escolaridade superior completa e terá como atribuições:\nI - Atender as diligências solicitadas pelo Presidente, preparar o local de trabalho e todo o material necessário para as atividades, reuniões e oitivas do investigado e das testemunhas;\nII - Organizar e montar os autos do processo administrativo disciplinar, numerando e rubricando todas as folhas;\nIII - Enviar, receber e juntar aos autos ofícios, notificações, intimações e cartas precatórias;\nIV - Lavrar termos, bem como redigir as atas das reuniões, transcrever depoimentos do investigado e da(s) testemunha(s);\nV - Acompanhar o presidente nas diligências, assistindo-o em todos os atos do procedimento, auxiliando-o nas audiências, podendo, inclusive, formular perguntas;\nVI - Ter sob sua guarda os autos do inquérito administrativo ou da sindicância os quais ficarão à disposição do investigado e/ou seu procurador para consulta e fornecimento de cópia;\nVII - Participar da elaboração do relatório final assinando e rubricando todas as folhas juntamente com os demais membros da Comissão;\nVIII - Após a decisão final da autoridade julgadora, providenciar a publicação do termo de encerramento, bem como encaminhar cópia da publicação para a Secretaria Executiva de Administração e Recursos Humanos - SEARH - para os devidos registros funcionais; e\nIX - Propor medidas para melhoria dos trabalhos da Comissão.\nArt. 8º. O(a) Vogal, terceiro membro da Comissão, exercerá a função de auxiliar, devendo possuir preferencialmente escolaridade superior completa ou em andamento, e terá como atribuições:\nI - Convocar as pessoas relacionadas ao processo para oitiva ou reunião com os membros da Comissão, realizando as devidas marcações;\nII - Auxiliar o(a) Secretário(a) na preparação do local de trabalho e todo o material necessário para as atividades, reuniões e oitivas do investigado e das testemunhas;\nIII - Assistir e assessorar o Presidente e o Secretário no que for solicitado, acompanhando as reuniões, diligências, depoimentos e demais atos do inquérito administrativo ou da sindicância;\nIV - Manter a ordem no local da audiência, evitando comunicação entre o investigado e as testemunhas, podendo, inclusive, formular perguntas;\nV - Participar da elaboração do relatório final assinando e rubricando todas as folhas juntamente com os demais membros da Comissão; e\nVI - Propor medidas para melhoria dos trabalhos da Comissão.\nArt. 9º. Os membros da Comissão Permanente de Sindicância e Inquérito Administrativo farão jus à gratificação prevista no inciso XII do art. 160 da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990, conforme definido abaixo:\nI - O(a) Presidente receberá o valor de R$ 1.625,40 (mil seiscentos e vinte e cinco reais e quarenta centavos);\nII - O(a) Secretário(a) receberá o valor de R$ 1.415,40 (mil quatrocentos e quinze reais e quarenta centavos);\nIII - O(a) Vogal receberá a quantia de R$ 1.205,40 (mil duzentos e cinco reais e quarenta centavos);\nArt. 10. O valor da gratificação dos membros da Comissão Permanente de Sindicância e Inquérito Administrativo será reajustado anualmente seguindo os mesmos índices e as mesmas condições aplicadas na revisão remuneratória geral dos servidores.\nArt. 11. A gratificação prevista nesta Lei não constituirá base de cálculo para contribuições ao Regime Próprio de Previdência Social do Município do Cabo de Santo Agostinho, em razão da sua natureza transitória.\nTÍTULO II DO PROCESSO ADMINISTRATIVO DISCIPLINAR\nCAPÍTULO I DISPOSIÇÕES GERAIS\nArt. 12. O processo administrativo disciplinar é o instrumento destinado a apurar responsabilidade de servidor por infração praticada no exercício de suas atribuições, ou que tenha relação com as atribuições do cargo em que se encontre investido.\nParágrafo único. O processo administrativo disciplinar compreende a sindicância e o inquérito administrativo.\nArt. 13. A autoridade que tiver ciência de irregularidade no serviço público encaminhará todas as informações pertinentes ao fato à Secretaria Municipal de Assuntos Jurídicos, que decidirá sobre a abertura do processo administrativo disciplinar, nos termos do art. 2º desta Lei.\nParágrafo Único. Quando a irregularidade referir-se à acumulação ilícita de cargos públicos, tratada nos incisos XVI e XVII do art. 37 da Constituição Federal, a autoridade que tiver ciência do acúmulo notificará o servidor, por intermédio de sua chefia imediata, para apresentar opção no prazo improrrogável de 15 (quinze) dias, contados da data da ciência e, na hipótese de omissão, remeterá as informações pertinentes à SMAJ para esta decidir sobre a abertura do processo.\nArt. 14. As denúncias sobre irregularidades serão objeto de inquérito, desde que contenham a identificação e o endereço do investigado e sejam formuladas por escrito, confirmada a autenticidade.\nParágrafo único. A Autoridade interessada na abertura do processo administrativo deverá enviar os dados dos servidores envolvidos, como nome completo, telefone e endereço, bem como toda a documentação necessária referente à denúncia de irregularidade.\nArt. 15. Quando o fato narrado não configurar evidente infração disciplinar ou ilícito penal, a denúncia será arquivada, por falta de objeto.\nArt. 16. Compete ao Secretário Municipal de Assuntos Jurídicos determinar a abertura do processo administrativo disciplinar, a ser conduzido pelos membros da CSIND.\nParágrafo Único. A autoridade que solicitar a instauração será a julgadora do processo, nos termos dos artigos 4º e 48 desta Lei.\nCAPÍTULO II DO AFASTAMENTO PREVENTIVO\nArt. 17. Como medida cautelar e a fim de que o servidor não venha a influir na apuração da irregularidade, sua chefia imediata poderá determinar o seu afastamento do exercício do cargo, pelo prazo de até 120 (cento e vinte) dias, sem prejuízo da remuneração.\nParágrafo único. O afastamento poderá ser prorrogado por igual prazo, findo o qual cessarão os seus efeitos, ainda que não concluído o processo.\nArt. 18. A Comissão poderá solicitar o afastamento do servidor, de forma fundamentada, quando for necessário para preservar provas e evitar extravio de documentos oficiais acessíveis a ele.\nCAPÍTULO III DA SINDICÂNCIA\nArt. 19. A sindicância será instaurada quando a falta funcional não se revele evidente ou quando for incerta a autoria.\nArt. 20. A sindicância será procedida pelos membros da Comissão designados conforme o artigo 5º desta Lei, devendo ser concluída no prazo de 90 (noventa) dias, a contar do dia útil seguinte à data da publicação da portaria de abertura no órgão oficial, podendo ser prorrogado por igual período, quando as circunstâncias o exigirem.\nArt. 21. Da sindicância poderá resultar:\nI - o seu arquivamento quando comprovada a inexistência de irregularidade imputável a servidor público;\nII - a aplicação da pena de repreensão, quando comprovada a desobediência ou falta de cumprimento do dever;\nIII - a abertura de inquérito administrativo, nos demais casos.\nCAPÍTULO IV DO INQUÉRITO ADMINISTRATIVO\nArt. 22. O inquérito administrativo será promovido pelos membros da Comissão designados conforme o artigo 2º desta Lei, devendo ser concluído no prazo de 120 (cento e vinte dias), a contar do dia útil seguinte à data da publicação, no órgão oficial, da portaria de abertura.\nParágrafo Único. O prazo previsto neste artigo poderá ser prorrogado por igual período, quando as circunstâncias o exigirem.\nArt. 23. Os membros da Comissão, se necessário ao andamento do inquérito, ficarão dispensados do desempenho das atividades normais dos cargos ou funções, até entrega do relatório final.\nArt. 24. O inquérito administrativo obedecerá ao princípio do contraditório, assegurada ao investigado ampla defesa, com a utilização dos meios e recursos admitidos em direito.\nCAPÍTULO V DOS PRAZOS\nArt. 25. Na contagem dos prazos, salvo disposição em contrário, excluir-se-á o dia do começo e incluir-se-á o dia do vencimento; se este cair em dia feriado, ou de suspensão total ou parcial do expediente, o prazo considerar-se-á prorrogado até o primeiro dia útil seguinte.\n§ 1º Atendida a regra estabelecida neste artigo, os prazos que se iniciarem ou vencerem aos sábados serão prorrogados por um dia útil.\n§ 2º O prazo para a apresentação de defesa escrita, a que se refere o art. 42 desta Lei contar-se-á a partir:\nI - da data da juntada aos autos da Certidão de Notificação válida, a ser emitida pela Comissão ou da data da juntada aos autos do aviso de recebimento, o que ocorrer primeiro;\nII - da data da segunda publicação no órgão oficial, quando o responsável ou interessado não for localizado;\nIII - da data da ciência das partes nos casos de notificação feita por servidor ou terceiro devidamente designado.\n§ 3º As novas publicações, com retificações ou acréscimos, bem como as novas notificações ordenadas pelo Presidente ou pelo Secretário, importam devolução de prazo às partes.\n§ 4º Considera-se como data da publicação o primeiro dia útil seguinte ao da disponibilização da informação no órgão oficial.\nArt. 26. Os prazos previstos nesta Lei serão fixados como parâmetro para a prática dos atos, o seu excesso para a conclusão do processo administrativo disciplinar só causa nulidade se houver demonstração de prejuízo à defesa.\nCAPÍTULO VI DO IMPEDIMENTO E DA SUSPEIÇÃO\nArt. 27. Não poderá participar do processo administrativo disciplinar, cônjuge, companheiro ou parente do investigado, consanguíneo ou afim, em linha reta ou colateral, até o terceiro grau.\nParágrafo único. O Prefeito do Município do Cabo de Santo Agostinho designará nova Comissão, por meio de Decreto, substituindo exclusivamente no processo em epígrafe o funcionário impedido.\nArt. 28. Se o servidor designado nos termos do artigo 5º desta Lei tiver motivo para dar-se por suspeito, declará-lo-á, em ofício, ao Secretário Municipal de Assuntos Jurídicos dentro de quarenta e oito horas, contadas da publicação da portaria de abertura do processo administrativo disciplinar.\n§1º Considerar-se-á procedente a arguição, quando o funcionário designado demonstrar ser parente, consanguíneo ou afim, até o 3º grau, ou alegar ser amigo íntimo ou inimigo capital de qualquer dos investigados.\n§2º Procedente a suspeição, o Prefeito do Município do Cabo de Santo Agostinho designará nova Comissão, por meio de Decreto, substituindo exclusivamente no processo em epígrafe o funcionário suspeito.\n§3º A improcedência da suspeição será imediatamente comunicada ao funcionário e o obrigará a permanecer na Comissão.\nArt. 29. Caberá ao investigado arguir, de imediato, a suspeição de qualquer membro da Comissão, desde que se configure com relação ao arguente uma das hipóteses previstas no parágrafo 1º do artigo 28 desta Lei.\n§1º A arguição será dirigida por escrito ao presidente da Comissão, que dela dará conhecimento imediato ao arguido, para confirmá-la ou negá-la por escrito.\n§2º Julgada procedente a suspeição, o presidente da Comissão solicitará ao Prefeito do Município a substituição do funcionário suspeito.\n§3º Julgada improcedente a suspeição, o presidente da Comissão dará conhecimento do incidente à autoridade referida no parágrafo segundo deste artigo para decisão final.\n§4º Se o arguido de suspeição for o presidente, as atribuições definidas nos parágrafos anteriores deste artigo serão exercidas pelo secretário da Comissão.\nArt. 30. O funcionário designado para substituir o membro suspeito atuará apenas no processo em que for nomeado, não fazendo jus à gratificação prevista nesta Lei.\nCAPÍTULO VII DO PROCEDIMENTO\nSEÇÃO I DISPOSIÇÕES GERAIS\nArt. 31. A Comissão exercerá suas atividades com independência e imparcialidade, assegurado o sigilo necessário à elucidação do fato ou exigido pelo interesse da administração e deverá proceder a todas as diligências, convenientes, inclusive inquirições, recorrendo a técnicos e peritos, quando necessário.\nParágrafo único. As reuniões e as audiências da Comissão terão caráter reservado.\nArt. 32. O processo administrativo disciplinar obedecerá ao princípio do contraditório, conforme o art. 24 desta Lei.\nArt. 33. O processo administrativo disciplinar se desenvolve nas seguintes fases:\nI - instauração, com a publicação da portaria de abertura no órgão oficial;\nII - instrução, defesa e relatório;\nIII - julgamento.\nParágrafo único. Na fase da instrução, a Comissão promoverá a tomada de depoimentos, acareações, investigações e diligências cabíveis, objetivando a coleta de prova, recorrendo, quando necessário, a técnicos e peritos, de modo a permitir a completa elucidação dos fatos.\nArt. 34. É assegurado ao servidor o direito de arrolar e reinquirir testemunhas, produzir provas e contraprovas e formular quesitos, quando se tratar de prova pericial.\n§1º O presidente da Comissão poderá denegar pedidos considerados impertinentes, meramente protelatórios, ou de nenhum interesse para o esclarecimento dos fatos.\n§2º Será indeferido o pedido de prova pericial, quando a comprovação do fato independer de conhecimento especial de perito.\nArt. 35. Antes de encerrar a instrução e a fim de permitir ao investigado ampla defesa, a Comissão indicará as irregularidades ou infrações a ele atribuídas, fazendo remissão aos documentos e depoimentos e às correspondentes folhas dos autos.\nSEÇÃO II DA CONVOCAÇÃO\nArt. 36. As partes envolvidas no processo, inclusive as testemunhas, serão convocadas a depor na Comissão de Sindicância e Inquérito Administrativo por telefone, telegrama, via postal com aviso de recebimento ou outro meio que assegure a certeza da ciência do interessado.\n§1º Cabe ao servidor público manter os dados de seu cadastro atualizados junto ao setor de recursos humanos pertinente, de forma que se considera válida a notificação da CSIND dirigida a endereço fornecido pelo próprio servidor à Administração Pública, ainda que diverso do que ele efetivamente resida.\n§2º O investigado que faltar injustificadamente às convocações confirmadas por 03 (três) vezes ou dificultar a marcação, terá seu depoimento pessoal dispensado, nos termos do parágrafo quarto do artigo 37 desta Lei.\n§3º Se a parte envolvida, regularmente notificada para colaborar com o processo, deixar de comparecer sem motivo justo, o presidente comunicará o fato ao chefe da repartição onde aquele tiver exercício, para as providências cabíveis, com base no artigo 193, incisos V e VIII da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990.\n§4º O investigado fornecerá os dados atualizados da(s) testemunha(s) arrolada(s) por ele.\n§5º O número de testemunhas arroladas não pode ser superior a 10 (dez), sendo 3 (três), no máximo, para a prova de cada fato.\n§6º Se a testemunha arrolada pelo investigado for regularmente notificada e deixar de comparecer sem motivo justo ou causar embaraço à marcação da ouvida, o presidente comunicará o fato ao investigado e poderá conceder 10 (dez) dias úteis para o comparecimento da testemunha, sob pena desta ter o depoimento dispensado.\nSEÇÃO III DAS PROVAS\nArt. 37. Os depoimentos serão prestados oralmente e reduzidos a termo, não sendo lícito à testemunha e ao investigado trazê-lo por escrito.\n§1º As testemunhas serão inquiridas separadamente.\n§2º Na hipótese de depoimentos contraditórios ou que se infirmem, proceder-se-á à acareação entre os depoentes.\n§3º Ao investigado será dada a oportunidade de prestar depoimento junto à Comissão.\n§4º No caso de recusa do investigado em produzir depoimento nos termos do parágrafo terceiro deste artigo, a Comissão lavrará Certidão dispensando sua ouvida\n§5º Os depoimentos poderão ser realizados por chamada telefônica ou vídeochamada, nos casos de impossibilidade de comparecimento presencial da parte, sendo emitida Certidão pela Comissão a fim de comprovar a veracidade do fato.\n§6º Ao final do depoimento realizado por chamada telefônica ou vídeochamada, a Comissão fará a leitura da ouvida reduzida a termo para anuência da parte, que poderá solicitar sua alteração imediata, durante a ligação.\n§7º A parte disponibilizará um e-mail ou contato hábil a receber o depoimento reduzido a termo e após o envio pela Comissão, deverá devolver assinado em até 10 (dez) dias, sob pena de ser certificado e juntado aos autos o Termo reduzido.\nArt. 38. As perícias serão realizadas, sempre que possível, por perito oficial ou funcionário público que tiver habilitação técnica.\n§1º Inexistindo perito oficial ou funcionário público nas condições de que trata o caput deste artigo, o exame será realizado por pessoa idônea, escolhida, de preferência, entre as que tiverem habilitação técnica.\n§2º Ressalvada a hipótese de perito oficial, os demais prestarão perante o presidente da Comissão, o compromisso de bem e fielmente desempenhar o encargo, sob pena de responsabilidade.\n§3º Desde que acarrete despesa, a realização de perícia por perito não oficial depende de autorização prévia de autoridade competente.\nArt. 39. Quando houver dúvida sobre a sanidade mental do investigado, a Comissão proporá à autoridade competente que ele seja submetido a exame por junta médica oficial, da qual participe pelo menos um médico psiquiatra.\nParágrafo único. O laudo pericial será encaminhado à CSIND para ser acrescentado ao processo administrativo disciplinar.\nArt. 40. Só poderá ser recusada a anexação de documento aos autos por decisão fundamentada.\nSEÇÃO IV DA DEFESA\nArt. 41. Identificado o responsável e apuradas a natureza e a extensão das irregularidades, a Comissão relacionará as infrações a ele atribuídas, fazendo remissão aos documentos e depoimentos e às correspondentes folhas dos autos.\nSUBSEÇÃO I DA CITAÇÃO DO INVESTIGADO\nArt. 42. Cumprido o disposto no artigo 41 desta Lei, o presidente da Comissão determinará a citação do investigado para no prazo de 10 (dez) dias úteis, observando-se o artigo 25 desta Lei, apresentar defesa escrita, sendo-lhe facultada vista do processo na repartição, podendo a Comissão entregar cópia ao interessado.\n§1º No caso de dois ou mais investigados, o prazo será comum e de 20 (vinte) dias úteis.\n§2º Achando-se o investigado em lugar incerto, será citado 02 (duas) vezes por edital, publicado no órgão oficial, para apresentar defesa no prazo de 15 (quinze) dias úteis a partir da data da segunda publicação.\n§3º Mediante requerimento do investigado, o prazo de defesa poderá ser prorrogado pelo dobro, para diligências reputadas imprescindíveis.\n§4º No caso de recusa do investigado em apor o ciente na cópia da citação (Certidão de Notificação), o prazo para defesa contar-se-á da data declarada pelo membro da Comissão que promoveu a diligência, certificando-se o ato.\nArt. 43. O investigado que mudar de residência fica obrigado a comunicar à Comissão o lugar onde poderá ser encontrado, nos termos do §1º do artigo 36 desta Lei.\nSUBSEÇÃO II DA REVELIA\nArt. 44. Considerar-se-á revel o investigado que, regularmente citado, não apresentar defesa no prazo legal.\n§1o A revelia será declarada por termo nos autos do processo e devolverá o prazo para a defesa dativa.\n§2o Para defender o investigado revel, a Comissão designará um servidor como defensor dativo, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do investigado.\nArt. 45. Com a defesa, o investigado oferecerá as provas que tiver, podendo ainda, requerer as diligências necessárias à comprovação de suas alegações.\nSEÇÃO V DO RELATÓRIO\nArt. 46. Recebida a defesa de todos os investigados e realizadas as diligências, a Comissão elaborará relatório minucioso, onde resumirá as peças principais dos autos e mencionará as provas em que se baseou para formar a sua convicção.\n§1º O relatório concluirá pela inocência ou responsabilidade dos investigados, indicando, neste caso as disposições legais transgredidas, bem como as circunstâncias agravantes ou atenuantes e propondo as penalidades cabíveis.\n§2º Na hipótese de prejuízo à Fazenda Pública, o relatório determinará o seu montante e indicará os modos de ressarcimento, quando as circunstâncias da investigação possibilitarem.\nArt. 47. Concluído o relatório, será o processo remetido sob protocolo à autoridade que solicitou a abertura do processo.\nSEÇÃO VI DO JULGAMENTO\nArt. 48. No prazo de 30 (trinta) dias, contados do recebimento do processo, a autoridade julgadora proferirá a sua decisão, propondo a quem de direito as sanções e providências que escaparem à sua competência.\n§1º Não decidido o processo no período estabelecido neste artigo o investigado reassumirá automaticamente o exercício do cargo ou função se dele estiver afastado, respeitado o prazo previsto no artigo 17 desta Lei.\n§2º Havendo mais de um investigado e diversidade de sanções, caberá a decisão à autoridade competente para a imposição da pena mais grave.\n§3º Se a penalidade prevista for a demissão ou cassação de aposentadoria ou disponibilidade, a aplicação da penalidade caberá ao Prefeito.\n§4º Reconhecida pela Comissão a inocência do servidor, a autoridade que solicitou a instauração do processo determinará o seu arquivamento, salvo se flagrantemente contrária à prova dos autos.\nArt. 49. O julgamento acatará o relatório da Comissão, salvo quando contrário às provas dos autos.\nParágrafo único. Quando o relatório da Comissão contrariar as provas dos autos, a autoridade julgadora poderá, motivadamente, agravar a penalidade proposta, abrandá-la ou isentar o servidor de responsabilidade.\nArt. 50. Verificada a ocorrência de vício insanável, a autoridade que solicitou a instauração do processo ou outra de hierarquia superior declarará a sua nulidade, total ou parcial, e ordenará, no mesmo ato, a abertura de novo processo.\n§1o O julgamento fora do prazo legal não implica nulidade do processo.\n§2o A autoridade julgadora que der causa à prescrição de que trata o art. 209, §1o, será responsabilizada na forma do Capítulo IV, do Título V, da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990.\nArt. 51. Extinta a punibilidade pela prescrição, a autoridade julgadora determinará o registro do fato nos assentamentos individuais do servidor.\nParágrafo único. A pena aplicada ao servidor, após a conclusão do processo administrativo disciplinar nos termos desta Lei, deve ser removida dos assentamentos funcionais após dois anos de seu cumprimento.\nArt. 52. Em qualquer fase do inquérito, será permitida a intervenção de advogado constituído pelo investigado.\nArt. 53. O servidor que responder a processo administrativo disciplinar só poderá ser exonerado a pedido, ou aposentado voluntariamente, após a conclusão do processo e o cumprimento da penalidade, acaso aplicada.\nParágrafo único. Ocorrida a exoneração de que trata o inciso II, alínea b, do art. 82 da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990, o ato será convertido em demissão, se for o caso.\nArt. 54. Tratando-se de crime, a autoridade que solicitar a instauração do processo administrativo disciplinar comunicará o fato à autoridade policial.\nParágrafo único. Verificada no curso do processo a existência de crime, o presidente da Comissão comunicará o fato à autoridade que solicitou a sua instauração, para os fins previstos neste artigo.\nArt. 55. A decisão que reconhecer a prática de infração capitulada na lei penal determinará, sem prejuízo de aplicação das sanções administrativas, a remessa de cópia do inquérito à autoridade competente, ficando o processo original na repartição.\nCAPÍTULO VIII DO TERMO DE AJUSTAMENTO DE CONDUTA\nArt. 56. Os órgãos do Poder Executivo Municipal, pertencentes à Administração Pública Direta, poderão celebrar, nos casos de infração disciplinar de menor potencial ofensivo, Termo de Ajustamento de Conduta - TAC, desde que atendidos os requisitos previstos nesta Lei, conforme o modelo no Anexo Único desta Lei.\n§1º O TAC consiste em procedimento administrativo voltado à resolução consensual de conflitos.\n§2º Considera-se infração disciplinar de menor potencial ofensivo a conduta punível com advertência ou suspensão de 30 dias, nos termos do art. 199, parágrafo único e artigo 202 da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990.\n§3º No caso de servidor público não ocupante de cargo efetivo o TAC somente poderá ser celebrado nas infrações puníveis com a penalidade de advertência.\nArt. 57. O TAC somente será celebrado quando o investigado:\nI - Não tenha registro vigente de penalidade disciplinar em seus assentamentos funcionais;\nII - Não tenha firmado TAC nos últimos dois anos, contados desde a publicação do instrumento;\nIII - Tenha ressarcido, ou se comprometido a ressarcir, eventual dano causado à Administração Pública.\nParágrafo único. O eventual ressarcimento ou compromisso de ressarcimento de dano causado à Administração Pública deve ser comunicado à Secretaria Executiva de Administração e Recursos Humanos desta entidade para aplicação, se for o caso, do disposto no artigo 140 da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990.\nArt. 58. Por meio do TAC o agente público interessado se compromete a ajustar sua conduta e a observar os deveres e proibições previstos na legislação vigente.\nArt. 59. São competentes para celebração do TAC os Secretários Municipais, os Secretários Executivos e os Superintendentes, a quem o agente público for subordinado.\nArt. 60. A proposta de TAC poderá:\nI - Ser oferecida de ofício pelas autoridades mencionadas no artigo 59 desta Lei;\nII - Ser sugerida pela Comissão Permanente de Sindicância e Inquérito Administrativo;\nIII - Ser apresentada pelo agente público interessado.\n§1º Em procedimentos disciplinares em curso, o pedido de TAC poderá ser feito pelo interessado à autoridade que solicitou a abertura do inquérito em até 10 (dez) dias após o recebimento da notiﬁcação de sua condição de investigado.\n§2º Na hipótese de anuência da autoridade competente no caso do parágrafo 1º deste artigo, o processo administrativo disciplinar será suspenso até o cumprimento do que fora acordado no TAC, podendo ser reaberto a pedido da autoridade.\n§3º O pedido de celebração de TAC apresentado pela Comissão Permanente de Sindicância e Inquérito Administrativo ou pelo interessado poderá ser, motivadamente, indeferido.\n§4º A autoridade competente para celebrar o TAC poderá propô-lo a qualquer tempo, mas ﬁxará no mesmo ato o prazo de 10 (dez) dias para a manifestação do agente público interessado.\nArt. 61. O TAC deverá conter:\nI - A qualificação do agente público envolvido;\nII - Os fundamentos de fato e de direito para sua celebração;\nII - A descrição das obrigações assumidas;\nIV - O prazo e o modo para cumprimento das obrigações;\nV - A forma de fiscalização das obrigações assumidas.\n§1º As obrigações estabelecidas pela Administração devem ser proporcionais e adequadas à conduta praticada, visando mitigar a ocorrência de nova infração e compensar eventual dano.\n§2º As obrigações estabelecidas no TAC poderão compreender, dentre outras:\nI - Reparação do dano causado;\nII - Retratação do interessado;\nIII - Participação de cursos visando à correta compreensão dos seus deveres e proibições ou à melhoria da qualidade do serviço desempenhado;\nIV - Acordo relativo ao cumprimento de horário de trabalho e compensação de horas não trabalhadas;\nV - Cumprimento de metas de desempenho;\nVI - Sujeição a controles específicos relativos à conduta irregular praticada.\n§ 3º O prazo de cumprimento do TAC não poderá ser superior a 2 (dois) anos.\n§4º A inobservância das obrigações estabelecidas no TAC caracteriza o descumprimento dos deveres previstos no artigo 193, incisos V a VII da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990.\nArt. 62. Após celebração do TAC, será publicado extrato em boletim interno ou Diário oficial, contendo:\nI - O número do processo;\nII - O nome do servidor celebrante; e\nIII - A descrição genérica do fato.\n§ 1º A celebração do TAC será comunicada à chefia imediata do agente público interessado, com o envio de cópia do termo, para acompanhamento do seu efetivo cumprimento.\n§ 2º O TAC será acessado restritivamente até seu efetivo cumprimento ou até a conclusão do processo disciplinar decorrente do seu descumprimento.\nArt. 63. O TAC será registrado nos assentamentos funcionais do agente público interessado.\n§ 1º Declarado o cumprimento das condições do TAC pela chefia imediata do agente público interessado, não será instaurado procedimento disciplinar pelos mesmos fatos objeto do ajuste.\n§2º No caso de descumprimento do TAC, a chefia adotará imediatamente as providências necessárias à instauração ou continuidade do respectivo procedimento disciplinar, sem prejuízo da apuração relativa à inobservância das obrigações previstas no ajustamento de conduta.\n§3º A celebração do TAC suspende a prescrição até o recebimento pela autoridade celebrante da declaração a que se refere o parágrafo 1º deste artigo, nos termos do artigo 199, inciso I, da Lei Federal nº 10.406/2002.\nArt. 64. É nulo o TAC firmado sem os requisitos da presente Lei.\nParágrafo único. A autoridade que conceder irregularmente o benefício do TAC poderá ser responsabilizada na forma do Capítulo IV, do Título V, da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990.\nTÍTULO III DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt. 65. Nos casos omissos, a Comissão Permanente de Sindicância e Inquérito Administrativo decidirá em deliberação conjunta com o Secretário Municipal de Assuntos Jurídicos para tomar as medidas cabíveis.\nArt. 66. Esta Lei entrará em vigor na data de sua publicação.\nArt. 67. Ao entrar em vigor esta Lei, suas disposições se aplicarão desde logo aos processos administrativos disciplinares em curso no estado em que se encontrarem.\nArt. 68. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\nArt. 69. Os artigos 189 e 214 a 241 da Lei Estadual nº 6.123/1968, recepcionada pela Lei Municipal nº 1.554/1990, não se aplicam ao processo administrativo disciplinar regulamentado nesta Lei.\nArt. 70. Fica revogado o artigo 26 da Lei Municipal nº 2.046/2003.\nPalácio Joaquim Nabuco, em 26 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.810, de 26 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03809",
+   "short": "Lei 3809/2022",
+   "title": "Lei nº 3.809, de 6 de outubro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4852",
+   "first_law": "lei-2022-03809",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-27",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4852/lei-3.809-_2022.pdf",
+     "sha256": "be221ec74d0fd1cfd375588f97a1ae9d5f0c33c8431470e4b2a3a684e2d890c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.809, DE 06 DE OUTUBRO DE 2022 LEI Nº 3.809, DE 06 DE OUTUBRO DE 2022.\nEstabelece as diretrizes orçamentárias do Município do Cabo de Santo Agostinho para o exercício de 2023 e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES, DEFINIÇÕES E CONCEITOS.\n## Seção I Das Disposições Preliminares\nArt. 1º Ficam estabelecidas, em cumprimento as disposições constantes no inciso II do art. 165 da Constituição da República, no inciso I, do § 1º do art. 124 da Constituição do Estado de Pernambuco e no inciso II do art. 78 da Lei Orgânica Municipal, as diretrizes orçamentárias do Município para 2023, compreendendo:\nI - disposições preliminares, orientações gerais e transparência;\nII - metas e prioridades da administração;\nIII - estrutura, organização e elaboração do orçamento municipal;\nIV - receitas e alterações na legislação tributária;\nV - execução da despesa;\nVI - transferências de recursos às entidades públicas e privadas;\nVII - procedimentos sobre dívidas, inclusive com órgãos previdenciários;\nVIII - celebração de operações de crédito;\nIX - contingenciamento de despesas e critérios para limitação de empenho;\nX - controle de custos e avaliação de resultados;\nXI - disposições gerais e transitórias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## Seção II Das Normas, Definições e Conceitos\nArt. 2º Aplicam-se, na elaboração e execução da Lei Orçamentária de 2023, as normas e procedimentos constantes nos seguintes instrumentos:\nI - Lei Complementar nº 101, de 4 de maio de 2000;\nII - Lei Federal nº 4.320, de 17 de março de 1964;\nIII - Manual de Contabilidade Aplicada ao Setor Público - MCASP, 9ª edição a partir de 2022, aprovado pela Portaria Interministerial STN/SPREV/ME/MTP nº 119, de 4 de novembro de 2021, pela Portaria da Secretaria do Tesouro Nacional - STN nº 1.131, de 4 de novembro de 2021 e atualizações;\nIV - Manual de Demonstrativos Fiscais, 13ª edição, aplicado à União aos Estados, ao Distrito Federal e Municípios a partir do exercício de 2023, aprovado pela Portaria da Secretaria do Tesouro Nacional - STN nº 1.447, de 14 de junho de 2022.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para os efeitos desta Lei entende-se como:\nI - Órgão, unidade de atuação integrante da estrutura da Administração Pública;\nII - Entidade, unidade de atuação dotada de personalidade jurídica;\nIII - Agente público, indivíduo que, em virtude de eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, exerce mandato, cargo, emprego ou função em pessoa jurídica integrante da Administração Pública;\nIV - Categoria de Programação, consiste no detalhamento das despesas das unidadesorçamentáriaspor função, subfunção, programa e ação, compreendendo:\na) Programa, o instrumento de organização da atuação governamental que articula um conjunto de ações que concorrem para a concretização de um objetivo comum preestabelecido, mensurado por indicadores instituídos no Plano Plurianual (PPA), visando à solução de um problema ou o atendimento de determinada necessidade ou demanda da sociedade;\nb) Ações são operações das quais resultam produtos, na forma de bens ou serviços, que contribuem para atender ao objetivo de um programa, especificadas no orçamento através de projetos e atividades;\nc) Projeto, o instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resulta um produto que concorre para a expansão ou o aperfeiçoamento da ação de Governo;\nd) Atividade, o instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto necessário à manutenção da ação de Governo;\ne) Operação Especial, corresponde às despesas que não contribuem para a manutenção das ações de governo, das quais não resulta um produto, e não gera contraprestação direta sob a forma de bens ou serviços;\nV - Reserva de Contingência, compreende o volume de recursos orçamentários destinado ao atendimento de passivos contingentes, riscos e eventos imprevistos que serão utilizados como fonte de recursos orçamentários para abertura de créditos adicionais;\nVI - Transferência, a entrega de recursos financeiros a outro ente da Federação, a consórcios públicos ou a entidades privadas;\nVII - Delegação de execução, consiste na entrega de recursos financeiros a outro ente da Federação ou a consórcio público para execução de ações de responsabilidade ou competência do Município delegante;\nVIII - Despesa Obrigatória de Caráter Continuado é a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixou para o ente a obrigação legal de sua execução por período superior a dois exercícios;\nIX - Execução Física, a realização da obra, fornecimento do bem ou prestação do serviço;\nX - Execução Orçamentária, o empenho e a liquidação da despesa, inclusive sua inscrição em restos a pagar;\nXI - Execução Financeira, o pagamento da despesa, inclusive dos restos a pagar;\nXII - Riscos Fiscais são conceituados como a possibilidade da ocorrência de eventos que venham a impactar negativamente nas contas públicas;\nXIII - Passivos Contingentes, decorrem de compromissos firmados pelo governo em função de lei ou contrato e que dependem da ocorrência de um ou mais eventos futuros para gerar compromissos de pagamentos;\nXIV - Contingência Passiva é uma possível obrigação presente cuja existência será confirmada somente pela ocorrência de um ou mais eventos futuros que não estão totalmente sob o controle da entidade;\nXV - Programação Financeira e Cronograma de Desembolso, consiste na compatibilização do fluxo de pagamentos com o fluxo dos recebimentos, visando ao ajuste da despesa fixada às novas projeções de resultados da arrecadação, para atender aos artigos 8º e 9º da Lei Complementar nº 101, de 4 de maio de 2000;\nXVI - Classificação por Fonte/Destinação de Recursos, tem como objetivo identificar as fontes de financiamento dos gastos públicos, associando, no orçamento, fontes de receita à determinadas despesas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPÍTULO II DAS ORIENTAÇÕES GERAIS E DA TRANSPARÊNCIA\n## Seção Única Das Orientações Gerais e da Transparência\nArt. 4º Deverão ser assegurados os princípios da justiça, da transparência, da publicidade, da participação popular, do controle social, da sustentabilidade e da gestão fiscal, na elaboração e execução do orçamento municipal.\n§ 1º São instrumentos de transparência da gestão fiscal, aos quais será dada ampla divulgação, inclusive em meios digitais de acesso público:\nI - os planos, orçamentos e leis de diretrizes orçamentárias;\nII - o balanço geral das contas anuais e pareceres prévios emitidos pelo Tribunal de Contas do Estado de Pernambuco;\nIII - os Relatórios Resumidos de Execução Orçamentária;\nIV - os Relatórios de Gestão Fiscal;\nV - os sistemas de acompanhamento da execução orçamentária e financeira, disponibilizados pela internet, de amplo acesso público;\nVI - o Portal da Transparência;\nVII - demais disposições constantes na Resolução TCE-PE nº 33, de 6 de junho de 2018 e suas atualizações.\n§ 2º Serão realizadas audiências públicas no período de elaboração da revisão da parcela anual do Plano Plurianual - PPA 2022/2025, para o exercício de 2023 e da Lei Orçamentária Anual.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Poder Executivo através da Secretaria Executiva de Finanças e Arrecadação demonstrará e avaliará o cumprimento das metas fiscais de cada quadrimestre de 2023, em audiência pública.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Até 5 (cinco) dias úteis após o envio da proposta orçamentária para 2023 à Câmara Municipal, o Poder Executivo publicará em seu Portal da Transparência na internet cópia integral do projeto da Lei Orçamentária e seus anexos.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "## CAPÍTULO III DAS PRIORIDADES, METAS E RISCOS FISCAIS\n## Seção I Das Prioridades e Metas\nArt. 7º Cumprindo as disposições do art.81, da Lei Orgânica Municipal, e do art. 4º da Lei Complementar nº 101, de 4 de maio de 2000, são estabelecidas as prioridades e metas da Administração Municipal, constante deste Lei e seus anexos, que terão precedência na alocação de recursos na Lei Orçamentária e na sua execução, não se constituindo, todavia, em limite à programação financeira.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A elaboração e aprovação do Projeto de Lei Orçamentária e a execução da respectiva Lei, deverão ser compatíveis com a obtenção de equilíbrio das contas públicas e metas previstas no Anexo II de Metas Fiscais, que poderão ser revistas em função de modificações na política macroeconômica e na conjuntura econômica nacional.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As metas fiscais poderão ser revistas por Lei, diante de situação de baixo crescimento econômico e de elevação dos índices inflacionários, com repercussão nas receitas e despesas públicas.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. Poderá haver, durante a execução orçamentária, compensação entre as metas estabelecidas para os Orçamentos Fiscal e da Seguridade Social, respeitadas as disposições dos artigos 167 e 212 da Constituição Federal e regras da Lei Complementar nº 141, de 13 de janeiro de 2012.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## Seção II Do Anexo de Prioridades\nArt. 11. As prioridades para elaboração e execução do Orçamento Municipal integram está Lei por meio do ANEXO I - Anexo de Prioridades, onde constam as escolhas prioritárias do governo e da sociedade\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. As ações prioritárias constarão do orçamento e serão executadas durante o exercício de 2023, de acordo com a disponibilidade de recursos, em consonância com o Plano Plurianual 2022/2025 revisado para 2023 e a programação orçamentária aprovada.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Terão prioridade os projetos em andamento e as atividades destinadas ao funcionamento dos órgãos e entidades que integram os Orçamentos, Fiscal e da Seguridade Social, serviços essenciais, despesas decorrentes de obrigações constitucionais e legais, os quais terão precedência na alocação de recursos.\nAr. 14. São destacados no Anexo IV desta Lei os Demonstrativos de Obras em Execução, de Despesas de Conservação do Patrimônio Público e dos Novos Projetos, em cumprimento ao disposto no art. 45 da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "## Seção III Do Anexo de Metas Fiscais\nArt. 15. O Anexo de Metas Fiscais, estabelecido pelo § 1º do art. 4º da Lei Complementar nº 101/2000, que integra esta Lei através do ANEXO II, dispõe sobre as metas anuais, em valores constantes e correntes, relativas a receitas e despesas, os resultados nominal e primário, o montante da dívida pública, para o exercício de 2023 e para os dois seguintes, bem como avaliação das metas do exercício anterior, por meio dos seguintes demonstrativos:\nI - Demonstrativo 1: Metas Anuais de Receitas e Despesas;\nII - Demonstrativo 2: Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior;\nIII - Demonstrativo 3: Metas Fiscais Atuais Comparadas com Metas Fiscais Fixadas nos três Exercícios Anteriores;\nIV - Demonstrativo 4: Evolução do Patrimônio Líquido;\nV - Demonstrativo 5: Origem e Aplicação dos Recursos Obtidos com a Alienação de Ativos;\nVI - Demonstrativo 6: Avaliação da Situação Financeira e Atuarial do Regime Próprio de Previdência Social;\nVII - Demonstrativo 7: Estimativa e Compensação da Renúncia de Receita;\nVIII - Demonstrativo 8: Margem de Expansão das Despesas Obrigatórias de Caráter Continuado.\n§ 1º As informações da situação atuarial do Regime Próprio de Previdência Social, de que trata o inciso VI do caput deste artigo, originam-se de relatório elaborado por atuário, inscrito no Instituto Brasileiro de Atuária - IBA.\n§ 2º O Anexo de Metas Fiscais abrange os órgãos da administração direta, entidades da administração indireta e fundos especiais que recebem recursos dos Orçamentos Fiscal e da Seguridade Social, inclusive sob a forma de subvenções para pagamento de pessoal e custeio, ou auxílio para pagamento de despesas de capital.\n§3º A metodologia e as memórias de cálculo, relativas aos valores dos demonstrativos desta Lei, segue as disposições do MDF 13ª edição, publicado pela Secretaria do Tesouro Nacional e integram o ANEXO II.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "## Seção IV Do Anexo de Riscos Fiscais\nArt. 16. O Anexo de Riscos Fiscais, ANEXO III desta Lei, dispõe sobre a avaliação dos passivos contingentes capazes de afetar as contas públicas e informa as providências a serem tomadas, caso os riscos se concretizem.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. Os recursos da reserva de contingência serão destinados ao atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos, consoante disposições da alínea \"b\" do inciso III, do art. 5º da Lei Complementar nº 101/2000.\n§ 1º Serão destinados no orçamento recursos exclusivamente do orçamento fiscal para a reserva de contingência de pelo menos 1% (um por cento) da receita corrente líquida estimada.\n§ 2º Na hipótese de não utilização da reserva de contingência nos fins previstos no art. 5º, inciso III, alínea \"b\" da Lei Complementar nº 101/2000, a reserva poderá ser usada como recursos orçamentários para abertura de créditos adicionais a partir de julho de 2023, nos termos do inciso III, do § 1º do art. 43 da Lei Federal nº 4.320, de 1964.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "## Seção V Das Obras em Execução, da Conservação do Patrimônio e dos Novos Projetos\nArt. 18. Terão prioridade os projetos em andamento e as atividades destinadas ao funcionamento dos órgãos e entidades que integram os Orçamentos, Fiscal e da Seguridade Social, serviços essenciais, despesas decorrentes de obrigações constitucionais e legais, os quais terão precedência na alocação de recursos orçamentários.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. O Demonstrativo de Obras em Execução e Despesas de Conservação do Patrimônio Público, que integra esta Lei por meio do ANEXO IV, destina-se ao atendimento ao dispõe no art. 45 da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "## Seção VI Da Avaliação, do Cumprimento de Metas e do Equilíbrio Fiscal\nArt. 20. Durante a execução orçamentária, o acompanhamento do cumprimento das metas será feito com base nas informações do Relatório Resumido de Execução Orçamentária, para cada bimestre e do Relatório de Gestão Fiscal, relativo a cada quadrimestre, publicados nos termos da legislação vigente.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes promoverão, por ato próprio e nos montantes necessários, nos trinta dias subsequentes, limitação de empenho e movimentação financeira, segundo os critérios fixados nesta Lei.\n§ 1º A programação financeira e o cronograma de desembolso, estabelecidos no art. 8º da Lei Complementar 101/2000, serão aprovados por Decreto Executivo até 30 (trinta) dias após a publicação da Lei Orçamentária Anual/2023.\n§ 2º O demonstrativo da avaliação do cumprimento das metas fiscais do exercício anterior integra o Anexo de Metas Fiscais desta Lei.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. Poderão ser redefinidos a programação financeira e o cronograma de desembolso no decorrer do exercício, para preservar o equilíbrio fiscal.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "## CAPÍTULO IV ESTRUTURA, ORGANIZAÇÃO E ELABORAÇÃO DOS ORÇAMENTOS\n## Seção I Das Classificações Orçamentárias\nArt. 23. Na elaboração dos orçamentos será obedecida a classificação constante do Manual de Contabilidade Aplicada ao Setor Público, vigente para o exercício de 2023, publicado pela Secretaria do Tesouro Nacional, citado no inciso III do art. 2º desta Lei.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. Será adotada a classificação de receita orçamentária de utilização obrigatória pelos entes da Federação, padronizada pela Secretaria do Tesouro Nacional, inclusive vinculação às fontes/destinação de recursos.\nAr. 25. A proposta orçamentária será apresentada e executada com a classificação orçamentária até a modalidade de aplicação.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26. As dotações relativas à classificação orçamentária encargos especiais vinculam-se ao programa Operações Especiais, identificado no Orçamento por zeros e na Função 28 (vinte e oito), destinam-se a custear os encargos especiais, para suportar as despesas com:\nI - Amortização de dívidas, juros e encargos de dívidas;\nII - Precatórios e sentenças judiciais;\nIII - Indenizações;\nIV - Restituições, inclusive de saldos de convênios;\nV - Ressarcimentos;\nVI - Amortização de dívidas previdenciárias;\nVII - Outros encargos especiais.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. A demonstração de compatibilidade da programação orçamentária, com os objetivos e metas desta Lei, será feita por meio de anexo que integrara a Lei Orçamentária.\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "## Seção II Da Organização dos Orçamentos\nArt. 28. Os orçamentos, fiscal e da seguridade social, compreenderão as programações dos Poderes Legislativo e Executivo, seus fundos, órgãos e entidades da administração direta e indireta do Município.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. O orçamento da seguridade social, compreendendo as áreas de saúde, previdência e assistência social, será elaborado de forma integrada nos termos do § 2º do art. 195 da Constituição Federal, assegurada a cada área a gestão de seus recursos.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Cada projeto, atividade ou operação especial terá identificada a função e a subfunção às quais se vinculam, codificadas de acordo com a regulamentação vigente e apresentará as dotações orçamentárias, por modalidade de aplicação e fonte de recursos, relacionados com os seguintes grupos de despesa:\nI - Grupo 1 - Pessoal e Encargos Sociais;\nII - Grupo 2 - Juros e Encargos de Dívida;\nIII - Grupo 3 - Outras Despesas Correntes;\nIV - Grupo 4 - Investimentos;\nV - Grupo 5 - Inversões Financeiras;\nVI - Grupo 6 - Amortização de Dívidas;\nVII - Grupo 9 - Reserva do RPPS;\nVIII - Grupo 9 - Reserva de Contingência.\nParágrafo único. A reserva orçamentária do Regime Próprio de Previdência Social dos Servidores, prevista no art. 8º da Portaria Interministerial STN/SOF nº 163, de 04 de maio de 2001 e atualizações, será identificada pelo Grupo 9 de Natureza da Despesa e pela Modalidade de Aplicação 99.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Na elaboração da proposta orçamentária do Município, será assegurado o equilíbrio entre receitas e despesas, ficando vedada à consignação de crédito com finalidade imprecisa ou com dotação ilimitada e admitida a inclusão de projetos genéricos, compatíveis com o plano plurianual.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Constarão dotações na proposta orçamentária para as despesas relativas à amortização da dívida consolidada do Município e atendimento das metas de resultado nominal, assim como para o custeio de obrigações decorrentes do serviço da dívida pública.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. A lei orçamentária não consignará dotação de investimento com duração superior a um exercício financeiro que não esteja prevista no plano plurianual ou em lei que autorize a sua inclusão.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "Art. 34. Cada programa identificará os projetos, atividades e operações especiais necessários para atingir seus objetivos, especificando os respectivos valores, finalidade e as unidades orçamentárias responsáveis por sua realização.\nParágrafo único. A programação de cada órgão apresentará, por programa, as intervenções necessárias para atingir os seus objetivos sob a forma de projetos, atividades e operações especiais, com os respectivos valores e operações, não podendo haver alterações que modifiquem as finalidades estabelecidas.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. No orçamento, cada projeto, atividade ou operação especial terá identificada a função e a subfunção às quais se vinculam, com codificação de acordo com a classificação vigente e apresentará as dotações orçamentárias, detalhadas por fonte/destinação de recursos, por grupos de natureza de despesa e modalidades de aplicação.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "## Seção III Do Projeto de Lei Orçamentária Anual\nArt. 36. A proposta orçamentária, que o Poder Executivo encaminhará à Câmara Municipal de Vereadores, será constituída de:\nI - Texto do Projeto de Lei Orçamentária Anual;\nII - Anexos;\nIII - Mensagem do Chefe do Poder Executivo.\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "Art. 37. A composição dos anexos da Lei Orçamentária será feita por meio de quadros, tabelas e demonstrativos orçamentários, incluindo os anexos definidos pela Lei Federal nº 4.320/1964 e outros demonstrativos estabelecidos para atender disposições legais.\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. Acompanham a Lei Orçamentária Anual/2023 os seguintes quadros, demonstrativos e anexos:\nI - Quadro de discriminação da legislação da receita;\nII - Demonstrativo do efeito sobre receitas e despesas decorrentes de:\nAnistias;\nRemissões;\nBenefícios fiscais de natureza financeira e tributária.\nIII - Tabelas e demonstrativos:\nTabela explicativa da evolução da receita arrecadada nos exercícios de 2020, 2021 e orçada para 2022;\nTabela explicativa da evolução da despesa realizada nos exercícios de 2020, 2021 e fixada para 2022;\nQuadro demonstrativo consolidado da receita resultante de impostos e da despesa destinada a Manutenção e Desenvolvimento do Ensino, bem como o percentual orçado, consoante disposição do art. 212 da Constituição Federal;\nQuadro demonstrativo consolidado das receitas indicadas na Lei Complementar nº 141, de 3 de janeiro de 2012 e despesas fixadas na proposta orçamentária, destinada às ações e serviços públicos de saúde no Município;\nQuadro demonstrativo dos recursos destinados ao atendimento aos programas e ações de assistência à criança e ao adolescente;\nRelação de fontes de recursos.\nIV - Anexos da Lei Federal nº 4320, de 17 de março de 1964, que integrarão o orçamento:\nAnexo 1: Demonstrativo da receita e da despesa segundo a natureza;\nAnexo 2: Demonstrativo das receitas segundo as categorias econômicas;\nAnexo 2: Demonstrativo da despesa por categoria econômica e por unidade orçamentária;\nAnexo 6: Demonstrativo da despesa por programa de trabalho;\nAnexo 7: Demonstrativo dos Programas de Trabalho do Governo, indicando funções, subfunções, projetos e atividades;\nAnexo 8: Demonstrativo da despesa por funções, subfunções e programas conforme o vínculo;\nAnexo 9: Demonstrativo da despesa por órgãos e funções.\nV - Demonstrativo da compatibilidade da programação orçamentária, com as metas de receitas, despesas, resultado nominal e primário;\nVI - Demonstrativo do efeito sobre as receitas e despesas, decorrentes de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia, para atender ao disposições no § 6º do art. 165 da Constituição da República.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. A mensagem, que integra a proposta orçamentária, conterá:\nI - Análise da conjuntura econômica nacional enfocando os aspectos que influenciem o Município;\nII - Resumo da política econômica e social do Governo Municipal;\nIII - Justificativa da estimativa e da fixação de receitas e despesas;\nIV - Informações sobre a metodologia de cálculo e justificativa da estimativa da receita e da despesa fixada;\nV - Situação da dívida do Município, restos a pagar e compromissos financeiros exigíveis.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Não poderão ser incluídos na Lei orçamentária projetos novos com recursos provenientes da anulação de projetos em andamento.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. No projeto de lei orçamentária, as receitas e as despesas serão orçadas em moeda nacional, segundo os preços correntes vigentes em junho de 2022.\n§ 1º Considerar-se-ão os índices de inflação acumulada dos últimos doze meses na estimativa dos custos dos serviços, de manutenção e de funcionamento dos órgãos e entidades da administração municipal.\n§ 2º Na definição dos valores das dotações que integrarão a proposta orçamentária para 2023 serão consideradas as tendências dos indicadores econômicos e consideradas as projeções constantes no Anexo de Metas Fiscais desta Lei.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. As despesas e as receitas serão demonstradas de forma sintética e agregada, evidenciado o \"superávit\" corrente, no orçamento anual.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. O Projeto de Lei Orçamentária/2023 conterá reservas específicas destinadas às emendas parlamentares, para atender ao inciso VII do art. 77 da Lei Orgânica Municipal.\n§ 1º Para atender ao disposto no § 3º do art. 77 da Lei Orgânica Municipal a reserva parlamentar terá o percentual de 0,05% do orçamento para cada parlamentar.\n§ 2º As emendas parlamentares incluirão no orçamento as dotações que corresponderão ao valor estabelecido para as emendas, que será deduzido da reserva respectiva.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. Com fundamento no § 8º do art. 165 da Constituição Federal e nos artigos 7º e 43 da Lei Federal nº 4.320, de 17 de março de 1964, a Lei Orçamentária conterá autorização para o Poder Executivo proceder, mediante Decreto, à abertura de créditos suplementares até o limite de 30% (trinta por cento) da despesa fixada.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. Constarão da proposta orçamentária dotações para programas, projetos e atividades constantes do projeto de revisão do Plano Plurianual para 2023.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46. O Orçamento da Câmara Municipal de Vereadores, elaborado e encaminhado pelo Poder Legislativo, será incluído na proposta orçamentária, obedecendo a classificação orçamentária vigente.\n"
+      },
+      "art-0047": {
+       "label": "Art. 47",
+       "kind": "article",
+       "text": "## Seção IV Do Processamento e das Alterações\n## Subseção I Do Processamento e das Emendas\nArt. 47. A proposta orçamentária poderá ser emendada, respeitadas as disposições do art. 166, § 3º da Constituição da República, devendo o orçamento ser devolvido à sanção do Chefe do Poder Executivo devidamente consolidado, junto com todas as emendas e anexos.\n§ 1º As emendas deverão ser compatíveis com o plano plurianual e ser indicados os recursos para execução das despesas nas dotações respectivas.\n§ 2º Respeitadas as disposições constitucionais e legais, as emendas ao projeto de lei orçamentária deverão conter:\nI - Indicação expressa dos órgãos, unidades orçamentárias, funções, subfunções, programas, projetos, atividades ou operações especiais e o montante das despesas que serão acrescidas, com as respectivas fontes/destinação de recursos;\nII - Indicação expressa e quantificação, quando couber, das ações que forem incluídas ou alteradas.\n§ 3º Não poderão ser anuladas, total ou parcialmente, dotações constantes na proposta orçamentária destinadas a investimentos referentes a obras em andamento, para servir de recursos para emendas destinadas a novos investimentos.\n§ 4º As emendas feitas ao projeto de lei orçamentária e seus anexos, consideradas inconstitucionais ou contrárias ao interesse público, poderão ser vetadas pelo Chefe do Poder Executivo, no prazo de 15 (quinze) dias úteis, consoante disposições do § 1˚ do art. 66 da Constituição da República, que comunicará os motivos do veto dentro de quarenta e oito horas à Presidência da Câmara.\n§ 5º O veto às emendas restabelecerá a redação inicial da dotação constante da proposta orçamentária.\n"
+      },
+      "art-0048": {
+       "label": "Art. 48",
+       "kind": "article",
+       "text": "Art. 48. O Chefe do Poder Executivo poderá enviar mensagem à Câmara Municipal para propor modificações no projeto de lei do orçamento anual, enquanto não iniciada a votação na Comissão específica.\n"
+      },
+      "art-0049": {
+       "label": "Art. 49",
+       "kind": "article",
+       "text": "## Subseção II Das Alterações e dos Créditos Adicionais\nArt. 49. As alterações na lei orçamentária poderão ser realizadas de acordo com as necessidades de execução, observadas as disposições constitucionais e legais e condições de que trata este artigo:\nI - as alterações que visem a inclusão de dotações inicialmente não computadas na lei orçamentária, em conformidade com os artigos 41 a 43 da Lei Federal nº 4.320, de 17 de março de 1964, serão autorizadas pelo Poder Legislativo por intermédio de crédito adicional especial aprovado por Lei, que será aberto por decreto;\nII - as alterações que visem reforço de dotações para despesas inicialmente computadas de forma insuficiente na lei orçamentária, gerando acréscimo no valor da ação orçamentária, serão realizadas mediante autorização do Poder Legislativo, através de Lei, para abertura de crédito adicional suplementar, em conformidade com os artigos 41 a 43 da Lei nº 4.320, de 17 de março de 1964, que será aberto por decreto.\nIII - as alterações de fontes de recursos, modalidade de aplicação, categoria econômica e grupo de natureza da despesa, inicialmente contempladas na lei orçamentária anual e seus créditos adicionais, serão feitas mediante decreto, obedecidas as disposições normativas da Secretaria do Tesouro Nacional.\n§ 1º A abertura de créditos adicionais suplementares e especiais depende da existência de recursos, conforme dispõe o § 1º do art.\n43 da Lei Federal nº 4320/1964, que serão especificados no decreto de abertura do crédito.\n§ 2º Quando os recursos a serem utilizados para abertura de créditos adicionais suplementares forem originários de excesso de arrecadação ou superávit financeiro, serão apurados por fonte de recursos.\n"
+      },
+      "art-0050": {
+       "label": "Art. 50",
+       "kind": "article",
+       "text": "Art. 50. Para a situação constante no inciso II do art. 49 desta Lei, será estabelecido na Lei Orçamentária limite percentual sobre o total da despesa fixada para prévia autorização de abertura de crédito adicional suplementar, em conformidade com o art. 7º da Lei Federal nº 4.320, de 17 de março de 1964 e com o art. 165, § 8º da Constituição da República.\nParágrafo único. A Lei Orçamentária conterá autorização para abertura de crédito adicional para utilização do saldo da conta do Fundeb do exercício anterior, para atendimento ao art. 25, § 3º da Lei Federal nº 14.113, de 25 de dezembro de 2020.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51. Para a situação constante no inciso III do caput do art. 49 desta Lei, poderão ser incluídas novas fontes de recursos, obedecidas as disposições normativas da Secretaria do Tesouro Nacional.\n"
+      },
+      "art-0052": {
+       "label": "Art. 52",
+       "kind": "article",
+       "text": "Art. 52. Os créditos extraordinários são destinados às despesas imprevisíveis e urgentes como em caso de calamidade pública, consoante disposições do § 3º do art. 167 da Constituição da República e do art. 44, da Lei Federal nº 4.320/1964, e serão abertos por Decreto do Poder Executivo, que deles dará conhecimento ao Poder Legislativo.\nParágrafo único. Os créditos especiais e extraordinários autorizados nos últimos quatro meses de 2022 poderão ser reabertos e incorporados ao orçamento de 2023, no limite de seus saldos, mediante decreto, conforme permite o art. 167, § 2º, da Constituição Federal, podendo ser ajustada a classificação orçamentária.\n"
+      },
+      "art-0053": {
+       "label": "Art. 53",
+       "kind": "article",
+       "text": "Art. 53. Para a abertura de créditos adicionais, além dos recursos indicados no art. 43, §1º da Lei Federal º 4.320, de 17 de março de 1964, destinados a cobertura das respectivas despesas, considerar-se-ão os valores resultantes de convênios, contratos ou acordos similares celebrados ou reativados no exercício de 2023.\n"
+      },
+      "art-0054": {
+       "label": "Art. 54",
+       "kind": "article",
+       "text": "Art. 54. A partir do mês de junho de 2023, caso a inflação medida pelo IPCA/IBGE acumulado de doze meses ultrapassar 10% (dez por cento) e a receita arrecadada também crescer acima do referido percentual, poderá haver atualização monetária dos saldos das dotações orçamentárias existentes na data do decreto de atualização, no mesmo percentual do IPCA acumulado.\n"
+      },
+      "art-0055": {
+       "label": "Art. 55",
+       "kind": "article",
+       "text": "Art. 55. Os projetos de lei de créditos adicionais serão apresentados com a forma e o nível de detalhamento estabelecidas para o orçamento.\nParágrafo único. Durante o exercício de 2023 os projetos de Lei destinados a autorização para abertura de créditos especiais incluirão as modificações pertinentes no Plano Plurianual, para compatibilizar à execução dos programas de trabalho envolvidos, com a programação orçamentária respectiva.\n"
+      },
+      "art-0056": {
+       "label": "Art. 56",
+       "kind": "article",
+       "text": "Art. 56. Havendo necessidade de suplementação de dotações da Câmara Municipal, esta solicitará por ofício ao Poder Executivo, que terá o prazo máximo de 10 (dez) dias úteis para abrir o crédito por meio de Decreto e comunicar à Presidência da Câmara.\n§1º A solicitação de que trata o caput deste artigo indicará as dotações vinculadas à Câmara Municipal que serão reforçadas e as que serão reduzidas, para atender ao inciso III do §1º do art. 43 da Lei nº 4.320/1964.\n§ 2º Verificado eventual saldo de dotação orçamentária da Câmara Municipal que não será utilizado, poderá ser oferecido pelo Poder Legislativo para servir como fonte para abertura de créditos adicionais.\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57. Para realização das ações e serviços públicos, inclusive aqueles decorrentes dos artigos 194 a 214 da Constituição Federal, poderá haver compensação entre os orçamentos fiscal e da seguridade social, por meio de créditos adicionais com recursos de anulação de dotações, respeitados os limites legais.\n"
+      },
+      "art-0058": {
+       "label": "Art. 58",
+       "kind": "article",
+       "text": "Art. 58. O Plano Plurianual, esta Lei de Diretrizes Orçamentárias, a Lei Orçamentária Anual, e seus anexos, poderão ser alterados por leis específicas no decorrer do exercício de 2023, observada a legislação pertinente.\n"
+      },
+      "art-0059": {
+       "label": "Art. 59",
+       "kind": "article",
+       "text": "## Seção V Do Orçamento do Poder Legislativo\nArt. 59. A proposta orçamentária parcial do Poder Legislativo para 2023, de que trata o inciso V do § 1º do art. 124 da Constituição do Estado de Pernambuco, que será entregue pela Câmara de Vereadores ao Poder Executivo para inclusão na proposta orçamentária do Município, obedecerá às normas vigentes e aos limites constitucionais.\n§ 1º A proposta orçamentária parcial de que trata o caput deste artigo será encaminhada até 5 (cinco) de setembro de 2022, para inclusão na proposta do Orçamento Geral do Município para 2023.\n§ 2º Junto com a proposta orçamentária, à Câmara de Vereadores enviará ao Poder Executivo os programas de trabalho do Poder Legislativo que serão incluídos no projeto de revisão do Plano Plurianual.\n"
+      },
+      "art-0060": {
+       "label": "Art. 60",
+       "kind": "article",
+       "text": "Art. 60. A despesa autorizada para o Poder Legislativo na Lei Orçamentária de 2023 terá sua execução condicionada ao valor da receita efetivamente arrecadada no exercício de 2022, conforme dispõe o art. 29-A da Constituição Federal e seus parágrafos.\n"
+      },
+      "art-0061": {
+       "label": "Art. 61",
+       "kind": "article",
+       "text": "## CAPÍTULO V DAS RECEITAS E DAS ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA\n## Seção I Da Receita Municipal\nArt. 61. Na elaboração da proposta orçamentária, para efeito de previsão de receitas, deverão ser considerados os seguintes fatores:\nI - efeitos decorrentes de alterações na legislação;\nII - variações de índices de preços;\nIII - crescimento econômico ou recessão da atividade econômica;\nIV - projeções constantes do Anexo de Metas fiscais desta Lei.\n"
+      },
+      "art-0062": {
+       "label": "Art. 62",
+       "kind": "article",
+       "text": "Art. 62. Na ausência de parâmetros atualizados do Estado de Pernambuco, poderão ser considerados índices econômicos e outros parâmetros nacionais, na estimativa de receita orçamentária, conforme projeções do Anexo de Metas Fiscais, que integra esta Lei, obtidos das seguintes fontes:\nI - Dados do Ministério da Economia;\nII - Relatórios do Banco Central do Brasil;\nIII - Publicações do IBGE.\n"
+      },
+      "art-0063": {
+       "label": "Art. 63",
+       "kind": "article",
+       "text": "Art. 63. A estimativa de receita para 2023, que integra o ANEXO II desta Lei, fica disponibilizada para o Poder Legislativo, nos termos do art. 12, § 3º da Lei Complementar nº 101, de 4 de maio de 2000.\n"
+      },
+      "art-0064": {
+       "label": "Art. 64",
+       "kind": "article",
+       "text": "Art. 64. Para atender ao art. 8º da Lei Complementar nº 101/2000, será elaborada a programação financeira e o cronograma de desembolso, devendo as receitas previstas serem desdobradas, pelo Poder Executivo, em metas bimestrais de arrecadação, com especificação, em separado, quando cabível, das medidas de combate à evasão e à sonegação, da quantidade e valores de ações ajuizadas para cobrança da dívida ativa, bem como da evolução do montante dos créditos tributários passíveis de cobrança administrativa.\nParágrafo único. As medidas de combate à evasão e à sonegação e a indicação da quantidade e valores de ações ajuizadas para cobrança de dívida ativa, de que trata o § 1º deste artigo, poderá ser objeto de decreto específico.\n"
+      },
+      "art-0065": {
+       "label": "Art. 65",
+       "kind": "article",
+       "text": "Art. 65. Na proposta orçamentária o montante de receitas previsto para operações de crédito não poderá ser superior ao das despesas de capital fixadas.\n"
+      },
+      "art-0066": {
+       "label": "Art. 66",
+       "kind": "article",
+       "text": "Art. 66. A Lei específica que autorizar operações de crédito, durante o exercício de 2023, poderá reestimar a receita de capital para incluir ou modificar a receita prevista para operações de crédito na Lei Orçamentária Anual.\n"
+      },
+      "art-0067": {
+       "label": "Art. 67",
+       "kind": "article",
+       "text": "Art. 67. O produto da receita proveniente da alienação de bens será destinado apenas às despesas de capital, nas hipóteses legalmente permitidas.\n"
+      },
+      "art-0068": {
+       "label": "Art. 68",
+       "kind": "article",
+       "text": "## Seção II Das Alterações na Legislação Tributária\nArt. 68. O Poder Executivo poderá encaminhar ao Poder Legislativo projetos de lei propondo alterações na legislação, inclusive na que dispõe sobre tributos municipais, se necessário à preservação do equilíbrio das contas públicas, à consecução da justiça fiscal, à eficiência e a modernização da máquina arrecadadora, alteração das regras de uso e ocupação do solo, subsolo e espaço aéreo.\n"
+      },
+      "art-0069": {
+       "label": "Art. 69",
+       "kind": "article",
+       "text": "Art. 69. Para o amplo exercício da prerrogativa estabelecida no art. 11 da Lei Complementar nº 101 de 2000, deverá ser dinamizado o setor tributário da Prefeitura, ficando o Chefe do Poder Executivo autorizado a modernizar prédio, instalações e equipamentos, contratar pessoal para atender ao excepcional interesse público, locar sistemas informatizados, contratar serviços especializados e tomar outras providências, com o objetivo de aumentar a arrecadação e cobrar eficientemente a dívida ativa tributária.\n"
+      },
+      "art-0070": {
+       "label": "Art. 70",
+       "kind": "article",
+       "text": "Art. 70. Os projetos de lei de concessão de anistia, remissão, subsídio, crédito presumido, isenção em caráter não geral, alteração de alíquota ou modificação de base de cálculo que impliquem redução discriminada de tributos ou contribuições e outros benefícios, que correspondam a tratamento diferenciado, poderão ser apresentados no exercício de 2023, respeitadas disposições do art. 14 da Lei complementar nº 101/2000.\nParágrafo único. Poderá ser concedido desconto para pagamento em parcela única de IPTU, em percentual estabelecido no Código Tributário Municipal ou em lei específica.\n"
+      },
+      "art-0071": {
+       "label": "Art. 71",
+       "kind": "article",
+       "text": "Art. 71. Os tributos lançados e não arrecadados, inscritos em dívida ativa, cujos custos para cobrança sejam superiores ao crédito tributário, poderão ser cancelados mediante autorização em lei, não se constituindo como renúncia de receita para os efeitos do disposto no § 2˚ do art. 14 da Lei Complementar n˚ 101, de 04 de maio de 2000 e legislação aplicável.\n§ 1º O setor de tributação levantará anualmente o montante de créditos tributários inscritos na dívida ativa, prescritos e/ou que não tenham perspectivas de recebimento e disponibilizará à contabilidade para instruir o ajuste de perdas nos registros contábeis.\n§ 2º A dívida ativa tributária deverá ser cobrada por todos os meios legais, observadas as disposições do Código Tributário Municipal, da Lei Federal nº 6.830, de 22 de setembro de 1980 e atualização da legislação específica.\n"
+      },
+      "art-0072": {
+       "label": "Art. 72",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DA DESPESA PÚBLICA\n## Seção I Da Execução da Despesa\nArt. 72. As despesas serão executadas diretamente pela Administração e/ou por meio de movimentação entre o Município e entes da Federação e entre entidades privadas ou consórcios públicos, por meio de transferências e delegações de execução orçamentária, nos termos da Lei.\n§ 1º Terá prioridade a execução das despesas correntes obrigatórias de caráter continuado, que não serão objeto de contingenciamento.\n§ 2º Deverão ser assegurados recursos preferencialmente para as obras já iniciadas, não podendo ser utilizados recursos de obras em andamento para execução de obras novas.\n§ 3º As operações entre órgãos, fundos e entidades integrantes dos Orçamentos Fiscal e da Seguridade Social, serão executadas por meio de empenho, liquidação e pagamento, nos termos do disposto na Lei nº 4.320, de 17 de março de 1964, utilizando-se a modalidade de aplicação 91.\n§ 4º É vedada a execução orçamentária de programação que utilize a designação \"a definir\" ou outra que não permita a sua identificação precisa.\n"
+      },
+      "art-0073": {
+       "label": "Art. 73",
+       "kind": "article",
+       "text": "Art. 73. Para atendimento ao parágrafo único do art. 8º da Lei complementar nº 101/2000, às disposições do art. 212 da Constituição da República, do art. 7º da Lei Complementar nº 141/2012 e da legislação correlata, as despesas serão realizadas obedecendo as vinculações relativas às fontes/destinação de recursos respectivas.\n§ 1º As despesas serão vinculadas as fontes de receita destinadas a seu pagamento, desde a dotação orçamentária respectiva, que conterá obrigatoriamente a fonte/destinação de recursos a qual se vincula, nos termos da classificação orçamentária vigente.\n§ 2º Para o custeio de obras, serviços, aquisições de bens e demais despesas de custeio, serão emitidas notas de empenho para cada fonte de recursos.\n"
+      },
+      "art-0074": {
+       "label": "Art. 74",
+       "kind": "article",
+       "text": "Art. 74. São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotações orçamentárias.\n§ 1º A Contabilidade registrará os atos e fatos relativos à gestão orçamentária e financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas na observância da legislação pertinente.\n§ 2º Aos gestores de contratos e agentes que forem designados para liquidar despesa compete examinar a documentação comprobatória e os documentos fiscais respectivos, para instruir à formalização do processamento da liquidação da despesa, seguindo as disposições do caput e dos §§ 1º e 2º do art. 63 da Lei Federal nº 4.320/1964 e regulamentação específica.\n§ 3º Na Tesouraria deverá ser observado o cumprimento das etapas anteriores e só poderá efetuar o pagamento após regular liquidação, com documentos autênticos e idôneos, com atesto do liquidante e autorização do ordenador da despesa na nota de empenho, observada a vinculação dos recursos e à fonte correta.\n"
+      },
+      "art-0075": {
+       "label": "Art. 75",
+       "kind": "article",
+       "text": "Art. 75. O órgão central responsável pela contabilidade do Município e pela consolidação das contas, para atender ao disposto na Lei Complementar nº 101, de 4 de maio de 2000 e na legislação aplicável, poderá estabelecer procedimentos que deverão ser seguidos ao longo do exercício, inclusive aplicáveis ao processo de encerramento contábil de 2023, em consonância com as Normas Brasileiras de Contabilidade Aplicada ao Setor Público.\n"
+      },
+      "art-0076": {
+       "label": "Art. 76",
+       "kind": "article",
+       "text": "Art. 76. Para cumprimento das disposições dos artigos 50 a 56 da Lei Complementar nº 101/2000, os órgãos e entidades da administração direta e indireta, inclusive consórcios públicos, dos quais o Município participe, apresentarão dados, informações e demonstrativos destinados à consolidação das contas públicas, individualização da aplicação dos recursos vinculados, elaboração do Relatório Resumido de Execução Orçamentária e do Relatório de Gestão Fiscal, nos prazos estabelecidos, inclusive cumprir as disposições do § 6º do art. 48 da Lei Complementar nº 101/2000, introduzido pela Lei Complementar nº 156, de 28 de dezembro de 2016.\nParágrafo único. O Poder Legislativo enviará a movimentação da execução orçamentária para o Executivo consolidar e disponibilizar aos órgãos de controle e ao público, junto com dados e informações de receitas e despesas consolidadas do Município, envolvendo todos os órgãos e entidades de ambos os Poderes, na forma da Lei.\n"
+      },
+      "art-0077": {
+       "label": "Art. 77",
+       "kind": "article",
+       "text": "## Seção II Das Transferências, das Delegações, dos Consórcios Públicos e das Subvenções.\n## Subseção I Das Transferências de Recursos a Instituições Públicas e Privadas\nArt. 77. Poderá ser incluída na proposta orçamentária, bem como em suas alterações, dotações a título de transferências de recursos orçamentários a instituições privadas sem fins lucrativos, não pertencentes ou não vinculadas ao Município.\n"
+      },
+      "art-0078": {
+       "label": "Art. 78",
+       "kind": "article",
+       "text": "Art. 78. As parcerias entre a administração pública e organizações da sociedade civil, em regime de mútua cooperação, para a consecução de finalidades de interesse público e recíproco, mediante a execução de atividades ou de projetos previamente estabelecidos em planos de trabalho inseridos em termos de colaboração, em termos de fomento ou em acordos de cooperação, obedecerão às disposições da Lei Federal nº 13.019, de 31 de julho de 2014, com a redação dada pela Lei nº 13.204/2015 e suas atualizações e disposições desta Lei.\n"
+      },
+      "art-0079": {
+       "label": "Art. 79",
+       "kind": "article",
+       "text": "Art. 79. A destinação de recursos a entidades privadas também fica condicionada a prévia manifestação dos setores técnicos e jurídico do órgão concedente, sobre o objeto e a adequação dos instrumentos contratuais respectivos às normas pertinentes.\n"
+      },
+      "art-0080": {
+       "label": "Art. 80",
+       "kind": "article",
+       "text": "Art. 80. As entidades privadas beneficiadas com recursos públicos a qualquer título submeter-se-ão à fiscalização com a finalidade de se verificar o cumprimento de metas e objetivos para os quais receberem os recursos, bem como do cumprimento integral de todas as cláusulas dos termos de colaboração, termos de fomento, acordo de cooperação ou outro instrumento legal aplicável.\n"
+      },
+      "art-0081": {
+       "label": "Art. 81",
+       "kind": "article",
+       "text": "Art. 81. Poderão ser celebrados pelo Município convênios, contratos de repasse e termos de execução descentralizada com órgãos ou entidades públicas, para a execução de programas, projetos e atividades que envolvam a transferência de recursos ou a descentralização de créditos oriundos dos Orçamentos Fiscal e da Seguridade Social, observadas as disposições legais pertinentes.\n"
+      },
+      "art-0082": {
+       "label": "Art. 82",
+       "kind": "article",
+       "text": "Art. 82. A Secretaria de Assuntos Jurídicos do Município poderá expedir normas sobre as disposições contratuais que deverão constar dos instrumentos respectivos, para que sejam aprovadas pela área jurídica municipal, para atender a legislação vigente.\n"
+      },
+      "art-0083": {
+       "label": "Art. 83",
+       "kind": "article",
+       "text": "Art. 83. As prestações de contas, sem prejuízo de outras exigências legais e regulamentares, demonstrarão as origens e aplicações dos recursos, cumprimento dos objetivos e da execução das metas físicas constantes do plano de trabalho e do instrumento de repasse respectivo, devendo ser instruída com documentos autênticos e idôneos.\n"
+      },
+      "art-0084": {
+       "label": "Art. 84",
+       "kind": "article",
+       "text": "## Subseção II Das Transferências e Delegações à Consórcios Públicos\nArt. 84. A transferência de recursos para consórcio público fica condicionada ao consórcio adotar orçamento e execução de receitas e despesas obedecendo às normas de direito financeiro aplicáveis às entidades públicas, classificação orçamentária nacionalmente unificada, disposições da Lei Federal nº 11.107, de 6 de abril de 2005, do Decreto nº 6.017, de 17 de janeiro de 2007, da Portaria STN nº 274, de 2016 e Resolução T.C. nº 34, de 9 de novembro de 2016, do Tribunal de Contas do Estado de Pernambuco e suas atualizações.\n"
+      },
+      "art-0085": {
+       "label": "Art. 85",
+       "kind": "article",
+       "text": "Art. 85. Para as entregas de recursos a consórcios públicos deverão ser observados os procedimentos relativos à delegação ou descentralização, da forma estabelecida na legislação aplicável.\n"
+      },
+      "art-0086": {
+       "label": "Art. 86",
+       "kind": "article",
+       "text": "Art. 86. A contabilização das despesas, junto ao consórcio público, deverá individualizar a movimentação de recursos oriundos do Município, assim como o consórcio encaminhará tempestivamente à Prefeitura as informações necessárias para atender ao disposto no § 6º do art. 48 e no caput do art. 50 da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0087": {
+       "label": "Art. 87",
+       "kind": "article",
+       "text": "Art. 87. Até 15 (quinze) de agosto de 2022 o consórcio encaminhará à Prefeitura a parcela de seu orçamento para 2023, que será custeada com recursos do Município, para inclusão na proposta orçamentária.\n§ 1º O consórcio público deverá prestar todas as informações necessárias para subsidiar a elaboração da Lei Orçamentária, de acordo com a legislação pertinente, inclusive indicação das fontes/destinação de recursos que custearão os programas.\n§ 2º A proposta orçamentária do consórcio, relativa as ações que integrarão a Lei Orçamentária do Município, deverá ser apresentada à Prefeitura com todo o detalhamento exigido nesta Lei, com os valores expressos em moeda corrente, não se admitindo que o consórcio encaminhe seu orçamento geral e indique um percentual de participação para que sejam calculados os valores das dotações relativas ao Município.\n§ 3º O orçamento do consórcio público deverá observar na sua elaboração estimativa realista dos custos dos serviços, alocados em suas atividades e/ou projetos e referir-se apenas aos programas que o Município participe.\n§ 4º Para atender ao Sistema de Acompanhamento da Gestão dos Recursos da Sociedade - SAGRES, do Tribunal de Contas do Estado de Pernambuco, o consórcio que receber recursos do Município enviará mensalmente, em meio eletrônico, em tecnologia compatível com os sistemas de informação da Prefeitura e do SAGRES/TCE-PE, os dados mensais da execução orçamentária do consórcio, para efeito de consolidação das contas municipais, no prazo legal.\n"
+      },
+      "art-0088": {
+       "label": "Art. 88",
+       "kind": "article",
+       "text": "## Seção III Das Despesas com Pessoal e Encargos\nArt. 88. Deverá haver efetivo controle das despesas com pessoal, nos termos do art. 169 da Constituição Federal e disposições da Lei Complementar nº 101/2000.\n§ 1º A despesa total com pessoal será apurada somando-se a realizada no mês em referência com as dos 11 (onze) imediatamente anteriores, adotando-se o regime de competência, independentemente de empenho.\n§ 2º Para a apuração da despesa total com pessoal, será observada a remuneração bruta do servidor, sem qualquer dedução ou retenção, ressalvada a redução para atendimento ao disposto noart. 37, inciso XI, da Constituição Federal.\n"
+      },
+      "art-0089": {
+       "label": "Art. 89",
+       "kind": "article",
+       "text": "Art. 89. No caso de a despesa com pessoal ultrapassar o percentual de 95% (noventa e cinco por cento) do limite da Receita Corrente Líquida, estabelecido no art. 20, inciso III, alínea \"b\" da Lei Complementar nº 101/2000, fica proibida a realização de despesas com hora-extra, ressalvadas:\nI - às áreas de saúde, educação e assistência social;\nII - os casos de necessidade temporária de excepcional interesse público;\nIII - às ações de defesa civil;\nIV - às atividades necessárias à arrecadação de tributos.\n"
+      },
+      "art-0090": {
+       "label": "Art. 90",
+       "kind": "article",
+       "text": "Art. 90. Havendo necessidade de redução das despesas de pessoal, para atendimento aos limites estabelecidos na Lei Complementar nº 101/2000, o Poder Executivo, adotará as seguintes medidas:\nI - eliminação de vantagens concedidas a servidores;\nII - eliminação de despesas com horas-extras;\nIII - exoneração de servidores de cargos em comissão;\nIV - rescisão de contratos de servidores admitidos em caráter temporário.\nParágrafo único. As providências estabelecidas no caput deste artigo serão harmonizadas com as disposições constitucionais, especialmente o art. 169, §§ 3º e 4º da Constituição Federal e legislação infraconstitucional pertinente.\n"
+      },
+      "art-0091": {
+       "label": "Art. 91",
+       "kind": "article",
+       "text": "Art. 91. Em cumprimento ao disposto no inciso II do § 1º do art. 169 da Constituição Federal, fica autorizada a concessão de qualquer vantagem ou aumento de remuneração, a criação de cargos, empregos e funções ou alteração de estrutura de carreiras, bem como a admissão ou contratação de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, respeitados os limites e disposições da legislação aplicável.\nParágrafo único. Abonos salariais concedidos aos servidores serão compensados quando aprovada lei que conceder reajuste definitivo.\n"
+      },
+      "art-0092": {
+       "label": "Art. 92",
+       "kind": "article",
+       "text": "Art. 92. Para cumprimento do disposto no art.7º, inciso IV e do art. 37, inciso X da Constituição Federal, a proposta orçamentária conterá margem de expansão das despesas de pessoal estimada para o exercício, devendo ser considerado no cálculo o percentual estimado de acréscimo para o salário-mínimo nacional.\n§ 1º Para as despesas que estejam previstas na margem de expansão das despesas obrigatórias, quando da apresentação do projeto de lei para sua concessão não haverá necessidade de demonstrar impacto orçamentário-financeiro.\n§ 2º Fica o Poder Executivo autorizado a conceder abono para pagar o valor do salário-mínimo definido no inciso IV do art. 7º da Constituição Federal, até a aprovação da lei municipal contemplando o reajuste.\n§ 3º Os abonos concedidos serão compensados quando da concessão de revisão e reajustes, devendo constar os critérios nas leis específicas que concederem as revisões e os reajustes respectivos.\n"
+      },
+      "art-0093": {
+       "label": "Art. 93",
+       "kind": "article",
+       "text": "Art. 93. O projeto de lei que tratar da revisão geral anual dos servidores públicos municipais não poderá conter matéria estranha a esta.\n"
+      },
+      "art-0094": {
+       "label": "Art. 94",
+       "kind": "article",
+       "text": "## Seção IV Das Despesas com Seguridade Social\nArt. 94. O Município na sua área de competência, para cumprimento das disposições do art. 194 da Constituição Federal, realizará ações para assegurar os direitos relativos à saúde, à previdência e à assistência social.\n"
+      },
+      "art-0095": {
+       "label": "Art. 95",
+       "kind": "article",
+       "text": "## Subseção I Das Despesas com a Previdência Social\nArt. 95. A programação orçamentária da entidade do Regime Próprio de Previdência Social será elaborada e encaminhada ao órgão responsável pelo planejamento municipal até 5 (cinco) de setembro de 2022, para ser incorporada à proposta do orçamento municipal de 2023.\n§ 1º A avaliação financeira e atuarial que instruir as memórias de cálculo do Anexo de Metas Fiscais e projeções de valores para o orçamento do RPPS deverá ser produzida por atuário inscrito no Instituto Brasileiro de Atuária - IBA.\n§ 2º As estimativas de evolução das despesas para fixação de dotações que integrarão a proposta orçamentária do RPPS seguirão as tendências do crescimento próprio das despesas previdenciárias.\n"
+      },
+      "art-0096": {
+       "label": "Art. 96",
+       "kind": "article",
+       "text": "Art. 96. O empenhamento das despesas com obrigações previdenciárias será estimativo, feita por competência, devendo haver o processamento da liquidação em cada mês, de acordo a legislação previdenciária.\n"
+      },
+      "art-0097": {
+       "label": "Art. 97",
+       "kind": "article",
+       "text": "Art. 97. Poderá haver aporte adicional de recursos em favor do Regime Próprio de Previdência Social, nos termos estabelecidos em Lei.\n"
+      },
+      "art-0098": {
+       "label": "Art. 98",
+       "kind": "article",
+       "text": "## Subseção II Das Despesas com Ações e Serviços Públicos de Saúde\nArt. 98. O Poder Executivo transferirá ao Fundo Municipal de Saúde os recursos destinados à realização das ações e dos serviços públicas de saúde, nos termos da Lei Complementar nº 141/2012.\n§ 1º As diferenças entre as receitas e as despesas previstas e as efetivamente realizadas que resultem no não atendimento dos percentuais mínimos obrigatórios serão apurados e corrigidos a cada quadrimestre do exercício financeiro, de acordo com os critérios constantes no art. 24 da Lei Complementar nº 141/2012.\n§ 2º Preferencialmente, deverá haver programação financeira para os repasses de recursos ao Fundo Municipal de Saúde.\n§ 3º As transferências voluntárias de recursos da União para a área de saúde que estejam condicionadas a contrapartida nos termos da Lei de Diretrizes Orçamentárias da União para 2023, deverão ter dotações no orçamento do Município para seu cumprimento.\n"
+      },
+      "art-0099": {
+       "label": "Art. 99",
+       "kind": "article",
+       "text": "Art. 99. O Fundo Municipal de Saúde disponibilizará em portal da transparência, na internet, a execução orçamentária diária, nos termos da lei.\nParágrafo único. Será publicado na Secretaria de Saúde e no prédio da Prefeitura o Anexo 12 do Relatório Resumido de Execução Orçamentária que demonstra receitas e despesas com ações e serviços públicos de saúde a cada bimestre do exercício, bem como disponibilizado ao Conselho Municipal de Saúde na data da publicação e no Portal da Transparência.\n"
+      },
+      "art-0100": {
+       "label": "Art. 100",
+       "kind": "article",
+       "text": "Art. 100. A transferência de dados ao SIOPS - Sistema de Informação sobre Orçamento Público em Saúde será feita bimestralmente por meio de certificação digital, de responsabilidade do titular da Secretaria de Saúde, nos termos da legislação federal específica.\n"
+      },
+      "art-0101": {
+       "label": "Art.101",
+       "kind": "article",
+       "text": "Art.101. O Parecer do Conselho Municipal de Saúde sobre as contas do Fundo, conclusivo e fundamentado, será emitido dentro de 10 (dez) dias após o recebimento da prestação de contas do Fundo Municipal de Saúde.\n"
+      },
+      "art-0102": {
+       "label": "Art. 102",
+       "kind": "article",
+       "text": "## Subseção III Das Despesas com Assistência Social\nArt. 102. Para atender ao disposto no art. 203 da Constituição Federal o Município prestará assistência social a quem dela necessitar, nos termos do Sistema Único de Assistência Social - SUAS e da legislação aplicável, seguindo a Política Nacional de Assistência Social nos eixos estratégicos de Proteção Social Básica e Proteção Social Especial.\n§ 1º Para os efeitos do caput deste artigo, a proteção social básica está relacionada com ações de assistência social de caráter preventivo, enquanto a proteção social especial destina-se as ações de caráter protetivo.\n§ 2º O orçamento do Fundo Municipal de Assistência Social destinará dotações distintas para ações de proteção básica e proteção especial.\n"
+      },
+      "art-0103": {
+       "label": "Art. 103",
+       "kind": "article",
+       "text": "Art. 103. Constarão do orçamento dotações destinadas a doações e execução de programas assistenciais, ficando a concessão subordinada às regras e critérios estabelecidos em programas, leis e regulamentos específicos.\n§ 1º Poderão ser criados programas de assistência à população atingida pelas consequências da Covid-19, incluindo os destinados a emprego e renda.\n§ 2º Serão alocados no orçamento do Fundo Municipal de Assistência Social recursos para custeio dos benefícios eventuais da assistência social e para os programas específicos da assistência social, consoante legislação aplicável.\n"
+      },
+      "art-0104": {
+       "label": "Art. 104",
+       "kind": "article",
+       "text": "Art. 104. As transferências de recursos do Município para custeio de ações no Fundo Municipal de Assistência Social deverão, preferencialmente, seguir programação com cronograma de repasse.\n"
+      },
+      "art-0105": {
+       "label": "Art. 105",
+       "kind": "article",
+       "text": "## Seção V Das Despesas com Manutenção e Desenvolvimento do Ensino\nArt. 105. Integrará o Orçamento do Município um quadro demonstrativo do cumprimento do art. 212 da Constituição Federal, no tocante à vinculação de pelo menos 25% (vinte e cinco por cento) da receita resultante de impostos à manutenção e desenvolvimento do ensino.\n"
+      },
+      "art-0106": {
+       "label": "Art. 106",
+       "kind": "article",
+       "text": "Art. 106. A demonstração da origem e aplicação dos recursos no ensino será evidenciada no Demonstrativo de Receitas e Despesas com Manutenção e Desenvolvimento do Ensino, Anexo 8 do Relatório Resumido de Execução Orçamentária, de acordo com a padronização estabelecida pela Secretaria do Tesouro Nacional, para os municípios.\n§ 1º O Poder Executivo disponibilizará aos Conselhos Municipal de Educação e de Controle Social do Fundeb e aos órgãos de Controle Externo, publicará em local visível no prédio da Prefeitura e entregará para publicação na Câmara de Vereadores o Demonstrativo Anexo 08 do RREO, para conhecimento da aplicação de recursos no ensino.\n§ 2º A transferência de dados ao SIOPE - Sistema de Informação sobre Orçamento Público em Educação será feita bimestralmente por meio de certificação digital, de responsabilidade do titular da Secretaria de Educação, nos termos da legislação federal específica.\n"
+      },
+      "art-0107": {
+       "label": "Art. 107",
+       "kind": "article",
+       "text": "## Seção VI Dos Repasses de Recursos à Câmara Municipal\nArt. 107. Os repasses de recursos à Câmara de Vereadores ocorrerão mensalmente até o dia 20 (vinte) de cada mês, nos termos dos artigos 29-A da Constituição Federal.\n"
+      },
+      "art-0108": {
+       "label": "Art. 108",
+       "kind": "article",
+       "text": "Art. 108. O repasse do duodécimo do mês de janeiro de 2023 poderá ser feito com base na mesma proporção utilizada no mês de dezembro de 2022, devendo ser ajustada, a partir de fevereiro de 2023, eventual diferença que venha a ser conhecida, para mais ou para menos, quando todos os balanços estiverem publicados e calculados os valores exatos das fontes de receita do exercício anterior, que formam a base de cálculo estabelecida pelo art. 29-A da Constituição Federal, para os repasses de recursos ao Poder Legislativo.\n"
+      },
+      "art-0109": {
+       "label": "Art. 109",
+       "kind": "article",
+       "text": "## Seção VII Das Despesas com Serviços de Outros Governos\nArt. 109. Fica o Poder Executivo autorizado a contribuir para o custeio de despesas de competência de outros entes da Federação, inclusive instituições públicas vinculadas a União, ao Estado de Pernambuco ou a outro Município, desde que compatíveis com os programas constantes na Lei Orçamentária, mediante convênio, ajuste ou instrumento congênere.\n§ 1º Poderão ser incluídas dotações específicas para custeio de despesas resultantes de convênios, para atender ao disposto no caput.\n§ 2º A assunção de despesas e serviços de responsabilidade de outros governos fica condicionada a prévia formalização de instrumentos de convênio ou equivalentes.\n"
+      },
+      "art-0110": {
+       "label": "Art. 110",
+       "kind": "article",
+       "text": "## Seção VIII Das Despesas com Cultura e Esportes\nArt. 110. Constarão do orçamento dotações destinadas ao patrocínio e à execução de programas culturais e esportivos.\n§ 1º Nas atividades de que trata o caput deste artigo, podem ser incluídas dotações para despesas com concessão de prêmios, subordinada às regras e critérios estabelecidos em leis e regulamentos específicos locais.\n§ 2º O Município também apoiará e incentivará o desporto e o lazer, por meio da execução de programas específicos de acordo com as disposições do art. 217 da Constituição Federal, observada regulamentação local.\n"
+      },
+      "art-0111": {
+       "label": "Art. 111",
+       "kind": "article",
+       "text": "Art. 111. Nos programas culturais de que trata o art. 110 desta lei, bem como em programas realizados diretamente pela Administração Municipal, se incluem o patrocínio e realização, pelo Município, de festividades artísticas, cívicas, folclóricas, tradicionais e outras manifestações culturais, inclusive quanto à valorização e difusão cultural de que trata o art. 215 da Constituição Federal.\n"
+      },
+      "art-0112": {
+       "label": "Art.112",
+       "kind": "article",
+       "text": "## Seção IX Das Mudanças na Estrutura Administrativa\nArt.112. O Poder Executivo poderá atualizar sua estrutura administrativa e orçamentária para atender de forma adequada as disposições legais, operacionais e a prestação dos serviços à população, bem como atender ao princípio da segregação de funções na administração pública, por meio de Lei específica.\n§ 1º Havendo mudança na estrutura administrativa resultante de lei, fica o Poder Executivo autorizado a remanejar, transferir, transpor ou utilizar, total ou parcialmente, dotações orçamentárias constantes no orçamento, ou em crédito especial, decorrente da extinção, transferência, incorporação ou desmembramento de órgãos e entidades, bem como de alterações de suas competências ou atribuições.\n§ 2º Na transposição, transferência ou remanejamento poderá haver reajuste na classificação orçamentária, obedecidos os critérios e as normas estabelecidas na legislação citada no art. 2º desta Lei.\n"
+      },
+      "art-0113": {
+       "label": "Art. 113",
+       "kind": "article",
+       "text": "## Seção X Do Apoio aos Conselhos e Transferências de Recursos aos Fundos\nArt. 113. Os Conselhos e Fundos Municipais terão ações custeadas pelo Município, desde que encaminhem seus planos de trabalho e/ou propostas orçamentárias parciais, indicando os programas e as ações que deverão ser executadas, para que sejam incluídas nos projetos e atividades do orçamento municipal, da forma prevista nesta lei e na legislação aplicável.\n"
+      },
+      "art-0114": {
+       "label": "Art. 114",
+       "kind": "article",
+       "text": "Art. 114. Os planos de trabalho e os orçamentos parciais citados no caput deverão ser entregues até o dia 15 (quinze) de agosto de 2022, para que o Setor de Planejamento do Poder Executivo faça a inclusão no Projeto de Revisão do Plano Plurianual 2022/2025, para o próximo exercício e na proposta orçamentária para 2023.\n"
+      },
+      "art-0115": {
+       "label": "Art. 115",
+       "kind": "article",
+       "text": "Art. 115. Os repasses de recursos aos fundos terão destinação específica para execução dos programas, projetos e atividades constantes do orçamento, cabendo ao Gestor do Fundo manter a contabilidade, ordenar a despesa e prestar contas aos órgãos de controle.\n§ 1º Os repasses aos fundos referenciados no caput deste artigo serão feitos de acordo com programação financeira, por meio de transferências nos termos da legislação específica.\n§ 2º Os gestores de fundos prestarão contas ao Conselho de Controle Social respectivo e aos órgãos de controle externo, nos termos da legislação aplicável.\n"
+      },
+      "art-0116": {
+       "label": "Art. 116",
+       "kind": "article",
+       "text": "Art. 116. Os conselhos reunir-se-ão regularmente e encaminharão cópia das atas ao Poder Executivo e aos gestores de fundos, no prazo máximo de 10 (dez) dias, após a reunião, para que cópia das atas integre as prestações de contas de gestão encaminhadas aos órgãos de controle.\nParágrafo único. Os pareceres de conselhos sobre prestações de contas serão fundamentados e deverão opinar objetivamente sobre as contas apresentadas, devendo ser emitidos, no prazo máximo de 10 (dez) dias após o recebimento da prestação de contas e expedidas cópias ao Poder Executivo e ao gestor do fundo, para encaminhamento aos órgãos de controle interno e externo.\n"
+      },
+      "art-0117": {
+       "label": "Art. 117",
+       "kind": "article",
+       "text": "Art. 117. Os atos relativos as limitações de empenho, em decorrência de frustração de receita que afetem as metas de resultado nominal e primário, abrangem os fundos especiais.\n"
+      },
+      "art-0118": {
+       "label": "Art. 118",
+       "kind": "article",
+       "text": "## Seção XI Da Geração e do Contingenciamento de Despesa\nArt. 118. Será emitido Demonstrativo da Estimativa do Impacto Orçamentário e Financeiro relativo à geração de despesa nova, para atendimento dos artigos 15 e 16 da Lei Complementar nº 101/2000.\n§ 1º O impacto orçamentário-financeiro, aludido no caput, será considerado para o exercício que entrar em vigor e para os dois seguintes.\n§ 2º Para os fins previstos no § 3º do art. 16 da Lei Complementar nº 101/2000, consideram-se despesas irrelevantes às despesas até os valores limites constantes nos incisos I e II do art. 75 da Lei Federal nº 14.133, de 1º de abril de 2021 e atualizações.\n§ 3º Para despesas abaixo do limite referenciado no § 2º, não cabe emissão de impacto orçamentário-financeiro, nos termos da Lei Complementar nº 101/2000.\n"
+      },
+      "art-0119": {
+       "label": "Art. 119",
+       "kind": "article",
+       "text": "Art. 119. A Secretaria Executiva de Finanças e Arrecadação terá o prazo de 10 (dez) dias para produzir os demonstrativos de impacto orçamentário-financeiro, depois de solicitado o estudo de projeção da despesa nova e de indicação das fontes de recursos respectivas, devendo ser informado pelo órgão solicitante os valores necessários à realização das ações que serão executadas, para propiciar a montagem da estrutura de cálculo do impacto.\n"
+      },
+      "art-0120": {
+       "label": "Art. 120",
+       "kind": "article",
+       "text": "Art. 120. As entidades da administração indireta, do Regime Próprio de Previdência Social, fundos municipais e o Poder Legislativo disponibilizarão dados, demonstrativos e informações contábeis ao Órgão Central de Contabilidade do Município para efeito de consolidação, de modo que possam ser entregues nos prazos legais, relatórios, anexos e demonstrações contábeis às instituições de controle externo e social, assim como para monitoramento da evolução de receitas e despesas.\n"
+      },
+      "art-0121": {
+       "label": "Art. 121",
+       "kind": "article",
+       "text": "Art. 121. No caso das metas de resultado primário e nominal, estabelecidas no ANEXO II desta Lei, não possam ser cumpridas por insuficiência na arrecadação de receitas, serão promovidas reduções nas despesas, nos termos do art. 9º da Lei Complementar nº 101, de 2000, com limitações ao empenhamento de despesas e movimentação financeira.\n"
+      },
+      "art-0122": {
+       "label": "Art. 122",
+       "kind": "article",
+       "text": "Art. 122. Havendo insuficiência de recursos durante a execução orçamentária, serão estabelecidos, em atos próprios, procedimentos para a limitação de empenho, observada a seguinte escala de prioridades:\nI - obras não iniciadas;\nII - desapropriações;\nIII - instalações, equipamentos e materiais permanentes;\nIV - serviços para a expansão da ação governamental;\nV - materiais de consumo para a expansão da ação governamental;\nVI - fomento ao esporte;\nVII - fomento a cultura;\nVIII - outras situações declaradas nos atos de contingenciamento.\n§ 1º Não são objeto de limitação às despesas que constituam obrigações constitucionais e legais do Município, inclusive aquelas destinadas ao pagamento do serviço da dívida, sentenças judiciais e de despesa com pessoal, incluídos os encargos sociais.\n§ 2º As limitações de empenho e movimentação financeira serão em percentuais proporcionais às necessidades.\n"
+      },
+      "art-0123": {
+       "label": "Art.123",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DA PROGRAMAÇÃO FINANCEIRA, DO CRONOGRAMA DE DESEMBOLSO E DOS CUSTOS\n## Seção I Do Detalhamento da Despesa e da Programação Financeira\nArt.123. Até trinta dias após a publicação da Lei Orçamentária Anual, o Poder Executivo estabelecerá à programação financeira, o cronograma de desembolso, as metas bimensais de arrecadação e publicará o quadro de detalhamento da despesa.\n"
+      },
+      "art-0124": {
+       "label": "Art. 124",
+       "kind": "article",
+       "text": "Art. 124. Ocorrendo frustração das metas bimestrais de arrecadação, ou seja, receita arrecadada até o bimestre inferior à previsão, aplicam-se as normas do art. 9º da Lei Complementar nº 101/2000 e disposições desta lei sobre contingenciamento de despesas.\n"
+      },
+      "art-0125": {
+       "label": "Art. 125",
+       "kind": "article",
+       "text": "## Seção II Do Controle de Custos e Avaliação dos Resultados\nArt. 125. O controle de custos, no âmbito da Administração Municipal, obedecerá às normas estabelecidas pela Secretaria do Tesouro Nacional, que serão implantadas, paulatinamente, de acordo com a capacidade de estruturação de um sistema de controle de custos adequado ao Município.\nParágrafo único. Na elaboração e execução da Lei Orçamentária Anual constarão os valores globais de cada programa e das ações respectivas, discriminadas na programação orçamentária em projetos e atividades.\n"
+      },
+      "art-0126": {
+       "label": "Art. 126",
+       "kind": "article",
+       "text": "Art. 126. Os gestores de programas quantificarão as metas físicas das ações, para comparação com as despesas demonstradas na execução orçamentária e financeira em projetos e atividades, vinculadas aos programas respectivos, com vistas a facilitar a avaliação dos gastos e a evolução de indicadores.\n"
+      },
+      "art-0127": {
+       "label": "Art. 127",
+       "kind": "article",
+       "text": "Art. 127. A avaliação dos resultados dos programas será feita preferencialmente através de indicadores, devendo o Gestor de cada programa acompanhar os gastos com a execução do programa e comparar as metas previstas com as realizadas.\nParágrafo único. Durante o exercício de 2023 poderão ser construídos, substituídos, modificados e acrescidos indicadores para mesurar o desempenho dos programas de trabalho do Plano Plurianual 2022/2025, revisado para 2023, por meio de Decreto.\n"
+      },
+      "art-0128": {
+       "label": "Art. 128",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DA FISCALIZAÇÃO E DA PRESTAÇÃO DE CONTAS\n## Seção única Das Prestações de Contas e da Fiscalização\nArt. 128. Serão apresentadas até o dia 31 (trinta e um) de março de 2023:\nI - a Prestação de Contas Anual de Governo, exercício de 2022, pelo Chefe do Poder Executivo, nos termos do art. 56 da Lei Complementar nº 101, de 2000;\nII - as Prestações de Contas Anuais de Gestão, exercício de 2022, pelos Gestores e demais responsáveis por recursos públicos.\n§ 1º Serão apresentadas ao Tribunal de Contas do Estado de Pernambuco as prestações de contas de 2022, em meio digital no processo eletrônico, de acordo com resoluções do referido tribunal.\n§2º A coordenação do processo de coleta de dados e informações para organização da documentação que comporá o processo de prestação de contas ficará a cargo do Órgão de Controle Interno do Município.\n"
+      },
+      "art-0129": {
+       "label": "Art. 129",
+       "kind": "article",
+       "text": "Art. 129. Serão apresentadas à Câmara Municipal as prestações de contas de 2022, da forma estabelecida pelo Tribunal de Contas do Estado de Pernambuco em meio digital e disponibilizadas na Internet, para conhecimento da sociedade.\n"
+      },
+      "art-0130": {
+       "label": "Art. 130",
+       "kind": "article",
+       "text": "Art. 130. O controle interno fiscalizará a execução orçamentária, física e financeira, inclusive dos convênios, contratos e outros instrumentos congêneres, nos termos da legislação aplicável.\n"
+      },
+      "art-0131": {
+       "label": "Art. 131",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DOS ORÇAMENTOS DOS FUNDOS, CONSÓRCIOS E ÓRGÃOS DA ADMINISTRAÇÃO INDIRETA\n## Seção I Do Orçamento dos Fundos, Consórcios e Órgãos da Administração Indireta\nArt. 131. Os orçamentos dos órgãos e entidades da administração indireta, fundos municipais e consórcios públicos que o Município participe, poderão integrar a proposta orçamentária por meio de unidade gestora supervisionada.\n§ 1º A regra do caput aplica-se as autarquias, fundações, empresas públicas e demais entidades da administração indireta.\n§ 2º Os órgãos e entidades da administração indireta citados no caput deste artigo encaminharão, até o dia 15 (quinze) de agosto de 2022, seus planos de trabalho e orçamentos parciais, ao órgão responsável pela elaboração da proposta orçamentária, indicando os programas e as ações que deverão ser executadas em 2023.\n"
+      },
+      "art-0132": {
+       "label": "Art. 132",
+       "kind": "article",
+       "text": "## Seção II Da Execução Orçamentária e Controle de Investimentos\nArt. 132. Os órgãos responsáveis pela contratação e execução de obras públicas e serviços de engenharia seguirão as normas estabelecidas na Resolução TC Nº 114, de 09 de dezembro de 2020, do Tribunal de Contas do Estado de Pernambuco e atualizações.\n"
+      },
+      "art-0133": {
+       "label": "Art. 133",
+       "kind": "article",
+       "text": "Art. 133. Os gestores de programas, de contratos e de convênios acompanharão a execução orçamentária, física e financeira das ações que serão realizadas e o alcance dos objetivos de cada programa.\n§1º O gestor do programa deverá monitorar continuamente a execução, disponibilizar informações gerenciais e emitir relatórios sobre a mensuração por indicadores do desempenho do programa.\n§ 2º O gestor de convênios será responsável pela formalização da prestação de contas do convênio respectivo e acompanhamento até sua regular aprovação, monitoramento do Sistema Auxiliar de Informações para Transferências Voluntárias, alimentação e consultas ao Sistema de Convênios ou outros que o sucederem e atendimento de diligências.\n§ 3º O Chefe do Poder Executivo designará os responsáveis pela gestão de convênios, contratos de repasse e programas específicos, bem como os fiscais dos contratos e instrumentos congêneres.\n"
+      },
+      "art-0134": {
+       "label": "Art. 134",
+       "kind": "article",
+       "text": "Art. 134. É proibida a inclusão na lei orçamentária, bem como em suas alterações, de recursos para pagamento a qualquer título, pelo Município, inclusive pelas entidades que integram os orçamentos, fiscal e da seguridade social, a servidor da administração direta ou indireta por serviços de consultoria ou assistência técnica custeados com recursos decorrentes de convênios, acordos, ajustes ou outros instrumentos congêneres, firmados com órgãos ou entidades de direito público ou privado, pelo órgão ou entidade a que pertencer ou onde estiver eventualmente lotado.\n"
+      },
+      "art-0135": {
+       "label": "Art.135",
+       "kind": "article",
+       "text": "## CAPÍTULO X DAS DÍVIDAS, DO ENDIVIDAMENTO E DOS RESTOS A PAGAR\n## Seção I Dos Precatórios\nArt.135. O orçamento consignará dotação específica para o pagamento de despesas decorrentes de sentenças judiciais e de precatórios.\n§ 1º A contabilidade da Prefeitura registrará e identificará os beneficiários dos precatórios, seguindo a ordem cronológica, devendo o Poder Executivo, periodicamente, oficiar aos Tribunais de Justiça e do Trabalho, para efeito de conferência dos registros e ordem de apresentação.\n§ 2º Os precatórios encaminhados pelo Poder Judiciário à Prefeitura Municipal, até 1º de julho de 2022, serão obrigatoriamente incluídos na proposta orçamentária para 2023.\n"
+      },
+      "art-0136": {
+       "label": "Art. 136",
+       "kind": "article",
+       "text": "Art. 136. Para fins de acompanhamento, a Procuradoria do Município examinará todos os precatórios e informará aos setores envolvidos, orientará a respeito dos atendimentos de determinações judiciais e indicará a ordem cronológica dos precatórios existentes no Poder Judiciário. (NR)\n"
+      },
+      "art-0137": {
+       "label": "Art. 137",
+       "kind": "article",
+       "text": "## Seção II Da Celebração de Operações de Crédito\nArt. 137. A autorização para celebração de operações de crédito será feita por meio de lei específica, nos termos do art. 32 da Lei Complementar nº 101/2000 e regulamentação pertinente.\n§ 1º Poderá constar da Lei Orçamentária de 2023 estimativa de receitas e dotações para investimentos tendo como fontes de financiamento operações de crédito.\n§ 2º Só poderão ser realizadas despesas com fonte de recursos de operações de crédito quando a operação for realizada e os recursos ingressarem na receita.\n§ 3º A lei que autorizar operação de crédito poderá reestimar a receita de operações de crédito constantes da Lei orçamentária para compatibilizar com o valor da operação e autorizar abertura de crédito adicional especial ao orçamento vigente em 2023, para investimentos.\n"
+      },
+      "art-0138": {
+       "label": "Art. 138",
+       "kind": "article",
+       "text": "## Seção III Dos Restos a Pagar\nArt. 138. Fica o Poder Executivo autorizado a:\nI - anular os empenhos inscritos em restos a pagar que atingirem o prazo de prescrição de 5 (cinco) anos, estabelecido no Decreto nº 20.910 de 6 de janeiro de 1932;\nII - anular os empenhos inscritos como restos a pagar não processados, cujos credores não conseguirem comprovar a efetiva realização dos serviços, obras ou fornecimentos e não for possível formalizar a liquidação;\nIII - anular os empenhos inscritos em restos a pagar, feitos por estimativa, cujos saldos não tenham sido anulados nos respectivos exercícios;\nIV - anular empenhos cuja despesa originária resulte de compromisso que tenha sido transformado em dívida fundada;\nV - anular empenhos inscritos em restos a pagar em favor de concessionárias de serviços públicos e entidades previdenciárias, onde as obrigações tenham sido transformadas em confissão de dívida de longo prazo;\nVI - cancelar valores registrados como restos a pagar por montante, vindos de exercícios anteriores, que não tenham sido correspondidos com os empenhos respectivos, impossibilitando a individualização dos credores e a comprovação de sua regular liquidação.\n"
+      },
+      "art-0139": {
+       "label": "Art. 139",
+       "kind": "article",
+       "text": "Art. 139. Os empenhos não processados até 31 de dezembro de 2023, sem disponibilidade de caixa para seus pagamentos deverão ser anulados.\n"
+      },
+      "art-0140": {
+       "label": "Art.140",
+       "kind": "article",
+       "text": "## Seção IV Da Amortização e do Serviço da Dívida Consolidada\nArt.140. O Poder Executivo deverá manter registro individualizado da Dívida Pública, inclusive decorrente de assunção de débitos previdenciários, para efeito de controle e acompanhamento.\n§ 1º Serão consignadas no orçamento dotações para o custeio do serviço da dívida, compreendendo juros, atualizações e amortizações da dívida consolidada.\n§ 2º Na proposta orçamentária deverá ser considerada a geração de superávit primário para o pagamento dos encargos e da amortização de parcelas das dívidas, inclusive com órgãos previdenciários, nos termos da legislação aplicável.\n"
+      },
+      "art-0141": {
+       "label": "Art.141",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\n## Seção Única Das Disposições Finais e Transitórias\nArt.141. Caso o Projeto da Lei Orçamentária para 2023, apresentado ao Poder Legislativo até 5 (cinco) de outubro de 2022, não for sancionado até 31 de dezembro de 2022, a programação nele constante poderá ser executada em 2023, até a publicação da Lei Orçamentária, para o atendimento de:\nI - despesas decorrentes de obrigações constitucionais e legais do Município;\nII - ações de enfrentamento, prevenção a desastres, catástrofes e situações de emergência e/ou calamidade pública\nIII - ações em andamento;\nIV - obras em andamento;\nV - manutenção dos órgãos, entidades e unidades administrativas para propiciar o seu regular funcionamento e a prestação dos serviços públicos à população;\nVI - execução dos programas relacionados com a execução das políticas públicas e outras despesas correntes de caráter inadiável.\n§ 1º Ocorrendo a situação prevista no caput deste artigo, para despesas de pessoal, de manutenção de órgãos e unidades administrativas, despesas obrigatórias de caráter continuado e para o custeio do serviço e da amortização de dívida pública, fica autorizada a emissão de empenho estimativo, estabelecido no § 2º do art. 60 da Lei Federal nº 4.320, de 17 de março de 1964, para o exercício de 2023.\n§ 2ºPara as demais despesas não elencadas no caput deste artigo, fica autorizada a execução de 1/12 (um, doze avos) da dotação respectiva.\n§ 2º Será considerada antecipação de crédito a conta da Lei Orçamentária Anual de 2023 a utilização dos recursos autorizados neste artigo.\n§ 3º Os saldos negativos eventualmente apurados até a data de publicação da respectiva lei orçamentária serão ajustados, considerando-se a execução prevista neste artigo, por Decreto do Poder Executivo, após a sanção da lei orçamentária de 2023, por intermédio da abertura de créditos adicionais.\n"
+      },
+      "art-0142": {
+       "label": "Art. 142",
+       "kind": "article",
+       "text": "Art. 142. No processo de elaboração em 2022, do projeto de revisão da parcela do Plano Plurianual 2022/2025, para execução em 2023, deverão ser observados a continuidade dos programas de duração continuada vinculados às políticas públicas em execução, a atualização dos planos setoriais existentes e poderão ser seguidas as estimativas de receitas previstas no Anexo de Metas Fiscais, conceitos e definições constantes desta Lei.\nArt. 128. Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, 06 de outubro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.809, de 6 de outubro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03807",
+   "short": "Lei 3807/2022",
+   "title": "Lei nº 3.807, de 20 de setembro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1879",
+   "first_law": "lei-2022-03807",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1879/3807-2022.pdf",
+     "sha256": "279c09029bad0a2ba99ba0f792b09c78e5c50688d5c89e34d6962f46e6e10a97",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.807, DE 20 DE SETEMBRO DE 2022.\nEmenta: Modifica os artigos 24 e 32, incisos I e II, alíneas a), b) e c) da Lei Municipal nº 2.280/2005 (Estatuto do Magistério);\nos\nParágrafos 1º e 2º do artigo 14, PROFESSOR I, da Lei Municipal nº 1.994/2001 (PCR - Plano de Carreira e Remuneração), inclui a alínea a) ao Parágrafo 1º do artigo 14, PROFESSOR I, da Lei Municipal nº 1.994/2001 e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O artigo 24 da Lei Municipal nº 2.280/2005 passa a vigorar com a seguinte redação:\n\"Art. 24 A carga horária do Professor I será obrigatoriamente de, quando mínima, 180 (cento e oitenta) horas-aula mensais, restando garantidos os 2/3 (dois terços) das horas-aula para atividades de interação com os educandos, conforme previsto no art. 2º, §4º da Lei Federal nº 11.738/2008.\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O artigo 32 da Lei Municipal nº 2.280/2005 passa a vigorar com a seguinte redação:\n\"Art. 32 A carga horária mensal mínima do Professor I é de 180 (cento e oitenta) horas-aula e a máxima de 340 (trezentos e quarenta) horas-aula, assim distribuídas: (NR)\nI - no caso de carga horária mínima: (NR)\na) 120 (cento e vinte) horas-aula de docência;\nb) 5 (cinco) horas-aula de Atividade Pedagógica Coletiva do Professor na Escola (APCPE);\nc) 15 (quinze) horas-aula de Atividade Pedagógica Coletiva de Formação promovida pela Secretaria Municipal de Educação - SME (APCF);\nd) 40 (quarenta) horas-aula de Atividade Pedagógica Individual (API);\nII - no caso de carga horária máxima: (NR)\na) (...)\nb) 5 (cinco) horas-aula de Atividade Pedagógica Coletiva do Professor na Escola (APCPE);\nc) 15 (quinze) horas-aula de Atividade Pedagógica Coletiva de Formação promovida pela Secretaria Municipal de Educação - SME (APCF);\nd) 80 (oitenta) horas-aula de Atividade Pedagógica Individual (API).\n§1º O professor com acréscimo de carga horária em séries diferentes, terá direito a mais 20 (vinte) horas-aula de atividades pedagógicas coletivas, passando sua carga horária máxima para 360 (trezentas e sessenta) horas-aula.\n§2º (...)\" (NR)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O artigo 14, da Lei Municipal nº 1.994/2001, passa a vigorar com a seguinte redação e com a inclusão da Alínea \"a\" no parágrafo primeiro:\n\"Art. 14 (...)\nI - (...)\nII - (...)\nIII - (...)\n§1º A jornada de trabalho dos docentes será distribuída da seguinte forma:\nPROFESSOR I - 180 (cento e oitenta) horas mensais, sendo 120 (cento e vinte) h/aula para docência, mais 60 (sessenta) h/aula para Atividades Formativas. (NR) As 60 (sessenta) h/aula para Atividades Formativas serão distribuídas da seguinte forma: 40 (quarenta) h/aula para Atividade Pedagógica Individual (API), 5 (cinco) h/aula para Atividade Pedagógica Coletiva do Professor na Escola (APCPE) e mais 15 (quinze) h/aula para Atividade Pedagógica Coletiva de Formação promovida pela Secretaria Municipal de Educação - SME (APCF). (AC) PROFESSOR II - (...) \"§2º Em caráter excepcional, no que se refere ao preenchimento de lacunas curriculares, poderá ser permitido um acréscimo de 160 (cento e sessenta) h/aula para PROFESSOR I e 150 (cento e cinquenta) h/aula para PROFESSOR II.\" (NR)\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta lei será regulamentada por Decreto e entrará em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revogam-se as disposições contrárias à presente lei, à Lei Municipal nº 2.280/2005 (Estatuto do Magistério) e à Lei Municipal nº 1.994/2001 (PCR - Plano de Carreira e Remuneração).\nPalácio Joaquim Nabuco, em 20 de setembro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.807, de 20 de setembro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03804",
+   "short": "Lei 3804/2022",
+   "title": "Lei nº 3.804, de 31 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2021",
+   "first_law": "lei-2022-03804",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/2021/lei_no_3804_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "7825485cbb5333d12d89458c3a3355ad9df0c1e6f3697612678af9e75b4eed04",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.804, DE 31 DE AGOSTO DE 2022.\nEmenta: Dá nome a rua VL 03, setor 01, no bairro de Enseada dos Corais, passando a ser denominada rua Abílio Serafim Correia.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá nome a rua VL 03, setor 01, no bairro de Enseada dos Corais, que passará a se denominar rua Abílio Serafim Correia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.804, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03803",
+   "short": "Lei 3803/2022",
+   "title": "Lei nº 3.803, de 31 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2031",
+   "first_law": "lei-2022-03803",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/2031/lei-3.803-2022..pdf",
+     "sha256": "220a380e71f4d13cf40c020b8a91462267b736670dcb5115881343c07a0b7e89",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.803, DE 31 DE AGOSTO DE 2022.\nEmenta: Dá nome a rua 01, no loteamento Bom Conselho, em Ponte dos Carvalhos, Cabo de Santo Agostinho, passando a ser denominada rua Marlene de Oliveira Cunha.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá nome a rua 01, no loteamento Bom Conselho, em Ponte dos Carvalhos, Cabo de Santo Agostinho, que passará a ser denominada rua Marlene de Oliveira Cunha.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.803, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03801",
+   "short": "Lei 3801/2022",
+   "title": "Lei nº 3.801, de 31 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2025",
+   "first_law": "lei-2022-03801",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2023-04-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/2025/lei_no_3801_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "9099bc512a4c2ed84d8951cdbbb0f553d9da04ddbc88816c128d6d0c51a98852",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.801, DE 31 DE AGOSTO DE 2022.\nEmenta: Institui o Dia Municipal do Doador de Sangue e a semana municipal do doador de sangue e dispõe sobre incentivos a doação de sangue em âmbito municipal.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Fica instituído o \"Dia Municipal do Doador de Sangue\", a ser comemorado, anualmente, no dia 14 de junho e designada a \"Semana Municipal de Incentivo à Doação de Sangue\" a ser realizada sempre na semana que antecede a tal data de cada ano.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° A Semana Municipal de Incentivo à Doação de Sangue tem por objetivo conscientizar a população do município do Cabo de Santo Agostinho, através de procedimentos informativos, educativos e organizados sobre a importância de doação de sangue, seus procedimentos, sua confiabilidade e quais os possíveis doadores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta semana será comemorada com destaque e extensivamente divulgada, ficando autorizado o Poder Público Municipal a estabelecer e organizar, calendário de atividades a serem desenvolvidas durante a semana.\n§1º A prefeitura Municipal, por meio de sua Secretaria de Saúde, poderá providenciar material de divulgação da Semana Municipal de Incentivo à Doação de Sangue e do Dia Municipal do Doador de Sangue.\n§2º Durante o evento, promover-se-á ampla divulgação de campanhas visando esclarecer a população sobre a importância da doação de sangue, mobilizando, inclusive, os profissionais da saúde e corpo docente da rede municipal de ensino.\n§3º Para efetivação do evento, o Poder Executivo Municipal poderá buscar apoio, a fim de celebrar parcerias, com veículos de comunicação, empresas de iniciativa privada, igrejas, escolas públicas e privadas, clubes de serviço e comunidade, em geral, além de outros organismos selecionados a critério da Administração Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° A Semana Municipal de Incentivo à Doação de Sangue e do Dia Municipal do Doador de Sangue, criados por esta Lei, serão incluídos no calendário oficial do Município.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° (VETADO)\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° (VETADO)\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° (VETADO)\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° O doador regular de sangue que for servidor púbico terá acrescido um dia em suas férias para cada doação realizada, em cada período aquisitivo, tendo como limite quatro doações por ano.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° O doador regular de sangue fica isento do pagamento de taxa de inscrição em concursos públicos para provimento de cargos ou empregos públicos, efetivos ou temporários, da administração pública municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Para os efeitos desta Lei é considerado doador regular de sangue toda pessoa que, comprovadamente, realizar pelo menos três doações, no caso de homens, e de duas no caso de mulheres, no período de doze meses antecedentes a data em quem for pleiteado qualquer dos incentivos enumerados nesta Lei.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11°",
+       "kind": "article",
+       "text": "Art. 11° As despesas decorrentes da implementação desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 O Poder Executivo regulamentará a presente Lei no prazo de 90 dias, a contar da data de publicação.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 31 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.801, de 31 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03798",
+   "short": "Lei 3798/2022",
+   "title": "Lei nº 3.798, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1880",
+   "first_law": "lei-2022-03798",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1880/lei_no_3.798_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "39a81e056ee2624bc4ec133508c75adc313bbb8a52de782f491009646bc7158a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.798, DE 30 DE AGOSTO DE 2022.\nEmenta: Dá o nome Professora Lúcia Farias Cabral Romeu ao Centro Municipal de Educação Infantil localizado na Rua Manoel Queiroz da Silva, no bairro Torrinha, no município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Dá o nome Professora Lúcia Farias Cabral Romeu ao Centro Municipal de Educação Infantil localizado na Rua Manoel Queiroz da Silva, no bairro Torrinha, no município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.798, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

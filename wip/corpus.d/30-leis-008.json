@@ -1,0 +1,2033 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "38 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03795": {
+   "label": "Lei nº 3.795, de 30 de agosto de 2022",
+   "title": "Denomina oficialmente a rua da Mangueira, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1806",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03794": {
+   "label": "Lei nº 3.794, de 30 de agosto de 2022",
+   "title": "Denomina oficialmente a rua da Cocaia, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1805",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03793": {
+   "label": "Lei nº 3.793, de 30 de agosto de 2022",
+   "title": "Denomina oficialmente a Travessa Antônio José de Santana, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1886",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03792": {
+   "label": "Lei nº 3.792, de 30 de agosto de 2022",
+   "title": "Denomina oficialmente a Travessa Primeira Hercílio Guedes, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1887",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03791": {
+   "label": "Lei nº 3.791, de 30 de agosto de 2022",
+   "title": "Denomina oficialmente a Travessa Hercílio Guedes, em Suape, Cabo de Santo Agostinho",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1888",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03790": {
+   "label": "Lei nº 3.790, de 30 de agosto de 2022",
+   "title": "Denomina oficialmente a Travessa 2ª José Conrado de Barros, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1889",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03789": {
+   "label": "Lei nº 3.789, de 30 de agosto de 2022",
+   "title": "Institui no Calendário Oficial do Município o dia Municipal do Samba e do Pagode.",
+   "kind": "law",
+   "enacted": "2022-08-30",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1890",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03788": {
+   "label": "Lei nº 3.788, de 29 de agosto de 2022",
+   "title": "Veda a nomeação para cargos em comissão de pessoas que tenham sido condenadas pela Lei Federal nº 13.104, de 9 de março de 2015 (lei do Feminicídio), no âmbito do município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-08-29",
+   "published": "2022-09-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1891",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03787": {
+   "label": "Lei nº 3.787, de 8 de agosto de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Magnólias).",
+   "kind": "law",
+   "enacted": "2022-08-08",
+   "published": "2022-08-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1892",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03786": {
+   "label": "Lei nº 3.786, de 8 de agosto de 2022",
+   "title": "Regulamenta a Declaração de Utilidade Pública de entidades que servem desinteressadamente a coletividade no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-08-08",
+   "published": "2022-10-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1900",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03785": {
+   "label": "Lei nº 3.785, de 8 de agosto de 2022",
+   "title": "Dispõe sobre averbação de consignações em folha de pagamento, no âmbito do Poder Legislativo Municipal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-08-08",
+   "published": "2022-08-12",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1893",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03783": {
+   "label": "Lei nº 3.783, de 13 de julho de 2022",
+   "title": "Estabelece no calendário municipal o Dia Municipal da Alimentação Saudável.",
+   "kind": "law",
+   "enacted": "2022-07-13",
+   "published": "2022-10-14",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1898",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03782": {
+   "label": "Lei nº 3.782, de 13 de julho de 2022",
+   "title": "Dispõe sobre a concessão de combustíveis para as atividades de apoio e funcionamento ao Gabinete do Vereador.",
+   "kind": "law",
+   "enacted": "2022-07-13",
+   "published": "2022-08-12",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1896",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03781": {
+   "label": "Lei nº 3.781, de 13 de julho de 2022",
+   "title": "Altera a Lei 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-07-13",
+   "published": "2022-12-06",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1899",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03780": {
+   "label": "Lei nº 3.780, de 13 de julho de 2022",
+   "title": "Altera dispositivos da Lei nº 3.548, de 04 de agosto de 2020, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-07-13",
+   "published": "2022-07-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1897",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03778": {
+   "label": "Lei nº 3.778, de 26 de maio de 2022",
+   "title": "Institui o Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP, os Fóruns Distritais de Segurança Pública e Defesa Social, a Conferência Municipal de Segurança Pública e Defesa Social e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-05-26",
+   "published": "2022-05-30",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1901",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03773": {
+   "label": "Lei nº 3.773, de 10 de maio de 2022",
+   "title": "Institui a Semana Municipal de Combate, Prevenção e Conscientização a AIDS e demais doenças sexualmente transmissíveis, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1858",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03769": {
+   "label": "Lei nº 3.769, de 10 de maio de 2022",
+   "title": "Declara o Pão de Coco de Jussaral Patrimônio Imaterial deste Município.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1854",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03768": {
+   "label": "Lei nº 3.768, de 10 de maio de 2022",
+   "title": "Denomina oficialmente a rua Primavera, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-05-10",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1853",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03767": {
+   "label": "Lei nº 3.767, de 19 de abril de 2022",
+   "title": "Inclui no calendário de comemorações oficiais do Município a Semana Quebrando o Silêncio.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1852",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03765": {
+   "label": "Lei nº 3.765, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Camélias).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1850",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03764": {
+   "label": "Lei nº 3.764, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua dos Eucaliptos).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1804",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03763": {
+   "label": "Lei nº 3.763, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Cerejeiras).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1849",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03762": {
+   "label": "Lei nº 3.762, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Bromélias).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1848",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03761": {
+   "label": "Lei nº 3.761, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Três Marias).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1847",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03760": {
+   "label": "Lei nº 3.760, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Gardênias).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1846",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03759": {
+   "label": "Lei nº 3.759, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua dos Girassóis).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1845",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03758": {
+   "label": "Lei nº 3.758, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Margaridas).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1844",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03757": {
+   "label": "Lei nº 3.757, de 19 de abril de 2022",
+   "title": "Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua dos Lírios).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1885",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03756": {
+   "label": "Lei nº 3.756, de 19 de abril de 2022",
+   "title": "Denomina oficialmente a Travessa 1ª José Conrado de Barros, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1842",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03755": {
+   "label": "Lei nº 3.755, de 19 de abril de 2022",
+   "title": "Denomina oficialmente a rua 29 de Dezembro, Cepovo, em Suape, Cabo de Santo Agostinho",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1841",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03754": {
+   "label": "Lei nº 3.754, de 19 de abril de 2022",
+   "title": "Denomina oficialmente a rua do Conselho, Cepovo, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1840",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03753": {
+   "label": "Lei nº 3.753, de 19 de abril de 2022",
+   "title": "Denomina oficialmente a rua da Praia, em Suape, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1839",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03752": {
+   "label": "Lei nº 3.752, de 19 de abril de 2022",
+   "title": "Dá nome a rua VL 29, Setor 01, no bairro de Enseada dos Corais, passando a ser denominada rua Vereador Carlos Antônio da Cruz (Cal Corrente).",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1838",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03751": {
+   "label": "Lei nº 3.751, de 19 de abril de 2022",
+   "title": "Denomina oficialmente a avenida Laura Cavalcanti, em Gaibu, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1837",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03750": {
+   "label": "Lei nº 3.750, de 19 de abril de 2022",
+   "title": "Denomina oficialmente a rua das Dálias, em Gaibu, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1836",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03749": {
+   "label": "Lei nº 3.749, de 19 de abril de 2022",
+   "title": "Dá o nome Douglas Menezes de Oliveira a Escola Municipal que se encontra em fase de Construção no Distrito de Ponte dos Carvalhos, no Município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1884",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03748": {
+   "label": "Lei nº 3.748, de 19 de abril de 2022",
+   "title": "Dá o nome Benvenuto Mira da Silveira ao Palácio da Cultura, no bairro Centro, no Município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-04-19",
+   "published": "2022-05-23",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1835",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03795",
+   "short": "Lei 3795/2022",
+   "title": "Lei nº 3.795, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1806",
+   "first_law": "lei-2022-03795",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1806/lei-3.795-2022.pdf",
+     "sha256": "d6d65268a4e3dda1cfb862b5fb02581bae25ddd7c0166e0c7ca3cdd4d7708e46",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.795, DE 30 DE AGOSTO DE 2022.\nEmenta: Denomina oficialmente a rua da Mangueira, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua da Mangueira, a rua já conhecida como rua da Mangueira, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.795, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03794",
+   "short": "Lei 3794/2022",
+   "title": "Lei nº 3.794, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1805",
+   "first_law": "lei-2022-03794",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1805/lei-3.794-2022..pdf",
+     "sha256": "b71aa2a1bdec069ed322a015050cc8e6c7a2e22f5da8ca05e2e7d48657f41827",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.794, DE 30 DE AGOSTO DE 2022.\nEmenta: Denomina oficialmente a rua da Cocaia, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua da Cocaia, a rua já conhecida como rua da Cocaia, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.794, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03793",
+   "short": "Lei 3793/2022",
+   "title": "Lei nº 3.793, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1886",
+   "first_law": "lei-2022-03793",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1886/lei_no_3793_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "ecae98926fcbff7c9888cefcd090a7b62a26f5231ed4ceb8383af55eb2b77568",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.793, DE 30 DE AGOSTO DE 2022.\nEmenta: Denomina oficialmente a Travessa Antônio José de Santana, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Travessa Antônio José de Santana, a travessa já conhecida como Travessa Antônio José de Santana, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.793, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03792",
+   "short": "Lei 3792/2022",
+   "title": "Lei nº 3.792, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1887",
+   "first_law": "lei-2022-03792",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1887/lei_no_3792_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "76cebadf6540706ee83ff337a2a149873d48d00d94ab2b7ebcd69609ca3616ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.792, DE 30 DE AGOSTO DE 2022.\nEmenta: Denomina oficialmente a Travessa Primeira Hercílio Guedes, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Travessa Primeira Hercílio Guedes, a travessa já conhecida como Travessa Primeira Hercílio Guedes, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.792, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03791",
+   "short": "Lei 3791/2022",
+   "title": "Lei nº 3.791, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1888",
+   "first_law": "lei-2022-03791",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1888/lei_no_3791_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "b59eee0e9c0e2991a10a94d3c7b474cf6534fb30f4f5c4af6a19b9b59f975f32",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.791, DE 30 DE AGOSTO DE 2022.\nEmenta: Denomina oficialmente a Travessa Hercílio Guedes, em Suape, Cabo de Santo Agostinho O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Travessa Hercílio Guedes, a travessa já conhecida como Travessa Hercílio Guedes, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.791, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03790",
+   "short": "Lei 3790/2022",
+   "title": "Lei nº 3.790, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1889",
+   "first_law": "lei-2022-03790",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1889/lei_no_3790_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "ef3c2aac0406ede50bed8a95fec3abe8b3644b0f72bcf0ac47a17249a66aa730",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.790, DE 30 DE AGOSTO DE 2022.\nEmenta: Denomina oficialmente a Travessa 2ª José Conrado de Barros, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Travessa 2ª José Conrado de Barros, a travessa já conhecida como Travessa 2ª José Conrado de Barros, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.790, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03789",
+   "short": "Lei 3789/2022",
+   "title": "Lei nº 3.789, de 30 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1890",
+   "first_law": "lei-2022-03789",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1890/lei_no_3789_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "de231c5aa562f69d0055f3009dfa1bba180bf74b24373481397664162a1cf20c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.789, DE 30 DE AGOSTO DE 2022.\nEmenta: Institui no Calendário Oficial do Município o dia Municipal do Samba e do Pagode.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário oficial do Município, o dia 28 de outubro como o dia municipal do Samba e do Pagode.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.789, de 30 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03788",
+   "short": "Lei 3788/2022",
+   "title": "Lei nº 3.788, de 29 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1891",
+   "first_law": "lei-2022-03788",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-09-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1891/lei_no_3788_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "c4539a597d0629749bf5c4592d8f501c337a9d5cbc9821d4f5fb20b84c27ffed",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.788, DE 29 DE AGOSTO DE 2022.\nEmenta: Veda a nomeação para cargos em comissão de pessoas que tenham sido condenadas pela Lei Federal nº 13.104, de 9 de março de 2015 (lei do Feminicídio), no âmbito do município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica vedada a nomeação, no âmbito da Administração Pública Direta e Indireta dos Poderes Executivo e Legislativo do Município do Cabo de Santo Agostinho, para todos os cargos em comissão, de livre nomeação e exoneração, de pessoas que tiverem sido condenadas nas condições previstas na Lei Federal nº 13.104, de 09 de março de 2015 (Lei do Feminicídio).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A vedação de que trata o art. 1º\nI - dar-se-á após condenação em decisão transitada em julgado;\ne\nII - estender-se-á até o comprovado cumprimento da pena.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As pessoas que estiverem exercendo cargos em comissão a partir da vigência desta Lei e se enquadrarem nos termos do art. 1º e do inciso I, do art. 2º deverão ser imediatamente exoneradas de seus cargos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 29 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.788, de 29 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03787",
+   "short": "Lei 3787/2022",
+   "title": "Lei nº 3.787, de 8 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1892",
+   "first_law": "lei-2022-03787",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1892/lei_no_3787_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "0cde19486362d008bbba772d4c8bd8f8843de28ad4bd2546a89a2b0ad03f3eec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.787, DE 08 DE AGOSTO DE 2022.\nEmenta: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Magnólias).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Magnólias a via local 22, código de logradouro 12648-9.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 08 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.787, de 8 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03786",
+   "short": "Lei 3786/2022",
+   "title": "Lei nº 3.786, de 8 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1900",
+   "first_law": "lei-2022-03786",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1900/lei_no_3786_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "f40ef33bc6e2e6c0cd76669f3499075ecf9098a8ea081ff2a6a3c746a300efdd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.786, DE 08 DE AGOSTO DE 2022.\nEmenta:\nRegulamenta a Declaração de Utilidade Pública de entidades que servem desinteressadamente a coletividade no município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei tem por objetivo dispor sobre o reconhecimento de utilidade pública municipal no âmbito do município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Poderão ser declarados de utilidade pública municipal, por iniciativa de qualquer membro da Câmara Municipal do Cabo de Santo Agostinho, por meio de projeto de lei, as entidades constituídas na forma de pessoas jurídicas de direito privado, com fins não econômicos, que desenvolvam no âmbito do Município atividades de interesse coletivo, com o objetivo de promover:\nI - educação gratuita;\nII - saúde gratuita;\nIII - assistência social;\nIV - segurança alimentar;\nV - a prática gratuita de esportes;\nVI - cultura, defesa e conservação do patrimônio histórico e das artes;\nVII - o voluntariado e a filantropia;\nVIII - a defesa, preservação e conservação do meio ambiente e promoção do desenvolvimento sustentável;\nIX - o desenvolvimento econômico e social e o combate a pobreza;\nX - a experimentação, não lucrativa, de novos modelos socioprodutivos e de sistemas alternativos de produção, comércio, emprego e crédito;\nXI - os direitos estabelecidos, construção de novos direitos de assessoria jurídica.\nXII - a ética, a paz, a cidadania, os direitos humanos, a democracia e outros valores universais; e\nXIII - estudos e pesquisas científicas, desenvolvimento de tecnologias alternativas, produção e divulgação de informações e conhecimentos técnicos e científicos.\n§1º As entidades deverão prestar serviços de natureza relevante e de notório caráter comunitário e social, concorrentes com aqueles prestados pelo Município.\n§2º Não serão reconhecidas de utilidade pública, ainda que desenvolvam atividades com os objetivos descritos nos incisos do caput deste artigo, as entidades:\nI - de benefício mútuo destinadas a proporcionar serviços ou bens a um número restrito de associados, não extensivos a comunidade em que atua;\nII - partidárias e assemelhadas, inclusive suas fundações; e\nIII - creditícias que tenham vinculação com o sistema financeiro nacional a que se refere o artigo 92 da Constituição Federal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Para serem declaradas de utilidade públicas as entidades deverão comprovar os seguintes requisitos:\nI - ser constituída no município do Cabo de Santo Agostinho;\nII - inscrição no Cadastro Nacional de Pessoa Jurídica (CNPJ);\nIII - efetivo e contínuo funcionamento nos 12 (doze) meses imediatamente anteriores a formação do pedido, por meio de declaração, em papel timbrado, com a nominata da diretoria atual, data do início e término da gestão, número do registro do CNPJ e endereço da instituição, firmada por um dos seguintes agentes públicos onde a entidade tem sua sede:\nChefe do Poder Executivo Municipal, Secretário Municipal ou Procurador do Município;\nMembro do Poder Legislativo Municipal;\nAutoridade judiciária;\nMembro do Ministério Público; ou Delegado de Polícia;\nConselhos Municipais da área em que a entidade atua;\nIV - ata de fundação, estatuto e alterações, registrado em cartório;\nV - ata da eleição e posse da diretoria em exercício, registradas em cartório;\nVI - que não remunere os cargos da diretoria ou conselho e que não distribua lucros, bonificação ou vantagens auferidas, mediante o exercício de suas atividades, a dirigentes, mantenedor ou associado, sob nenhuma forma ou pretexto, devidamente expresso em seu estatuto social;\nVII - que promoveu atividade expressa no art. 2º desta Lei, em benefício da comunidade, nos 12 (doze) meses anteriores a formulação do pedido, demonstrada em relatório circunstanciado;\nParágrafo único. Os documentos referidos neste artigo devem ser originais ou cópias simples.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A entidade que alterar a sede e/ou denominação social deve solicitar à Câmara Municipal do Cabo de Santo Agostinho a alteração da norma legal que a reconheceu de utilidade pública municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A Câmara Municipal do Cabo de Santo Agostinho expedirá certidão de reconhecimento de utilidade pública somente as entidades que atenderem ao disposto no artigo 3º.\nParágrafo único. As entidades para fazerem uso dos benefícios legais do título de utilidade pública, devem apresentar certidão atualizada, com validade de 1 (um) ano.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Fica revogada a Lei nº 3.581, de 03 de dezembro de 2020.\nPalácio Joaquim Nabuco, em 08 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.786, de 8 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03785",
+   "short": "Lei 3785/2022",
+   "title": "Lei nº 3.785, de 8 de agosto de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1893",
+   "first_law": "lei-2022-03785",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-12",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1893/lei_no_3785_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "d3e6ac57775a97f459bbcc33927f80c09f3111cf612438d3ea79fc9cf078267a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.785, DE 08 DE AGOSTO DE 2022.\nEmenta:\nDispõe sobre averbação de consignações em folha de pagamento, no âmbito do Poder Legislativo Municipal, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A averbação de consignação em folha de pagamento, no âmbito do Poder Legislativo Municipal obedecerá a legislação em vigor, e em especial, as normas estabelecidas nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para fins desta Lei, consideram-se:\nI - Consignações compulsórias:\nContribuição para fundos integrantes do Sistema de Previdência Social dos Servidores do Município do Cabo de Santo Agostinho, de servidores públicos ocupantes de cargos efetivos, servidores aposentados, e pensionistas, no âmbito do Poder Legislativo Municipal;\nPensão alimentícia e outras decorrentes de decisão judicial;\nIndenização a Fazenda Pública Municipal em decorrência de ressarcimento ao erário dou restituição de valores pagos indevidamente;\nContribuição para os respectivos regimes de previdência, em se tratando de ocupantes de cargos em comissão, vereadores, servidores a disposição do Poder Legislativo Municipal, celetistas e contratados temporariamente para atender excepcional interesse público;\nImposto sobre renda e proventos de qualquer natureza.\nII - Consignações facultativas:\nCompensação por benefícios ou auxílios prestados aos servidores pela Fazenda Pública Municipal;\nContribuições para prêmios de seguro de vida;\nContribuições para planos de saúde e/ou odontológicos;\nContribuições para planos de pecúlio, renda mensal, ou previdência complementar;\nAmortização de empréstimo em geral;\nAmortização de despesas realizadas mediante cartões de crédito com desconto mínimo em folha de pagamento;\nAmortização de despesas realizadas mediante cartões de serviço destinados a aquisição de medicamentos;\nContribuições para sindicatos, associações representativas de classe e/ou cooperativas de crédito;\nAmortização de empréstimos ou financiamentos concedidos para fins de aquisição de imóvel próprio;\nDoações\nIII - consignante: Poder Legislativo Municipal;\nIV - consignados: servidores públicos, ativos e inativos, ou reformados, empregados públicos, pensionistas e vereadores, no âmbito do Poder Legislativo Municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Legislativo não está obrigado a implementar as consignações facultativas no sistema de folha de pagamento, ainda que seja de interesse do servidor a autorização do desconto\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 08 de agosto de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.785, de 8 de agosto de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03783",
+   "short": "Lei 3783/2022",
+   "title": "Lei nº 3.783, de 13 de julho de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1898",
+   "first_law": "lei-2022-03783",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-10-14",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1898/lei_no_3783_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "d6eabfbbf435302e3de88d12e4ccaa2f17dd3b4633d07f96f5bb311fca4f02b0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.783, DE 13 DE JULHO DE 2022.\nEmenta: Estabelece no calendário municipal o Dia Municipal da Alimentação Saudável.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica estabelecido no calendário municipal, o dia 20 de outubro como o Dia Municipal da Alimentação Saudável.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.783, de 13 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03782",
+   "short": "Lei 3782/2022",
+   "title": "Lei nº 3.782, de 13 de julho de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1896",
+   "first_law": "lei-2022-03782",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-08-12",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1896/lei_no_3782_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "f43d6c2ba46a234e6184956d9e1e6064c1cc8a1ad1f01f3a3809af22b197096f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.782, DE 13 DE JULHO DE 2022.\nEmenta:\nDispõe sobre a concessão de combustíveis para as atividades de apoio e funcionamento ao Gabinete do Vereador.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica concedida uma cota de combustíveis para atendimento às atividades de apoio e funcionamento ao Gabinete do Vereador, que será distribuída por Gabinete, sob a administração da Presidência da Câmara Municipal.\nParágrafo único. Para fins de implementação do previsto no caput deste artigo, a Presidência fará realizar procedimento de licitação, nos termos da legislação federal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O valor máximo para despesas com combustíveis fica estabelecido até o montante de 400 (quatrocentos litros).\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A forma do dispêndio, por Gabinete de Vereador, será regulamentada mediante Resolução da Mesa Diretora.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica a Mesa Diretora autorizada a baixar normas e adotar os procedimentos administrativos necessários ao controle e a fiscalização de utilização da referida cota, inclusive os casos omissos que visem a melhor aplicação da cota de combustível.\n"
+      },
+      "art-0005": {
+       "label": "Art.5º",
+       "kind": "article",
+       "text": "Art.5ºO Poder Legislativo Municipal da cidade do Cabo de Santo Agostinho poderá realizar a locação de carros para os gabinetes dos Vereadores da Casa, para que possam desenvolver as suas atividades parlamentares ficando os Edis responsáveis pela sua utilização.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º As despesas decorrentes da presente lei correrão a conta de dotações orçamentárias próprias, consignadas ao orçamento do Poder Legislativo, procedendo-se no caso de transferências ou suplementações, nos termos da legislação financeira em vigor.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.782, de 13 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03781",
+   "short": "Lei 3781/2022",
+   "title": "Lei nº 3.781, de 13 de julho de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1899",
+   "first_law": "lei-2022-03781",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-12-06",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1899/lei-3781-2022.pdf",
+     "sha256": "fe8315fb9f86b961790148727cf7491de6476ebde82650ef0b4effc72bfbb0fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.781, DE 13 DE JULHO DE 2022.\nEmenta: Altera a Lei 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 2º da Lei nº 3.542/2020, passará a vigorar com a seguinte redação:\n\"Art. 2º O Abono Covid-19 será de 15% (quinze por cento) sobre o valor do salário, referente ao período de julho de 2020 a 30 de junho de 2022. (NR)\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.781, de 13 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03780",
+   "short": "Lei 3780/2022",
+   "title": "Lei nº 3.780, de 13 de julho de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1897",
+   "first_law": "lei-2022-03780",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-07-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1897/lei_no_3780_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "4d2095343367c8d0aa2a42ffbc7b7ad6d6201229e451556e6ab03997a3a21bec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.780, DE 13 DE JULHO DE 2022.\nEmenta: Altera dispositivos da Lei nº 3.548, de 04 de agosto de 2020, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 6º da Lei nº 3.548/2022 passará a vigorar acrescido dos seguintes §2º, §3º e §4º \"Art. 6º (....)\n§2º Na ocasião do Guarda Civil Municipal desempenhar atividade que necessite utilizar de vestimentas de representação, que não seja o fardamento, no período que o servidor estiver à disposição, o Auxílio para Aquisição de Uniforme (AAU) poder ser utilizado para aquisição de vestuário compatível com a atividade.\n§3º Entende-se por vestuário os seguintes itens:\nPaletó;\nGravata;\nCinto;\nCalça social ou calça jeans;\nCamisa social manga curta ou comprida;\nCamisa tipo polo;\nMeias;\nSapato social; e Tênis.\n§4º A aquisição individual do vestuário não isenta os servidores do cumprimento integral do respectivo regulamento, ou qualquer outro instrumento legal equivalente, sendo decorrente a aplicabilidade das disposições ou outras providências necessárias\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de julho de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.780, de 13 de julho de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03778",
+   "short": "Lei 3778/2022",
+   "title": "Lei nº 3.778, de 26 de maio de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1901",
+   "first_law": "lei-2022-03778",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-30",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1901/lei_ordinaria_no_3778_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "0f1b6947e4a1ec869ddff84c96b206c7d9341321a946c713f735aafaa2c1967c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.778, DE 26 DE MAIO DE 2022.\nEmenta: Institui o Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP, os Fóruns Distritais de Segurança Pública e Defesa Social, a Conferência Municipal de Segurança Pública e Defesa Social e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP, no âmbito do Município do Cabo de Santo Agostinho, com finalidade de integrar, de forma estratégica, o Sistema Único de Segurança Pública, nos termos do Art. 9º da Lei Federal nº 13.675, de 11 de junho de 2018.\nParágrafo único. O Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP tem natureza colegiada, de caráter permanente, com competência propositiva, consultiva, sugestiva, de acompanhamento da Política Municipal de Segurança Pública e de Defesa Social desenvolvida no âmbito do Município do Cabo de Santo Agostinho, com representantes governamentais e de entidades da sociedade civil organizada com atuação ou pesquisa na área de segurança pública.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP exercerá o acompanhamento das instituições referidas no §2º do art. 9º da Lei Federal nº 13.675, de 11 de junho de 2018, no âmbito do município do Cabo de Santo Agostinho, e poderá recomendar providências legais às autoridades competentes.\nParágrafo único. O acompanhamento de que trata o caput deste artigo considerará, entre outros, os seguintes aspectos:\nI - as condições de trabalho, a valorização e o respeito pela integridade física e moral das corporações;\nII - o atingimento das metas previstas nesta Lei;\nIII - o resultado célere na apuração das denúncias em tramitação nas respectivas corregedorias;\nIV - o grau de confiabilidade e aceitabilidade do órgão pela população por ele atendida.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Ao Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP compete:\nI - formular e definir diretrizes para a política municipal de segurança pública e defesa social, com vistas à prevenção e à repressão da violência e da criminalidade;\nII - apoiar a Secretaria Municipal de Defesa Social - SMDS na articulação com outros órgãos e entidades da administração pública estadual e municipal, promovendo a ampliação da cooperação mútua e o estabelecimento de estratégias comuns para execução de políticas públicas de defesa social;\nIII - promover a realização de estudos, debates e pesquisas sobre segurança e defesa social no Município do Cabo de Santo Agostinho, com vistas a contribuir na elaboração de propostas de políticas públicas;\nIV - elaborar e aprovar o seu Regimento Interno;\nV - decidir sobre a criação de Comissões Especiais e Câmaras Temáticas vinculadas ao CMSUSP;\nVI - apoiar administrativamente e aprovar o Regimentos Interno Único dos Fóruns Distritais de Segurança Pública e Defesa Social;\nVII - analisar e aprovar o relatório de gestão anual dos recursos oriundos do Fundo Municipal de Segurança Pública -FMSP;\nVIII - assessorar e fiscalizar os Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## Subseção II Estrutura e Composição\nArt. 4º O Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP terá a seguinte estrutura:\nI - Plenário;\nII - Presidência;\nIII - Vice-Presidência;\nIV - Secretaria Executiva;\nV - Coordenadoria dos Fóruns Distritais de Segurança Pública e Defesa Social.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Os Conselheiros do CMSUSP, em número de 24 (vinte e quatro), serão indicados entre gestores do Poder Público e representantes de entidades não-governamentais, conforme regulamento, entre membros da sociedade civil organizada, observada a seguinte composição:\nI - 12 (doze) Conselheiros do Poder Público, sendo:\na) o Secretário Municipal de Defesa Social;\nb) o Comandante da Guarda Civil Municipal;\nc) 1 (um) representante da Secretaria Executiva da Juventude e Esportes - SEJES;\nd) 1 (um) representante da Secretaria Executiva da Mulher;\ne) 1 (um) representante da Secretaria Municipal de Assuntos Estratégicos - SMAE;\nf) 1 (um) representante da Secretaria Municipal de Programas Sociais - SMPROS;\ng) 1 representante da Secretaria Municipal de Educação - SME;\nh) 1 (um) representante do Defensoria Pública;\ni) 1 (um) representante do Ministério Público;\nj) 1 (um) representante do Poder Judiciário;\nk) 1 (um) representante da Polícia Civil;\nl) 1 (um) representante da Polícia Militar.\nII - 12 (doze) Conselheiros das seguintes entidades não-governamentais:\na) 1 (um) representante da Ordem dos Advogados do Brasil (OAB), devidamente registrado na subseccional do Cabo de Santo Agostinho;\nb) 1 (um) representante dos Conselhos Tutelares do Município do Cabo de Santo Agostinho;\nc) 1 (um) representante de entidade da sociedade civil organizada, legalmente estabelecida há mais de dois anos, e cuja finalidade esteja vinculada à representação de interesses de profissionais da segurança pública, sediada no município do Cabo de Santo Agostinho;\nd) 1 (um) representante de organizações religiosas, legalmente constituída há mais de 2 (dois) anos, sediada no município do Cabo de Santo Agostinho;\ne) o Coordenador Geral do Fórum Distrital de Segurança Pública e Defesa Social do Distrito Sede do Cabo de Santo Agostinho;\nf) o Coordenador Geral do Fórum Distrital de Segurança Pública e Defesa Social do Distrito de Ponte dos Carvalhos;\ng) o Coordenador Geral do Fórum Distrital de Segurança Pública e Defesa Social das do Distrito das Praias do Cabo de Santo Agostinho;\nh) o Coordenador Geral do Fórum Distrital de Segurança Pública e Defesa Social do Distrito de Juçaral;\ni) 1 (um) representante de entidade da sociedade civil organizada, legalmente estabelecida há mais de dois anos, e cuja finalidade esteja vinculada à representação de interesses e direitos das mulheres, sediada no município do Cabo de Santo Agostinho;\nj) 1 (um) representante de entidade da sociedade civil organizada, legalmente estabelecida há mais de dois anos, e cuja finalidade esteja vinculada à promoção da igualdade racial, sediada no município do Cabo de Santo Agostinho;\nk) 1 (um) representante da Associação Comercial do Cabo de Santo Agostinho;\nl) 1 (um) representante de entidade da sociedade civil organizada, legalmente estabelecida há mais de dois anos, e cuja finalidade esteja vinculada à representação de interesses de moradores da zona rural, sediada no município do Cabo de Santo Agostinho.\nParágrafo único. Além dos representantes dos órgãos elencados nos incisos do caput, poderão participar do CMSUSP, como convidados, outros representantes do Poder Público, de entidades e de representações.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## Subseção III Da Organização\nArt. 6º Os representantes das entidades não-governamentais, indicadas nas alíneas \"c\", \"d\", \"i\", \"j\", e \"l\" do inciso II do Art.\n5º desta Lei, titulares e suplentes, serão eleitos em fórum especialmente convocado para este fim, através de Edital publicado em Diário Oficial, com pelo menos 30 (trinta) dias de antecedência, sob acompanhamento do Ministério Público Estadual.\nParágrafo único. Os representantes das entidades não-governamentais, indicadas nas alíneas \"c\", \"d\", \"i\", \"j\", e \"l\" do inciso II do Art. 5º desta Lei, titulares e suplentes, serão indicados para compor o Plenário do CMSUSP, pelos Presidentes das entidades, e designados através de Ofício, no prazo de 10 (dez) dias, após as eleições.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As entidades eleitas indicarão os conselheiros titulares e suplentes.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Os representantes das entidades não-governamentais, bem como seus suplentes, serão indicados para compor o Plenário do CMSUSP pelo presidente da entidade eleita, e designados através de Ofício, no prazo de 10 (dez) dias, após as eleições.\n§ 1º As entidades não-governamentais poderão, a qualquer tempo, promover a substituição dos seus representantes através de Ofício, subscrito pelo presidente da instituição.\n§ 2º As entidades poderão ser substituídas pelos seus pares, sempre que a entidade suplente não possa assumir a titularidade, sendo então convocada a entidade imediatamente mais votada no processo eleitoral.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Os representantes dos órgãos do Poder Público, indicados no inciso I do Art. 5º desta Lei, titulares e suplentes, serão indicados, através de Ofício, subscrito pelo titular do órgão.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O Poder Executivo terá o prazo de até 30 (trinta) dias, após a realização das eleições, para dar posse aos membros do CMSUSP.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. O mandato de cada Entidade Conselheira da Sociedade Civil será de 02 (dois) anos, sendo permitida uma única recondução, por igual período.\nParágrafo único. Excetua-se do disposto no caput deste artigo, as entidades não-governamentais de que trata as alíneas \"a\", \"b\", \"e\", \"f\", \"g\", \"h\" e \"k\" do inciso II do Art. 5º desta Lei, os quais poderão ser reconduzidos por mais de uma vez.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "## Subseção IV Do Funcionamento\nArt. 12. A Secretaria Municipal de Defesa Social viabilizará as condições técnicas, administrativas e financeiras necessárias ao funcionamento do CMSUSP.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. O CMSUSP reunir-se-á ordinariamente mensalmente e extraordinariamente sempre que convocado por seu Presidente, por iniciativa própria ou a requerimento da maioria absoluta dos seus membros.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. O CMSUSP poderá instituir grupos temáticos, comissões temporárias e câmaras técnicas destinadas a subsidiar a Plenária sobre temas específicos.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O funcionamento e as atividades do CMSUSP serão estabelecidos em seu Regimento Interno.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Cada Conselheiro terá o seu respectivo suplente, o qual deverá ser vinculado ao mesmo órgão ou entidade do titular, que o substituirá nas suas ausências ou impedimentos.\n§ 1º Perderá o mandato o Conselheiro que faltar a 03 (três) reuniões consecutivas, ou 05 (cinco) alternadas, salvo justificativa por escrito aprovada pelo Plenário do Conselho.\n§ 2º Nos casos de morte, renúncia ou perda de mandato, o órgão ou entidade indicará, mediante ofício, os novos conselheiros, titular e suplente, que deverão representar o órgão ou entidade no conselho.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17. A função de Conselheiro será considerada serviço de interesse e relevância pública não sendo remunerada.\nParágrafo único. Fica autorizado o ressarcimento das despesas imprescindíveis para o exercício da função de conselheiro, na forma de seu Regimento Interno, mediante autorização do Plenário.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18. A Secretaria Executiva do CMSUSP será ocupada por 1 (um) servidor, efetivo ou comissionado, lotado na Secretaria Municipal de Defesa Social, que exercerá a função de apoio técnico e administrativo ao Conselho e ficará subordinado à Presidência do Conselho.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19. A representação do CMSUSP será exercida por seu Presidente, na sua ausência ou impedimento pelo Vice-Presidente ou por Conselheiro expressamente designado, pelo Plenário, para tal fim.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20. O Conselho Municipal de Segurança Pública e Defesa Social será presidido pelo Secretário Municipal de Defesa Social e terá os demais membros de sua Diretoria Executiva eleitos dentre os seus conselheiros titulares.\n§ 1º Caberá ao Presidente, além do voto de Conselheiro, o de desempate.\n§ 2º Ocorrendo ausência ou impedimento da Presidência, a mesma deverá ser exercida pela Vice-presidência.\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21. O Vice-Presidente do CMSUSP será escolhido, mediante eleição, dentre os conselheiros titulares das entidades não-governamentais, para um mandato de 02 (dois) anos, vedada a recondução.\nParágrafo único. Ocorrendo a ausência ou impedimento da Vice-presidência, a Presidência será exercida pelo Secretário Geral.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22. O Secretário Geral do CMSUSP será escolhido, mediante eleição, dentre os conselheiros titulares, para um mandato de 02 (dois) anos, vedada a recondução.\nParágrafo único. Compete ao Secretário Geral do CMSUSP:\nI - Redigir, editar e manter o Livro de correspondências recebidas e remetidas, com o registro dos nomes dos remetentes e destinatários e das datas de envio e recebimento;\nII - Redigir, editar e manter o Livro de Ata das Reuniões Ordinárias e Extraordinárias;\nIII - Redigir, editar e manter o Livro de presença;\nIV - Manter a documentação de habilitação dos conselheiros;\nV - Anunciar a convocação dos conselheiros, titulares e suplentes, mediante o envio de Ofício ou livro próprio com a ciência do convocado, para as Reuniões Ordinárias e Extraordinárias do CMSUSP.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23. O Coordenador dos Fóruns Municipais de Segurança Pública e Defesa Social será escolhido, mediante eleição, dentre os conselheiros titulares, para um mandato de 02 (dois) anos, vedada a recondução.\nParágrafo único. Compete ao Coordenador dos Fóruns Municipais de Segurança Pública e Defesa Social dar apoio aos Fóruns Distritais, especificamente, em suas deliberações nos distritos que integram as regiões geograficamente definidas no município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0024": {
+       "label": "Art. 24",
+       "kind": "article",
+       "text": "Art. 24. O Plenário é o órgão deliberativo e soberano do CMSUSP, constituído por todos os seus membros.\n§ 1º São atribuições do Plenário:\nI - Deliberar ou decidir de acordo com os artigos 2º e 3º desta Lei e conforme o Regimento Interno;\nII - Deliberar sobre a exclusão de membro do conselho que não compareceu a 03 (três) reuniões consecutivas, ou a 05 (cinco) reuniões alternadas do Plenário ou das comissões que integram, sem justificativa;\nIII - Alterar, reformar ou substituir o Regimento Interno;\nIV - Autorizar a criação de comissões temporárias e deliberar quanto à constituição e extinção de Comissões Permanentes;\nV - realizar a escolha dos membros das comissões temporárias e permanentes, sempre primando pela paridade;\nVI - Manifestar-se sobre matérias de sua competência legal, regulamentar e regimental, tais como:\na) Estudos e relatórios de impacto na segurança pública;\nb) Plano Municipal de segurança pública;\nc) Legislação e resoluções e suas alterações;\nd) Obras e edificações e suas alterações que envolvam estabelecimentos de segurança pública;\ne) Contratos, convênios e consórcios, cujo objetivo envolva a segurança pública.\nVI - Julgar recursos interpostos contra decisões ou omissões do Presidente.\nVII - Decidir sobre casos omissos.\n§ 2º As deliberações do Conselho revestir-se-ão das seguintes modalidades:\nI - Resoluções: quando de caráter normativo, com finalidade de fixar diretrizes e normas gerais de administração;\nII - Recomendações:\nquando não importarem em pronunciamento conclusivo, destinando-se unicamente a indicar conduta a ser adotada;\nIII - Solicitações: quando forem necessárias informações adicionais para a tomada de decisão;\nIV - Decisões: quando se tratar de atas destinadas a formalizar as deliberações temporárias, submetidas ao Conselho.\n§ 3º As deliberações serão aprovadas por maioria simples, cabendo, em caso de empate, o voto de qualidade proferido pelo Presidente.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25. As atividades do Plenário somente serão desenvolvidas em reuniões plenárias, com a presença da maioria absoluta, que corresponde a 50% (cinquenta por cento) mais um dos Conselheiros.\n§ 1º As reuniões ordinárias serão convocadas pelo Presidente do CMSUSP, que também convocará as extraordinárias, inclusive mediante requerimento da maioria ABSOLUTA.\n§ 2º A convocação será remetida pelo Secretário Geral do CMSUSP, através de Ofício, designando a data, hora e local da reunião, conterá sua pauta e estará acompanhada de cópia da Ata e das demais resoluções aprovadas na reunião anterior.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "## Seção II DOS FÓRUNS DISTRITAIS DE SEGURANÇA PÚBLICA E DEFESA SOCIAL - FDSUSP\nArt. 26. Ficam instituídos os Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP, no âmbito do Município do Cabo de Santo Agostinho, com finalidade de articular as comunidades e instituições ligadas ao setor da segurança pública para melhorar a qualidade dos serviços oferecidos e criar estratégias visando o bem-estar e segurança dos cidadãos.\n§ 1º Os Fóruns Municipais de Segurança Pública e Defesa Social - FDSUSP tem natureza colegiada, de caráter permanente, com competência propositiva, consultiva, sugestiva, de acompanhamento da Política Municipal de Segurança Pública e de Defesa Social no âmbito comunitário, com livre acesso aos cidadãos e representantes da sociedade civil organizada.\n§ 2º Fica estabelecido 1(um) Fórum Municipal de Segurança Pública e Defesa Social em cada distrito do Município do Cabo de Santo Agostinho, divididos e denominados da seguinte forma:\nI - Fórum Distrital de Segurança Pública e Defesa Social do Distrito Sede do Cabo de Santo Agostinho, responsável por;\nII - Fórum Distrital de Segurança Pública e Defesa Social do Distrito de Ponte dos Carvalhos;\nIII - Fórum Distrital de Segurança Pública e Defesa Social das Praias do Cabo de Santo Agostinho;\nIV - Fórum Distrital de Segurança Pública e Defesa Social de Juçaral;\n§ 3º A competência territorial de deliberação dos fóruns obedecerá à divisão do território do Município do Cabo de Santo Agostinho, que é segmentado em 4 (quatro) Distritos e 9 (nove) Áreas Político-Administrativas - APAs, conforme prescreve a Lei Ordinária nº 3343, de 22 de dezembro de 2017.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27. Aos Fóruns Municipais de Segurança Pública e Defesa Social - CMSUSP compete:\nI - levantar e discutir as questões relacionadas à segurança pública e defesa social dos cidadãos do município no âmbito do respectivo distrito municipal;\nII - promover eventos para discussão das questões relacionadas ao combate e prevenção à violência e a criminalidade, visando despertar a consciência pública local para os problemas relativos à segurança pública e defesa social;\nIII - viabilizar canais de participação popular no âmbito do fórum distrital, permitindo a inserção dos cidadãos nas discussões acerca da segurança pública no distrito;\nIV - sugerir ao Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP ações de combate às causas da violência e criminalidade no distrito em discussão;\nV - sugerir e opinar acerca de ações de promoção da cultura da não-violência e da paz;\nVI - planejar e organizar espaços de debates sobre a política municipal de segurança pública e defesa social;\nVII - organizar encontros sistemáticos para troca de experiências entre órgãos envolvidos com a segurança pública, visando o estabelecimento de ações locais;\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28. A estrutura e os procedimentos operacionais dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP serão definidos por um Regimento Interno Único.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "Art. 29. Compete ao Conselho Municipal de Segurança Pública e Defesa Social elaborar e aprovar, por maioria absoluta do Plenário, o Regimento Interno Único dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30. Os Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP terão funcionamento permanente e se reunirão ordinariamente a cada 2 (dois) meses, ou extraordinariamente, por convocação do seu Coordenador Geral, ou por requerimento da maioria dos seus membros.\n"
+      },
+      "art-0031": {
+       "label": "Art. 31",
+       "kind": "article",
+       "text": "Art. 31. Os Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP serão coordenados por uma Comissão Executiva, que terá a seguinte estrutura:\nI - 1 (um) Coordenador Geral;\nII - 1 (um) Coordenador Executivo;\nIII - 1 (um) Coordenador de Mobilização e Articulação.\n§1º A comissão Executiva será eleita através de procedimento eleitoral, no âmbito do respectivo distrito, que deverá ser coordenado pelo Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP.\n§2º Os candidatos a coordenadores da comissão Executiva devem ser integrantes regularmente inscritos no respectivo Fórum Distrital de Segurança Pública e Defesa Social - FDSUSP.\n§3º Fica vedado a candidatura à integrante da Comissão Executiva de servidores da administração pública nomeados em cargo por provimento em comissão e/ou confiança.\n"
+      },
+      "art-0032": {
+       "label": "Art. 32",
+       "kind": "article",
+       "text": "Art. 32. Os integrantes das comissões executivas dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP terão mandato de 1 (um) ano, sendo permitida 1 (uma) recondução consecutiva.\n"
+      },
+      "art-0033": {
+       "label": "Art. 33",
+       "kind": "article",
+       "text": "Art. 33. As funções de Coordenador Geral, Coordenador Executivo e Coordenador de Mobilização e Articulação serão considerada serviços de interesse e relevância pública, não sendo remuneradas.\nParágrafo único. Fica autorizado o ressarcimento das despesas imprescindíveis para o exercício das funções de Coordenador Geral, Coordenador Executivo e Coordenador de Mobilização e Articulação na forma do Regimento Interno Único dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP, mediante autorização do Plenário do CMSUSP.\n"
+      },
+      "art-0034": {
+       "label": "Art. 34",
+       "kind": "article",
+       "text": "## Seção III DA CONFERÊNCIA MUNICIPAL SEGURANÇA PÚBLICA E DEFESA SOCIAL - FDSUSP\nArt. 34. Fica instituída a Conferência Municipal de Segurança Pública e Defesa Social do Município do Cabo de Santo Agostinho, que terá a atribuição de avaliar a situação da segurança pública no município do Cabo de Santo Agostinho e propor diretrizes para o aperfeiçoamento do sistema.\nParágrafo único. A Conferência Municipal de Segurança Pública e Defesa Social do Município do Cabo de Santo Agostinho é um instrumento de democratização e participação popular, com a finalidade de contribuir com a formulação da política de segurança e do plano municipal de segurança pública e defesa social, por meio do debate amplo, democrático e plural, com a sociedade cabense.\n"
+      },
+      "art-0035": {
+       "label": "Art. 35",
+       "kind": "article",
+       "text": "Art. 35. A Conferência Municipal de Segurança Pública e Defesa Social possui caráter propositivo, consultivo e deliberativo, e tem como objetivo:\nI - avaliar o plano municipal de segurança pública e defesa social, e propor alterações ao mesmo;\nII - Incentivar e mobilizar a sociedade sobre a importância das políticas de segurança pública e defesa social como ferramenta fundamental de defesa dos direitos humanos e de desenvolvimento do município;\nIII - efetivar a participação da sociedade no processo de definição de prioridades para elaboração de políticas públicas de segurança pública e defesa social, do orçamento e do controle da realização dessas políticas no âmbito do município.\n"
+      },
+      "art-0036": {
+       "label": "Art. 36",
+       "kind": "article",
+       "text": "Art. 36. A Conferência Municipal de Segurança Pública e Defesa Social ocorrerá a cada 5 (cinco) anos, ordinariamente, ou de forma extraordinariamente\n"
+      },
+      "art-0037": {
+       "label": "Art. 37",
+       "kind": "article",
+       "text": "## Seção IV DISPOSIÇÕES FINAIS\nArt. 37. O regimento interno do CMSUSP deverá ser publicado através de Decreto do Poder Executivo, no prazo de até 180 (cento e oitenta) dias, a contar da Publicação desta Lei\n"
+      },
+      "art-0038": {
+       "label": "Art. 38",
+       "kind": "article",
+       "text": "Art. 38. O regimento interno do CMSUSP deverá elaborado e aprovado pela maioria absoluta dos conselheiros que compõem o plenário do CMSUSP.\n"
+      },
+      "art-0039": {
+       "label": "Art. 39",
+       "kind": "article",
+       "text": "Art. 39. Em até 90 (noventa) dias a partir da publicação desta Lei, caberá ao Plenário do Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP deliberar e aprovar sobre as medidas necessárias para o funcionamento dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP.\n"
+      },
+      "art-0040": {
+       "label": "Art. 40",
+       "kind": "article",
+       "text": "Art. 40. Compete à Secretaria Municipal de Defesa Social - SMDS auxiliar o Prefeito e tomar as providências necessária para formulação da composição do Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP.\n"
+      },
+      "art-0041": {
+       "label": "Art. 41",
+       "kind": "article",
+       "text": "Art. 41. Compete ao Chefe do Poder Executivo Municipal elaborar e publicar o Decreto de nomeação dos conselheiros, titulares e suplentes, do Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP.\n"
+      },
+      "art-0042": {
+       "label": "Art. 42",
+       "kind": "article",
+       "text": "Art. 42. Compete ao Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP, aprovar, mediante Resolução, o resultado do procedimento eleitoral dos integrantes das comissões executivas dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP.\nParágrafo único. Compete ao Chefe do Poder Executivo Municipal nomear, mediante Decreto, os membros das comissões executivas dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43. O Decreto de nomeação dos conselheiros, titulares e suplentes, do Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP e dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP deverá ser publicado no prazo de até 30 (trinta) dias, a contar da Publicação desta Lei.\n"
+      },
+      "art-0044": {
+       "label": "Art. 44",
+       "kind": "article",
+       "text": "Art. 44. A primeira eleição do Conselho Municipal de Segurança Pública e Defesa Social - CMSUSP e das Comissões Executivas dos Fóruns Distritais de Segurança Pública e Defesa Social - FDSUSP será coordenada por uma comissão eleitoral, nomeada pelo(a) Secretário(a) Municipal de Defesa Social - SMDS.\n"
+      },
+      "art-0045": {
+       "label": "Art. 45",
+       "kind": "article",
+       "text": "Art. 45. Esta Lei entra em vigor na data da sua publicação.\nPalácio Joaquim Nabuco, em 26 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.778, de 26 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03773",
+   "short": "Lei 3773/2022",
+   "title": "Lei nº 3.773, de 10 de maio de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1858",
+   "first_law": "lei-2022-03773",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1858/lei_no_3773_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "3cb67b50014921b8059708caf29deb698400b37a75e21067b2d302b09cdb8e40",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.773, DE 10 DE MAIO DE 2022 Ementa: Institui a Semana Municipal de Combate, Prevenção e Conscientização a AIDS e demais doenças sexualmente transmissíveis, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituída a Semana Municipal de Prevenção e Combate a AIDS e Demais Doenças Sexualmente Transmissíveis no município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica autorizado ao poder público do Município junto a Secretaria Municipal de Saúde, promover anualmente a Semana Municipal de Prevenção e Combate a AIDS e Demais Doenças Sexualmente Transmissíveis, as quais serão realizadas no mês de dezembro, na semana em que coincidir com a data de 1º de dezembro, Dia Mundial de Combate a AIDS.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Serão realizadas campanhas públicas de conscientização, divulgação com material informativo acerca da prevenção, formas de contágio, sintomas, cuidados e tratamentos da AIDS e demais doenças sexualmente transmissíveis.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O poder público municipal poderá firmar convênios e parcerias no âmbito federal, estadual, com entidades públicas ou privadas para a concretização dos objetivos da presente lei, entre outros temas relevantes associados a patologia.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta lei correrão a conta de dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O Poder Executivo regulamentará a presente Lei no prazo de 90 dias, a contar da data de publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.773, de 10 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03769",
+   "short": "Lei 3769/2022",
+   "title": "Lei nº 3.769, de 10 de maio de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1854",
+   "first_law": "lei-2022-03769",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1854/lei_no_3769_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "3b4208aa7c1a9b7b09d9a34f45a65d4381df079bd6b8ff1cee4d806ce9c826a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.769, DE 10 DE MAIO DE 2022 Ementa: Declara o Pão de Coco de Jussaral Patrimônio Imaterial deste Município.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara o Pão de Coco de Jussaral Patrimônio Imaterial deste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.769, de 10 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03768",
+   "short": "Lei 3768/2022",
+   "title": "Lei nº 3.768, de 10 de maio de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1853",
+   "first_law": "lei-2022-03768",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1853/lei_no_3768_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "0bdb17e750946a39f7978cf02e39f32ff930febba40d1626ebe6792f0bbcd854",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.768, DE 10 DE MAIO DE 2022 Ementa:\nDenomina oficialmente a rua Primavera, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua Primavera, a rua já conhecida como rua Primavera, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 10 de maio de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.768, de 10 de maio de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03767",
+   "short": "Lei 3767/2022",
+   "title": "Lei nº 3.767, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1852",
+   "first_law": "lei-2022-03767",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1852/lei_no_3767_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "9451a4ffebd448446a9ca04f1ced6dd4feac78491cd260c69af54b2959a532af",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.767, DE 19 DE ABRIL DE 2022 Ementa: Inclui no calendário de comemorações oficiais do Município a Semana Quebrando o Silêncio.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Passa a fazer parte do Calendário de Comemorações Oficiais do Município do Cabo de Santo Agostinho a Semana \"Quebrando o Silêncio\", a ser realizada anualmente na semana que antecede o quarto sábado do mês de agosto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana \"Quebrando o Silêncio\" terá por finalidade:\nI - esclarecer a população quanto a importância de dar apoio e ênfase contra a violência doméstica praticada contra as mulheres, as crianças e os idosos;\nII - informar e divulgar os constantes abusos que se apresentam diariamente na sociedade e o silêncio das vítimas desses atos com o fim de desenvolver um sentido de respeito nos relacionamentos; e\nIII - estimular e incentivar as mulheres, as crianças e os idosos a terem a capacidade e a coragem de enfrentar e denunciar estas circunstâncias;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Nesta semana serão realizadas atividades como fóruns, escola de pais, eventos de educação contra a violência e outros tipos de manifestações afetas com este tema.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.767, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03765",
+   "short": "Lei 3765/2022",
+   "title": "Lei nº 3.765, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1850",
+   "first_law": "lei-2022-03765",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1850/lei_no_3765_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "45cc6af46f2b119c73e5cdba3e674ff4ad7ec58ceeeb8bfb1d4d55eb854d3b82",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.765, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Camélias).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Camélias a via local 30, código de logradouro 12664-0.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.765, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03764",
+   "short": "Lei 3764/2022",
+   "title": "Lei nº 3.764, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1804",
+   "first_law": "lei-2022-03764",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1804/lei-3.764-2022.pdf",
+     "sha256": "4b54ac85eaa14f145a64f8edb185ec47830df889ef9b408cc4be966bcfaff17b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.764, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua dos Eucaliptos).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua dos Eucaliptos a via local 15, código de logradouro 12691-8.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.764, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03763",
+   "short": "Lei 3763/2022",
+   "title": "Lei nº 3.763, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1849",
+   "first_law": "lei-2022-03763",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1849/lei_no_3763_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "24418001b618763b5fa429305cd469479b6e91e5260e311b257d1ae9282cda1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.763, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Cerejeiras).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Cerejeiras a via local 16, código de logradouro 12643-8.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.763, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03762",
+   "short": "Lei 3762/2022",
+   "title": "Lei nº 3.762, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1848",
+   "first_law": "lei-2022-03762",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1848/lei_no_3762_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "3d8b1a50af6a509f0e5600f764bed035d81fee984d329b50c80befdca00db337",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.762, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Bromélias).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Bromélias a via local 17, código de logradouro 12698-5.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.762, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03761",
+   "short": "Lei 3761/2022",
+   "title": "Lei nº 3.761, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1847",
+   "first_law": "lei-2022-03761",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1847/lei_no_3761_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "5ff02cba82ef4cf62e566b40481581b8b0e017a3849eef6e99f3254309c63058",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.761, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Três Marias).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Três Marias a via local 18, código de logradouro 12647-0.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.761, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03760",
+   "short": "Lei 3760/2022",
+   "title": "Lei nº 3.760, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1846",
+   "first_law": "lei-2022-03760",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1846/lei_no_3760_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "36d67fc304a89372bd50f88c5b4f22551d4ad215637da01af2907a16c94b4fa3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.760, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Gardênias).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Gardênias a via local 19, código de logradouro 12644-6.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.760, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03759",
+   "short": "Lei 3759/2022",
+   "title": "Lei nº 3.759, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1845",
+   "first_law": "lei-2022-03759",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1845/lei_no_3759_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "b2a4d7b45cbce0c2752cc6e23dbb43723c041bcf1fd0beb1d56e93e314e54cf0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.759, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua dos Girassóis).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua dos Girassóis a via local 20, código de logradouro 12646-2.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.759, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03758",
+   "short": "Lei 3758/2022",
+   "title": "Lei nº 3.758, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1844",
+   "first_law": "lei-2022-03758",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1844/lei_no_3758_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "eca24bcc71b6d396473c22a6097fc3b920ba2df4defc0873fb3b766083d160d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.758, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua das Margaridas).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua das Margaridas a via local 33, código de logradouro 12668-3.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.758, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03757",
+   "short": "Lei 3757/2022",
+   "title": "Lei nº 3.757, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1885",
+   "first_law": "lei-2022-03757",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1885/lei_no_3757_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "fc978a37dd0d8d80989137c694bd8395754744e2ca87a948263a4f4610a53615",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.757, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a Gleba 3, desmembrada da área denominada de parte II, desmembrada do Engenho Pitimbu, Loteamento Dharma Ville Cabo de Santo Agostinho I, localizada no município do Cabo de Santo Agostinho, e dá outras Providências (rua dos Lírios).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominado de rua dos Lírios a via local 32, código de logradouro 12666-7.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.757, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03756",
+   "short": "Lei 3756/2022",
+   "title": "Lei nº 3.756, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1842",
+   "first_law": "lei-2022-03756",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1842/lei_no_3756_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "192bb3d172daae320512e05115bb3cc352ee2c1d4ed3787acf459c40c8194223",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.756, DE 19 DE ABRIL DE 2022 Ementa: Denomina oficialmente a Travessa 1ª José Conrado de Barros, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Travessa 1ª José Conrado de Barros, a travessa já conhecida como Travessa 1ª José Conrado de Barros, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.756, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03755",
+   "short": "Lei 3755/2022",
+   "title": "Lei nº 3.755, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1841",
+   "first_law": "lei-2022-03755",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1841/lei_no_3755_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "711d399c8268c55e571e004c3f4ac76fe7ac97a6514b57dfc90859bc119740ca",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.755, DE 19 DE ABRIL DE 2022 Ementa: Denomina oficialmente a rua 29 de Dezembro, Cepovo, em Suape, Cabo de Santo Agostinho O Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua 29 de Dezembro, Cepovo, a rua já conhecida como rua 29 de dezembro, Cepovo, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.755, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03754",
+   "short": "Lei 3754/2022",
+   "title": "Lei nº 3.754, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1840",
+   "first_law": "lei-2022-03754",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1840/lei_no_3754_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "8a64db910630dec9fe895d0adc6c87abe355a84b5d4e12e9702f60e1b377f7bd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.754, DE 19 DE ABRIL DE 2022 Ementa: Denomina oficialmente a rua do Conselho, Cepovo, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua do Concelho, Cepovo, a rua já conhecida como rua do Conselho, Cepovo, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.754, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03753",
+   "short": "Lei 3753/2022",
+   "title": "Lei nº 3.753, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1839",
+   "first_law": "lei-2022-03753",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1839/lei_no_3753_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "cc5e9572c540fe01a8ad0ccde956109267962080527bea9dc33c2716d3da5911",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.753, DE 19 DE ABRIL DE 2022 Ementa: Denomina oficialmente a rua da Praia, em Suape, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua da Praia, a rua já conhecida como rua da Praia, em Suape, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.753, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03752",
+   "short": "Lei 3752/2022",
+   "title": "Lei nº 3.752, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1838",
+   "first_law": "lei-2022-03752",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1838/lei_no_3752_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "88e9aacf3b47a1bebdd2291c68a1083acb70894621437684654086e3c04e48e7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.752, DE 19 DE ABRIL DE 2022 Ementa: Dá nome a rua VL 29, Setor 01, no bairro de Enseada dos Corais, passando a ser denominada rua Vereador Carlos Antônio da Cruz (Cal Corrente).\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá nome a rua VL 29, Setor 01, no bairro de Enseada dos Corais, passará a ser denominada de rua Vereador Carlos Antônio da Cruz (Cal Corrente).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.752, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03751",
+   "short": "Lei 3751/2022",
+   "title": "Lei nº 3.751, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1837",
+   "first_law": "lei-2022-03751",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1837/lei_no_3751_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "2da13fc901102754f0f3a483c405bf740bf9bd0388d67db586fb48272fc7b35e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.751, DE 19 DE ABRIL DE 2022 Ementa: Denomina oficialmente a avenida Laura Cavalcanti, em Gaibu, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Avenida Laura Cavalcanti, a avenida já conhecida como avenida Laura Cavalcanti, em Gaibu, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.751, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03750",
+   "short": "Lei 3750/2022",
+   "title": "Lei nº 3.750, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1836",
+   "first_law": "lei-2022-03750",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1836/lei_no_3750_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "6f0e4f87b11adfd15f1cbf93dba2451a7d21a0c395d44520b4f8fac4fcad755b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.750, DE 19 DE ABRIL DE 2022 Ementa: Denomina oficialmente a rua das Dálias, em Gaibu, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de rua das Dálias, a rua já conhecida como rua das Dálias, em Gaibu, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.750, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03749",
+   "short": "Lei 3749/2022",
+   "title": "Lei nº 3.749, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1884",
+   "first_law": "lei-2022-03749",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1884/lei_no_3749_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "9464427ca85a7c2d8cf982cb9e6a42fd2e700c103ed92b1e8578992c6239584b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.749, DE 19 DE ABRIL DE 2022 Ementa: Dá o nome Douglas Menezes de Oliveira a Escola Municipal que se encontra em fase de Construção no Distrito de Ponte dos Carvalhos, no Município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome Douglas Menezes de Oliveira a Escola Municipal que se encontra em fase de construção no distrito de Ponte dos Carvalhos, no Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.749, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03748",
+   "short": "Lei 3748/2022",
+   "title": "Lei nº 3.748, de 19 de abril de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1835",
+   "first_law": "lei-2022-03748",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-05-23",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1835/lei_no_3748_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "633b08338efe98d8800ba9b8e216e4c11e5d5440e0225ca66ead7df226a1f22d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.748, DE 19 DE ABRIL DE 2022 Ementa: Dá o nome Benvenuto Mira da Silveira ao Palácio da Cultura, no bairro Centro, no Município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome Benvenuto Mira da Silveira ao Palácio da Cultura, no bairro Centro, no Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de abril de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.748, de 19 de abril de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}

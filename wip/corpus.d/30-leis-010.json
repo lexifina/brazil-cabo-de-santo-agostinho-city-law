@@ -1,0 +1,1996 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "35 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2022-03698": {
+   "label": "Lei nº 3.698, de 31 de março de 2022",
+   "title": "Dispõe sobre a obrigatoriedade das concessionárias responsáveis pelo transporte público coletivo de ônibus de colocar placas indicativas das linhas, horários e preços das passagens dos ônibus que passam pelas paradas.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-03-31",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03697": {
+   "label": "Lei nº 3.697, de 31 de março de 2022",
+   "title": "Denomina de Neuza Soares Ferreira, a atual rua Dois, no bairro do Alto da Bela Vista, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4142",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03696": {
+   "label": "Lei nº 3.696, de 31 de março de 2022",
+   "title": "Dispõe sobre a proteção das Florestas Nativas no âmbito do município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4139",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03695": {
+   "label": "Lei nº 3.695, de 31 de março de 2022",
+   "title": "Dispõe sobre a criação do Observatório da Violência contra a Criança e o Adolescente, com a organização de banco de dados municipal no Cabo de Santo Agostinho, divulgação periódica para nortear políticas de proteção e inclusão social das vítimas, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4130",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03694": {
+   "label": "Lei nº 3.694, de 31 de março de 2022",
+   "title": "Dispõe sobre a criação da Área de Recreação para Cães, ARC, denominada de Parcão.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4122",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03693": {
+   "label": "Lei nº 3.693, de 31 de março de 2022",
+   "title": "Institui o Programa de ampliação do website oficial da prefeitura municipal do Cabo de Santo Agostinho - PE, com apresentação, divulgação e realização dos serviços ofertados pelas secretarias do Município do Cabo de Santo Agostinho - PE, a população.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4116",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03692": {
+   "label": "Lei nº 3.692, de 31 de março de 2022",
+   "title": "Institui o Programa de Suporte Psiquiátrico e Psicológico aos Servidores Públicos do Município do Cabo de Santo Agostinho - PE, atuantes no combate a COVID-19.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03691": {
+   "label": "Lei nº 3.691, de 31 de março de 2022",
+   "title": "Dispõe sobre penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida pelo plano nacional e/ou municipal de imunização contra a Covid-19.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03690": {
+   "label": "Lei nº 3.690, de 31 de março de 2022",
+   "title": "Dispõe sobre a criação de aplicativo para marcação de consultas médicas na rede municipal de saúde no município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03689": {
+   "label": "Lei nº 3.689, de 31 de março de 2022",
+   "title": "Dispõe sobre a obrigatoriedade de divulgação no site oficial da Prefeitura Municipal do Cabo de Santo Agostinho do cardápio da merenda escolar nas unidades municipais de ensino.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4093",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03688": {
+   "label": "Lei nº 3.688, de 31 de março de 2022",
+   "title": "Dispõe sobre o transporte gratuito intermunicipal para estudantes de curso técnico e superior residentes no município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4070",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03685": {
+   "label": "Lei nº 3.685, de 31 de março de 2022",
+   "title": "Dá nome a 2ª Travessa do lado esquerdo da Avenida Brasil, em Novo Horizonte, Cabo de Santo Agostinho, passando a se denominar Rua do Nilo, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03684": {
+   "label": "Lei nº 3.684, de 31 de março de 2022",
+   "title": "Concede gratificação aos servidores efetivos da Câmara Municipal do Cabo de Santo Agostinho que estejam no exercício da Função de Agente de Contratação, nos termos da Lei Federal nº 14.133, de 1º de abril de 2021, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-31",
+   "published": "2022-04-01",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1816",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03683": {
+   "label": "Lei nº 3.683, de 25 de março de 2022",
+   "title": "Dispõe sobre o a reclassificação de cargos da estrutura administrativa da Prefeitura Municipal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-03-25",
+   "published": "2022-03-29",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1815",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03681": {
+   "label": "Lei nº 3.681, de 17 de fevereiro de 2022",
+   "title": "Altera a Lei nº 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-02-17",
+   "published": "2022-02-21",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1813",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03680": {
+   "label": "Lei nº 3.680, de 8 de fevereiro de 2022",
+   "title": "Altera a Lei nº 3.419, de 09 de janeiro de 2019, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-02-08",
+   "published": "2022-02-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1812",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2022-03679": {
+   "label": "Lei nº 3.679, de 8 de fevereiro de 2022",
+   "title": "Institui no âmbito da Câmara Municipal do Cabo de Santo Agostinho o Auxílio Saúde, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2022-02-08",
+   "published": "2022-02-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1811",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03676": {
+   "label": "Lei nº 3.676, de 27 de dezembro de 2021",
+   "title": "Altera o inciso I do Art. 2º da Lei Ordinária nº 3.285, de 22 de agosto de 2017, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-12-27",
+   "published": "2021-12-29",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1864",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03675": {
+   "label": "Lei nº 3.675, de 27 de dezembro de 2021",
+   "title": "altera a forma de remuneração dos membros da Junta Administrativa de Recursos e Infrações de Trânsito do Cabo de Santo Agostinho - JARI/PMCSA, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-12-27",
+   "published": "2021-12-29",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1865",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03674": {
+   "label": "Lei nº 3.674, de 27 de dezembro de 2021",
+   "title": "Acresce artigos a Lei nº 3.320 de 27 de novembro de 2017.",
+   "kind": "law",
+   "enacted": "2021-12-27",
+   "published": "2021-12-29",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1866",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03633": {
+   "label": "Lei nº 3.633, de 28 de setembro de 2021",
+   "title": "Dispõe sobre a Rua D, no loteamento Bom Conselho, no Município do Cabo de Santo Agostinho para Rua Sérgio Eufrásio Muniz.",
+   "kind": "law",
+   "enacted": "2021-09-28",
+   "published": "2021-11-25",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1144",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03632": {
+   "label": "Lei nº 3.632, de 28 de setembro de 2021",
+   "title": "Dispõe sobre a utilização de material publicitário nos veículos de transporte escolar do Município do Cabo de Santo Agostinho com intuito de combater o bullying infantil e a pedofilia.",
+   "kind": "law",
+   "enacted": "2021-09-28",
+   "published": "2021-11-25",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1128",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03628": {
+   "label": "Lei nº 3.628, de 14 de setembro de 2021",
+   "title": "Dispõe sobre a remissão de IPTU dos imóveis que compõem o Reurb-S aprovado e concluído pelo Decreto Municipal nº 1.875/2020.",
+   "kind": "law",
+   "enacted": "2021-09-14",
+   "published": "2021-09-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/992",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03626": {
+   "label": "Lei nº 3.626, de 14 de setembro de 2021",
+   "title": "Dispõe sobre reorganização de competências da estrutura administrativa da Prefeitura Municipal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-09-14",
+   "published": "2021-09-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1011",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03624": {
+   "label": "Lei nº 3.624, de 13 de setembro de 2021",
+   "title": "autoriza o Poder Executivo a ceder, mediante cessão de direito real de uso, o imóvel situado à Rua Vigário João Batista, nº 82, Centro, Cabo de Santo Agostinho - CEP. 54505-470, pertencente ao Município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-09-13",
+   "published": "2021-09-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/973",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03623": {
+   "label": "Lei nº 3.623, de 3 de agosto de 2021",
+   "title": "Dispõe sobre a obrigatoriedade de disponibilização de uma ambulância à zona rural do Município.",
+   "kind": "law",
+   "enacted": "2021-08-03",
+   "published": "2021-08-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/878",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03622": {
+   "label": "Lei nº 3.622, de 3 de agosto de 2021",
+   "title": "Dispõe sobre o programa \"Animal Legal\", visando o censo populacional de animais domésticos no município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2021-08-03",
+   "published": "2021-08-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/877",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03621": {
+   "label": "Lei nº 3.621, de 3 de agosto de 2021",
+   "title": "Estabelece as igrejas, os templos religiosos de qualquer culto e as comunidades missionárias como atividade essencial no Município do Cabo de Santo Agostinho - PE.",
+   "kind": "law",
+   "enacted": "2021-08-03",
+   "published": "2021-08-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/879",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03620": {
+   "label": "Lei nº 3.620, de 30 de julho de 2021",
+   "title": "Altera a Lei nº 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-30",
+   "published": "2021-08-02",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/817",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03619": {
+   "label": "Lei nº 3.619, de 30 de julho de 2021",
+   "title": "Dispõe sobre a instituição do Programa de Escola em Tempo Integral na Rede Municipal de Ensino, estabelece os princípios e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-30",
+   "published": "2021-08-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/820",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03618": {
+   "label": "Lei nº 3.618, de 14 de julho de 2021",
+   "title": "Altera a Lei nº 3.419, de 09 de janeiro de 2019, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-07-14",
+   "published": "2021-07-15",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/785",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03617": {
+   "label": "Lei nº 3.617, de 25 de maio de 2021",
+   "title": "Dá nome ao logradouro da rua do Mestre Joaquim Batista Ferreira, a atual rua dos Contramestres, no bairro de Pirapama, Regional Quatro, Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-05-25",
+   "published": "2021-06-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/687",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03616": {
+   "label": "Lei nº 3.616, de 25 de maio de 2021",
+   "title": "Dispõe sobre o Turismo Cultural Histórico nas escolas da Rede Pública no Município.",
+   "kind": "law",
+   "enacted": "2021-05-25",
+   "published": "2021-06-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/686",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03615": {
+   "label": "Lei nº 3.615, de 25 de maio de 2021",
+   "title": "Dá a rua 1 (Um), em Pontezinha, o nome da Rua Afonso Torres Vasconcelos.",
+   "kind": "law",
+   "enacted": "2021-05-25",
+   "published": "2021-06-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/697",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03614": {
+   "label": "Lei nº 3.614, de 25 de maio de 2021",
+   "title": "Dispõe sobre a colocação de brinquedos para portadores de necessidades especiais em parques, praças e outros locais públicos que são destinados à prática de esportes e lazer.",
+   "kind": "law",
+   "enacted": "2021-05-25",
+   "published": "2021-06-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/688",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2022-03698",
+   "short": "Lei 3698/2022",
+   "title": "Lei nº 3.698, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4144",
+   "first_law": "lei-2022-03698",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-31",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4144/lei-3698-2022.pdf",
+     "sha256": "a1c758f539ffbe07dfe3383b5317c4c34281aa8c38d6e851516102fe2c4f0acc",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.698, DE 31 DE MARÇO DE 2022 Lei nº 3.698, de 31 de março de 2022 Ementa: Dispõe sobre a obrigatoriedade das concessionárias responsáveis pelo transporte público coletivo de ônibus de colocar placas indicativas das linhas, horários e preços das passagens dos ônibus que passam pelas paradas.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º.As empresas concessionárias de transporte coletivo de ônibus que atuam no município do Cabo de Santo Agostinho implantarão placas em todas as paradas de ônibus, indicando as linhas, os horários e os preço das passagens dos ônibus urbanos que trafegam pela referida parada.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.698, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03697",
+   "short": "Lei 3697/2022",
+   "title": "Lei nº 3.697, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4142",
+   "first_law": "lei-2022-03697",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4142/lei-3697-2022.pdf",
+     "sha256": "038f6108ad90ca277065033c9295fec6e97e95c38ba3411e7cf2e174acfe562e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.697, DE 31 DE MARÇO DE 2022 Lei nº 3.697, de 31 de março de 2022 Ementa: Denomina de Neuza Soares Ferreira, a atual rua Dois, no bairro do Alto da Bela Vista, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º.Denomina de rua Neuza Soares Ferreira, a atual rua Dois, no bairro do Alto da Bela Vista, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.697, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03696",
+   "short": "Lei 3696/2022",
+   "title": "Lei nº 3.696, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4139",
+   "first_law": "lei-2022-03696",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4139/lei-3696-2022.pdf",
+     "sha256": "936f5563f14653365c9bf468e8fd0fa31f72ee59b5a84832094313275ef28fb3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.696, DE 31 DE MARÇO DE 2022 Lei nº 3.696, de 31 de março de 2022 Ementa: Dispõe sobre a proteção das Florestas Nativas no âmbito do município do Cabo de Santo Agostinho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica instituído o Desmatamento Zero e a proteção das Florestas Nativas no âmbito do Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para os fins desta Lei entende-se por desmatamento zero e a proteção das florestas nativas, a proibição da supressão das florestas nativas em todo o território do município do Cabo de Santo Agostinho e a não concessão de autorizações de desmatamento das florestas nativas aqui localizadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A proibição de que trata esta Lei não se aplica em questões consideradas de segurança nacional, defesa civil, pesquisa, planos de manejo florestal, atividades de interesse social e utilidade públicas especificadas em resoluções do Conselho Nacional do Meio Ambiente (CONAMA) e atividades de baixo impacto a serem regulamentadas por ato do Poder Executivo Municipal.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As proibições de desmatamento de que trata esta Lei terão exceção para os imóveis rurais da agricultura familiar (Lei Federal nº 11.326, de 24 de julho de 2006) por um período de cinco anos, contados a partir de sua aprovação, condicionadas a implementação, por parte do poder público municipal, nestes imóveis, de programas de assistência técnica, extensão rural, fomento à recuperação de florestas nativas, transferência de tecnologia e de geração de rendas compatíveis com o uso sustentável da floresta.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Para os efeitos desta Lei os desmatamentos em áreas ocupadas por populações tradicionais continuarão sendo regidos por legislação específica.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.696, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03695",
+   "short": "Lei 3695/2022",
+   "title": "Lei nº 3.695, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4130",
+   "first_law": "lei-2022-03695",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4130/lei-3695-2022.pdf",
+     "sha256": "6b0b8e81a687b78dc854ed5051a74314508449067c59e6226fb6a8deb6dd769c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.695, DE 31 DE MARÇO DE 2022 Lei nº 3.695, de 31 de março de 2022 Ementa:\nDispõe sobre a criação do Observatório da Violência contra a Criança e o Adolescente, com a organização de banco de dados municipal no Cabo de Santo Agostinho, divulgação periódica para nortear políticas de proteção e inclusão social das vítimas, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica criado o Observatório da Violência contra a Criança e o Adolescente no âmbito do município do Cabo de Santo Agostinho.\nParágrafo único. Para efeitos desta Lei, considera-se como observatório o banco de dados elaborado a partir de notificações de todas as formas de violência contra crianças e adolescentes registradas o Cabo de Santo Agostinho, a organização destes dados, a formação de um grupo específico envolvendo profissionais da administração municipal das áreas de saúde, assistência, educação e segurança, e o debate para a formulação de políticas públicas específicas para as crianças e dos adolescentes.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Observatório da Violência conta a Criança e o Adolescente consistirá na elaboração de estatísticas periódicas sobre as crianças e os adolescentes atendidos pelos mais diversos profissionais na estrutura das políticas públicas do município do Cabo de Santo Agostinho, com o objetivo de balizar estudos, campanhas de prevenção à violência e políticas públicas de inclusão para crianças e adolescentes vítimas de violência ou expostas à violência.\n§1º Deverão ser tabulados e analisados todos os dados em que consiste qualquer forma de violência que vitime a criança e o adolescente, incluindo casos de ameaça, lesão corporal, estupro, todas as formas de violência psicológica e patrimonial, nas formas tentadas e consumada, devendo existir codificação própria e padronizada para todas as secretarias do Município e demais órgãos.\n§2º Os dados analisados serão extraídos das bases de dados da Saúde, de Programas Sociais, da Educação, dos Conselhos Tutelares, da Guarda Municipal, da Secretaria de Defesa Social do Estado, do Ministério Público, da Defensoria Pública e demais órgãos públicos ligados a assistência e garantias dos direitos das crianças e dos adolescentes.\n§3º A periodicidade para divulgação do Relatório da Violência contra a Criança e o Adolescente no Cabo de Santo Agostinho será semestral.\n§4º A metodologia utilizada deverá seguir um padrão único para a coleta e tabulação dos dados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Os dados coletados deverão ser organizados e disponibilizados ao público, com divulgação, dando ampla publicidade e transparência aos resultados, pela Prefeitura Municipal em seu site e com publicação em diário oficial.\n§1º A cada fechamento de relatório semestral, os agentes públicos envolvidos na tabulação dos dados deverão se reunir para elaborar um estudo, em forma de relatório, interpretando os dados coletados no período.\n§2º A cada semestre, a apresentação deste relatório deverá ser exposta e debatida no âmbito da Comissão Permanente de Educação e Cultura da Câmara de Vereadores do Cabo de Santo Agostinho com o objetivo de criar políticas públicas mais assertivas e eficazes na prevenção e no combate a violência contra a Criança e o Adolescente.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Ficam os profissionais das redes de saúde, educação, assistência e segurança pública do Município obrigados a registrar os casos em banco de dados específico, de maneira que seja auditável a coleta de informações, cada detecção de violência contra a criança e o adolescente em seus atendimentos.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Da mesma forma, devem registrar ou orientar o registro de ocorrência policial em casos que caracterizem crimes, representando, desta forma, uma medida efetiva do Município para reduzir a subnotificação de casos à Justiça.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.695, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03694",
+   "short": "Lei 3694/2022",
+   "title": "Lei nº 3.694, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4122",
+   "first_law": "lei-2022-03694",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4122/lei-3694-2022.pdf",
+     "sha256": "ceb24d153279ef09c9ea35946bc044f77244e90a5baa50a0964652027aa87601",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.694, DE 31 DE MARÇO DE 2022 Lei nº 3.694, de 31 de março de 2022 Ementa: Dispõe sobre a criação da Área de Recreação para Cães, ARC, denominada de Parcão.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica criado o Projeto de Área de Recreação para Cães - ARC, denominado Parcão.\n§1º O projeto será implementado em bairro onde houver área mínima disponível de duzentos metros quadrados, praças e academias da cidade.\n§2º A ARC permitirá que os cães, sob vigilância de seus responsáveis circulem soltos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para a sua aprovação os interessados em adotar a ARC devem encaminhar à administração da Prefeitura Municipal do Cabo de Santo Agostinho um documento comprovando que a empresa trabalha com PETs.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. A permissão do ingresso nas ARC será dada mediante a identificação na coleira do cão e o porte obrigatório do certificado da vacinação em dia contra raiva e cinomose.\n§1º Na coleira deverá constar a identificação do proprietário do cão com o número da cédula de identidade, telefone e endereço gravadas de forma legível em placa de metal.\n§2º Não será permitido o uso de coleiras pontiagudas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O uso da ARC será exclusivo para os cães e seus proprietários e/ou responsáveis, não sendo permitido o ingresso de pessoas para outros fins e nem de crianças menores desacompanhadas.\n§1º O responsável pelo cão deverá ser pessoa maior de dezoito anos e só poderá ingressar e permanecer na ARC com até dois cães.\n§2º Animais desacompanhados e sem coleira serão encaminhados ao Centro de Controle de Zoonoses.\n§3º Não será permitido o ingresso de animais no cio, e nem de animais ferozes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Se um animal identificado ficar abandonado no encerramento do dia, o mesmo será encaminhado ao Centro de Controle de Zoonoses pelo administrado da ARC e o seu proprietário será notificado e em segunda reincidência será multado.\nParágrafo único. A multa de que trata este artigo será de dez vezes o valor do Registro Geral de Animais equivalente a filhote e ao cão de mais de um ano de idade respectivamente.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. É proibida a comercialização de alimentos para pessoas e animais, e o consumo de bebidas alcoólicas no interior da ARC.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Não será permitido nas ARC;\nI - atividades recreativas e esportivas, exceto para cães;\nII - uso de churrasqueiras ou qualquer utensílio para produção de alimentos; e\nIII - utilização de instrumentos musicais ou quaisquer aparelhos sonoros, exceto o uso em eventos especiais para cães.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. O proprietário e/ou responsável pelo cão, enquanto a permanência do mesmo na ARC, responderá solidariamente por todos os atos do cão.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. São proibidos o comércio e a propaganda de produtos ou serviços, distribuição de brindes e panfletos no interior da ARC sem a autorização do órgão competente.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. O frequentador que não cumprir esta Lei e sua regulamentação, será obrigado a se retirar da ARC com o seu animal.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. A ARC Parcão deverá ser padronizada e construída pela Prefeitura Municipal do Cabo de Santo Agostinho, com recursos próprios ou de particulares e privados.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Os responsáveis pelos cães deverão manter o local limpo de dejetos orgânicos.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. A ARC Parcão será o principal ponto de vacinação dos animais.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14. A partir da promulgação desta Lei, o Poder Executivo terá 90 dias para a regulamentar e determinar os espaços das ARCs que poderão ser adotadas através de convênios entre a prefeitura Municipal do Cabo de Santo Agostinho e as empresas devidamente regulamentadas e autorizadas, as quais vão ser responsáveis pela manutenção e administração desses espaços sem ônus para o Município.\n§1º Não poderão ser designadas mais de uma área por bairro para a implantação das ARCs.\n§2º Para a construção e manutenção da ARC poderão ser usados recursos de particulares ou patrocinadores devidamente autorizados pelo órgão competente.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15. O descumprimento desta Lei e dos regulamentos de funcionamento da ARC incidirá ao proprietário do animal multa de um salário mínimo federal vigente, exceto em se tratando do parágrafo único do art. 5º desta Lei.\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.694, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03693",
+   "short": "Lei 3693/2022",
+   "title": "Lei nº 3.693, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4116",
+   "first_law": "lei-2022-03693",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4116/lei-3693-2022.pdf",
+     "sha256": "b5fd321eb3b10b3e150951cc049b2e91fda83d0477637f4e3a9683b48724c7b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.693, DE 31 DE MARÇO DE 2022 Lei nº 3.693, de 31 de março de 2022 Ementa: Institui o Programa de ampliação do website oficial da prefeitura municipal do Cabo de Santo Agostinho - PE, com apresentação, divulgação e realização dos serviços ofertados pelas secretarias do Município do Cabo de Santo Agostinho - PE, a população.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica Instituído o Programa de ampliação do website oficial da prefeitura municipal do Cabo de Santo Agostinho - PE, com apresentação, divulgação e realização dos serviços ofertados pelas secretarias do Município do Cabo de Santo Agostinho - PE, a população.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Os objetivos do Programa de que trata o art. 1º são:\nI - ampliar o website oficial do poder público municipal, com a criação de uma aba de serviços apresentando as secretarias, e promovendo o conhecimento dos serviços oferecidos pelas secretarias do Município a população, trazendo mais transparência ao serviço público;\nII - propagar informações de forma clara e simplificada a respeito dos serviços existentes que estão disponíveis nas secretarias do Município;\nIII - manter atualizados os serviços prestados por cada secretaria;\nIV - facilitar o acesso da população cabense aos serviços públicos, de maneira confiável e, verídica, por meio de plataforma de comunicação oficial, já existente, da prefeitura municipal; e\nV - disponibilizar e promover ao máximo, o alcance dos serviços oferecidos pelas secretarias a população, com atendimento de maneira remota, desburocratizando o serviço público e evitando, em casos de decretação de calamidade pública, ou eventos a fins, prejuízo a população que depende dos serviços públicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O poder público municipal deverá dar publicidade sobre o programa a população, principalmente por meio de seus canais, plataformas ou website de comunicação oficial, a fim de garantir sua ampla divulgação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.693, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03692",
+   "short": "Lei 3692/2022",
+   "title": "Lei nº 3.692, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4111",
+   "first_law": "lei-2022-03692",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4111/lei-3692-2022.pdf",
+     "sha256": "6e0b91085751a78e0b22c4ccbc7be2d17f65824dac3619e2e102423ca124d717",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.692, DE 31 DE MARÇO DE 2022 Lei nº 3.692, de 31 de março de 2022 Ementa: Institui o Programa de Suporte Psiquiátrico e Psicológico aos Servidores Públicos do Município do Cabo de Santo Agostinho - PE, atuantes no combate a COVID-19.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica Instituído o Programa de Suporte Psiquiátrico e Psicológico aos Servidores Públicos do Município do Cabo de Santo Agostinho - PE, atuantes no combate a Covid-19.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Os objetivos do Programa de que trata o art. 1º são:\nI - orientar categorias sobre a importância da saúde mental;\nII - propagar informações de forma clara e simplificada a respeito das doenças psiquiátricas que acometem os profissionais, seus sinais e sintomas, formas de prevenção e tratamentos existentes;\nIII - cuidar dos servidores públicos acometidos por doenças psíquicas decorrentes da atuação no combate a Covid-19; e\nIV - estimular e incentivar o servidor público municipal o hábito de, periodicamente, consultar-se com profissional da área de saúde mental\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O poder público municipal deverá dar publicidade sobre o programa ao servidor público municipal, principalmente por meio de seus canais, plataformas ou website de comunicação oficial, a fim de garantir sua ampla divulgação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.692, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03691",
+   "short": "Lei 3691/2022",
+   "title": "Lei nº 3.691, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4104",
+   "first_law": "lei-2022-03691",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4104/lei-3691-2022.pdf",
+     "sha256": "668aceaef47e435433a6971b6934a6f762868643d9f110c30b018a6c0791784f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.691, DE 31 DE MARÇO DE 2022 Lei nº 3.691, de 31 de março de 2022 Ementa: Dispõe sobre penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida pelo plano nacional e/ou municipal de imunização contra a Covid-19.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Esta Lei disciplina as penalidades a serem aplicadas pelo não cumprimento da ordem de vacinação dos grupos prioritários, de acordo com a fase cronológica definida no plano nacional e/ou municipal de imunização contra a Covid-19.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. São passíveis de penalização:\nI - o agente público responsável pela aplicação da vacina, bem como seus superiores hierárquicos, caso comprovada a ordem ou consentimento;\nII - a pessoa imunizada ou seu representante legal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. As sanções previstas nesta Lei serão impostas por meio de processo administrativo, nos termos da legislação vigente, assegurando-se o contraditório e a ampla defesa.\n§1º Aplicam-se aos casos previstos no art. 2º, multa de 300(trezentos) até 850 (oitocentos e cinquenta) Unidades Fiscais de referência (UFIR).\n§2º Se o imunizado for agente público, a multa será o dobro da prevista no §1º deste artigo.\n§3º O agente público deverá ser afastado de suas funções, podendo ao término do processo administrativo ter seu contrato rescindido ou ser exonerado.\n§4º Sendo o agente público detentor de mandato eletivo, poderá este ser afastado observados os ritos previstos na legislação.\n§5º A aplicação das sanções previstas nesta Lei não prejudicará a aplicação das demais sanções previstas na legislação em vigor.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As penalidades previstas nessa Lei não se aplicam em casos devidamente justificados nos quais a ordem de prioridade da vacinação não foi observada para evitar o desperdício de doses da vacina.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Os valores decorrentes das multas deverão ser recolhidos aos Fundo Municipal de Saúde\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Devem ser veiculadas campanhas informativas e de conscientização acerca da importância da vacinação e do respeito à ordem de prioridade estabelecida nos planos nacional e/ou municipal de imunização contra Covid-19.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O Poder Executivo regulamentará esta Lei naquilo que lhe couber.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.691, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03690",
+   "short": "Lei 3690/2022",
+   "title": "Lei nº 3.690, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4102",
+   "first_law": "lei-2022-03690",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4102/lei-3690-2022.pdf",
+     "sha256": "08fc64bf6a42eba7ca8b1112572ebca9bb9983c97c0ce441342839da0018d0c6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.690, DE 31 DE MARÇO DE 2022 Lei nº 3.690, de 31 de março de 2022 Ementa: Dispõe sobre a criação de aplicativo para marcação de consultas médicas na rede municipal de saúde no município do Cabo de Santo Agostinho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Esta Lei dispõe sobre a criação de aplicativo para marcação de consultas médicas na rede municipal de saúde no município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica autorizada a criação de aplicativo para marcação de consultas médicas, utilizando dispositivo móvel, no âmbito dessa municipalidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. O uso de aplicativo dever ser disponibilizado gratuitamente, devendo ser compatível com sistemas operacionais Android, IOS, e Windows Phone.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. As despesas decorrentes da execução dessa Lei ocorrerão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.690, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03689",
+   "short": "Lei 3689/2022",
+   "title": "Lei nº 3.689, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4093",
+   "first_law": "lei-2022-03689",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4093/lei-3689-2022.pdf",
+     "sha256": "f84d10fb8e689b6b730511b5cf92b1a45c3bd41123bf6f34a83a374dc7f9f3dd",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.689, DE 31 DE MARÇO DE 2022 Lei nº 3.689, de 31 de março de 2022 Ementa: Dispõe sobre a obrigatoriedade de divulgação no site oficial da Prefeitura Municipal do Cabo de Santo Agostinho do cardápio da merenda escolar nas unidades municipais de ensino.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica o Poder Executivo obrigado a divulgar na página oficial da Prefeitura Municipal do Cabo de Santo Agostinho, e em locais visíveis nas escolas onde todos tenham acesso, o cardápio da merenda escolar a ser fornecida aos alunos da rede pública do Município.\nParágrafo único. As informações descritas, deverão ser realizadas preferencialmente até 15 dias antes do fornecimento da merenda, contendo todas as informações nutricionais do cardápio diário, de acordo com a faixa etária e necessidades específicas e o nome do (da) nutricionista responsável pela sua elaboração, conforme determinado pelos artigos 11 e 12 da Lei Federal nº 11.947/2009.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Poder Executivo poderá regulamentar a presente Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.689, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03688",
+   "short": "Lei 3688/2022",
+   "title": "Lei nº 3.688, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4070",
+   "first_law": "lei-2022-03688",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4070/lei_3688_2022.pdf",
+     "sha256": "5a30aed7157a6085058c88fefb3d7d91d2cdf9870051d84062ac0db1bc5acea5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.688, DE 31 DE MARÇO DE 2022 Lei nº 3.688, de 31 de março de 2022 Ementa: Dispõe sobre o transporte gratuito intermunicipal para estudantes de curso técnico e superior residentes no município do Cabo de Santo Agostinho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Fica autorizado o Poder Público Municipal o fornecimento de transporte gratuito aos estudantes regularmente matriculados em curso técnico profissionalizante e em curso superior, devidamente autorizados pelo Ministério da Educação (MEC), e que residam no Cabo de Santo Agostinho.\n§1º Serão beneficiados os estudantes com renda familiar inferior ou igual a 3 (três) salários mínimos).\n§2º Os veículos destinados ao transporte dos estudantes deverão ser regulamentos, a fim de evitar desvio de finalidade.\n§3º A regulamentação desta Lei ficará sobre responsabilidade do Poder Executivo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.688, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03685",
+   "short": "Lei 3685/2022",
+   "title": "Lei nº 3.685, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4047",
+   "first_law": "lei-2022-03685",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/4047/lei-3685-2022.pdf",
+     "sha256": "c031abf1cceebc5abe66ed081474cfa847ae3205cbeb7d3f181994788a22b9a7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.685, DE 31 DE MARÇO DE 2022 Lei nº 3.685, de 31 de março de 2022 Ementa: Dá nome a 2ª Travessa do lado esquerdo da Avenida Brasil, em Novo Horizonte, Cabo de Santo Agostinho, passando a se denominar Rua do Nilo, e dá outras providências.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua do Nilo, a rua conhecida como 2ª Travessa do lado esquerdo da Avenida Brasil, em Novo Horizonte, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 31 de março de 2022\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.685, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03684",
+   "short": "Lei 3684/2022",
+   "title": "Lei nº 3.684, de 31 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1816",
+   "first_law": "lei-2022-03684",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-04-01",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1816/lei_no_3.684_-_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "5b78d58d54812f3831783a3a8ec6a9929aef2f908566b53baf21af3ae5f231e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.684, DE 31 DE MARÇO DE 2022 Ementa: Concede gratificação aos servidores efetivos da Câmara Municipal do Cabo de Santo Agostinho que estejam no exercício da Função de Agente de Contratação, nos termos da Lei Federal nº 14.133, de 1º de abril de 2021, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Os servidores efetivos da Câmara Municipal do Cabo de Santo Agostinho que sejam designados para o exercício da função de Agente de Contratação, nos termos do art. 8º da Lei Federal nº 14.133, de 1º de abril de 2021, receberão gratificação no seguinte valor:\nI- R$ 2.500,00 (dois mil e quinhentos reais) para Agente de Contratação pela condução de processos de licitação e contratação direta no âmbito da Câmara Municipal do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A gratificação especificada no artigo 1° desta Lei somente poderá ser recebida pelo agente público responsável pela condução de processos de licitação e contratação direta na Câmara Municipal, denominado agente de contratações públicas, que preencherem os seguintes requisitos especificados no art. 7º e 8º da Lei Federal nº 14.133/2021:\nI-sejam, preferencialmente, servidor efetivo ou empregado público dos quadros permanentes da administração pública;\nII- tenham atribuições relacionadas a licitações e contratos ou possuam formação compatível ou qualificação atestada por certificação profissional emitida por escola de governo criada e mantida pelo poder público;\nIII- não sejam cônjuge ou companheiro de licitantes ou contratados habituais da administração nem tenham com eles vínculo de parentesco, colateral ou por afinidade, até o terceiro grau, ou de natureza técnica, comercial, econômica, financeira, trabalhista e civil.\n§1º. A licitação será conduzida por Agente de Contratação, agente público designado entre servidores efetivos ou empregados públicos dos quadros permanentes da administração pública, para tomar decisões, acompanhar o trâmite da licitação, dar impulso ao procedimento licitatório e executar quaisquer outras atividades necessárias ao bom andamento do certame até a homologação.\n§2º. O Agente de Contratação será auxiliado por Equipe de Apoio composta por, no mínimo, 3 (três) agentes públicos, sendo 2 (dois) membros titulares e 1 (um) membro suplente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A gratificação de que trata a presente lei visa recompensar o exercício das atividades e funções do servidor efetivo que estará diretamente há frente dos processos licitatórios deflagrados pela edilidade legislativa municipal, investido nas funções de agente público responsável pela condução de processos de licitação e contratação direta no âmbito da Câmara Municipal, não sendo permitida à acumulação com qualquer outra gratificação, em hipótese alguma.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A gratificação de que trata a presente lei constitui verba indenizatória e não se incorpora à remuneração, proventos ou pensões ou se tornarão permanente sob nenhuma hipótese e tampouco servirá de base de cálculo de qualquer vantagem pecuniária.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O valor da gratificação do servidor designado será reajustado anualmente pelo Índice de Preços ao Consumidor Amplo - IPCA, ou outro índice que o substitua, sempre no mês de janeiro.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O servidor terá que comprovar as qualificações exigidas para possuir o direito, para fins de recebimento da gratificação especificada no art. 1º desta Lei.\nParágrafo único. No afastamento do titular a que se refere caput deste artigo, a percepção da gratificação será repassada ao suplente que vier a substituí-lo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 31 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.684, de 31 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03683",
+   "short": "Lei 3683/2022",
+   "title": "Lei nº 3.683, de 25 de março de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1815",
+   "first_law": "lei-2022-03683",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-03-29",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1815/lei_no_3.683_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "8d8c981389586ff2a9f73449cea526079e936dd52e8c8b25ff1a541534b29296",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.683, DE 25 DE MARÇO DE 2022 Ementa: Dispõe sobre o a reclassificação de cargos da estrutura administrativa da Prefeitura Municipal, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° O cargo comissionado de Chefe de Gabinete do Prefeito, de que trata o artigo 22 da Lei nº 2.584/2010, passa a ser classificado como o símbolo CC1 a partir de 1º de fevereiro de 2022.\nParágrafo único. O cargo comissionado de Chefe de Gabinete do Prefeito, de que trata o artigo 22 da Lei nº 2.584/2010, passa a receber, a título de remuneração, subsídio fixado por Lei de iniciativa do Poder Executivo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° O cargo comissionado de Secretário Executivo, símbolo CC1-A, passa a ser classificado como o símbolo CC1-A1 a partir de 1º de fevereiro de 2022.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Ficam extintos na estrutura administrativa do Executivo Municipal os seguintes cargos comissionados:\nI - 13 (treze) de Secretário Executivo, símbolo CC1-A;\nII - 1 (um) de Chefe de Gabinete do Prefeito, símbolo CC1-A;\nIII - 36 (trinta e seis) de Auxiliar de Gabinete, símbolo CC6;\nIV - 20 (vinte) de Chefe de Setor III, símbolo CC6;\nV - 33 (tinta e três) de Auxiliar de Ação Comunitária, símbolo CC7; e\nVI - 20 (vinte) de Chefe de Setor IV, símbolo CC7.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° Ficam criados na estrutura administrativa do Executivo Municipal os seguintes cargos comissionados:\nI - 1 (um) Chefe de Gabinete, símbolo CC1; e\nII - 13 (treze) de Secretário Executivo, símbolo CC1-A1.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Fica fixado em R$ 4.000,00 (quatro mil reais) mensais, a vigorar a partir da vigência desta Lei, o vencimento base dos cargos em comissão de símbolo CC1-A1.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 25 de março de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.683, de 25 de março de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03681",
+   "short": "Lei 3681/2022",
+   "title": "Lei nº 3.681, de 17 de fevereiro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1813",
+   "first_law": "lei-2022-03681",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-02-21",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1813/3681-2022.pdf",
+     "sha256": "b5952b6adad788960dde166d8b7488a9e292f8d2374cc4d953ab9d04de9585fb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.681, DE 17 DE FEVEREIRO DE 2022 Ementa: Altera a Lei nº 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° O art. 2º da Lei nº 3.542, de 06 de julho de 2020, passará a vigorar com a seguinte redação:\n\"Art. 2° O Abono Covid-19 será de 15% (quinze por cento) sobre o valor do salário, referente ao período de julho de 2020 a 31 de março de 2022. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 17 de fevereiro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.681, de 17 de fevereiro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03680",
+   "short": "Lei 3680/2022",
+   "title": "Lei nº 3.680, de 8 de fevereiro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1812",
+   "first_law": "lei-2022-03680",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-02-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1812/3680-2022.pdf",
+     "sha256": "a76cde0a9d9105c76a442e359c6c50d1efacce16576e1b61db44ecc255b5ac76",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.680, DE 08 DE FEVEREIRO DE 2022 Ementa: Altera a Lei nº 3.419, de 09 de janeiro de 2019, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei nº 3.419, de 09 de janeiro de 2019, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica instituído o auxílio-alimentação aos servidores e parlamentares da Câmara Municipal do Cabo de Santo Agostinho. (NR) (.....)\n§4º O valor máximo previsto para o auxílio-alimentação individual aos servidores, observada a existência de dotação orçamentária, fica estabelecido em R$ 500 (quinhentos reais), devendo ser atualizado através de Resolução \". (NR).\n§ 5º O valor do auxílio-alimentação para os parlamentares será fixado inicialmente em R$1.568 (um mil, quinhentos e sessenta e oito reais) devendo ser atualizado mediante resolução. (AC) \"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O valor do auxílio-alimentação, de que trata esta Lei, poderá ser atualizado anualmente, havendo disponibilidade orçamentária e financeira, de acordo com a variação do Índice de Preços ao Consumidor Amplo - IPCA - do Instituto Brasileiro de Geografia e Estatística - IBGE, ou outro que vier a substituí-lo. (NR) \"\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 08 de fevereiro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.680, de 8 de fevereiro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2022-03679",
+   "short": "Lei 3679/2022",
+   "title": "Lei nº 3.679, de 8 de fevereiro de 2022",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1811",
+   "first_law": "lei-2022-03679",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2022-02-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2022/1811/lei_no_3.679_-_2022_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "6ea4dadfba82869781c2eb181f07ce17768db8beba938af12366060bc8d36cab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.679, DE 08 DE FEVEREIRO DE 2022 Ementa: Institui no âmbito da Câmara Municipal do Cabo de Santo Agostinho o Auxílio Saúde, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no âmbito da Câmara Municipal do Cabo de Santo Agostinho o auxílio-saúde, em pecúnia, na folha de pagamento, aos servidores do quadro permanente deste Poder, desde que em efetivo exercício:\n§1º O auxílio-saúde também será concedido aos parlamentares.\nOs servidores comissionados da Estrutura Administrativa da Câmara Municipal do Cabo de Santo Agostinho, assim como dos gabinetes parlamentares poderão receber mediante disponibilidade orçamentária e financeira.\n§2º Os servidores que estiverem afastados, por licença sem vencimentos, não perceberão o auxílio-saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O valor do auxílio-saúde corresponde a 5% (cinco por cento) do subsídio ou remuneração do servidor ou vereador para o respectivo mês de apuração, excluídas as vantagens pessoais ou verbas indenizatórias.\n§1º Em qualquer dos casos, o valor do auxílio-saúde não será inferior a R$300 (trezentos reais)\n§2º O auxílio-saúde não poderá sofrer qualquer desconto.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Não será percebido esse auxílio cumulativamente com outros similares, tais como quaisquer formas de auxílio ou benefício à saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º O Auxílio-saúde não será incorporado ao vencimento, à remuneração aos proventos ou à pensão, não constituindo salário utilidade ou prestação salarial in natura, não sofrendo incidência de contribuição para a Seguridade Social e não se configurando como rendimento tributável.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A revisão do valor do auxílio-saúde no âmbito da Câmara Municipal do Cabo de Santo Agostinho, será disciplinado por Resolução, observados os limites orçamentários e legais.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 08 de fevereiro de 2022.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.679, de 8 de fevereiro de 2022; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03676",
+   "short": "Lei 3676/2021",
+   "title": "Lei nº 3.676, de 27 de dezembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1864",
+   "first_law": "lei-2021-03676",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-29",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/1864/lei_no_3.676_2021_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "9aae9dd2b6d854ec12a80d81d7b2995eb74db7ea8a15e4834b218d489e7c869e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.676, DE 27 DE DEZEMBRO DE 2021 Ementa: Altera o inciso I do Art. 2º da Lei Ordinária nº 3.285, de 22 de agosto de 2017, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Inciso I, do art. 2º, da lei 3.285/2021, de 22 de agosto de 2017 passa a ter a seguinte redação:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º .......\nI- Fica vedado ao Diretor Geral e ao Diretor Médico, cumular suas funções com plantão extra.\nArt. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 27 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.676, de 27 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03675",
+   "short": "Lei 3675/2021",
+   "title": "Lei nº 3.675, de 27 de dezembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1865",
+   "first_law": "lei-2021-03675",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-29",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/1865/lei_no_3.675_2021_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "83177991d2867d94fe9c5d22122b9e2d64271719946d3c0850a963e03d46e43d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.675, DE 27 DE DEZEMBRO DE 2021 Ementa: altera a forma de remuneração dos membros da Junta Administrativa de Recursos e Infrações de Trânsito do Cabo de Santo Agostinho - JARI/PMCSA, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Parágrafo único do Art. 3º da Lei Ordinária nº 2.135, de 19 de novembro de 2003, passa a vigorar com a seguinte redação:\n\"Art. 3°.................................................................................\nParágrafo único. Os membros da Junta Administrativa de Recursos e Infrações de Trânsito do Cabo de Santo Agostinho - JARI/PMCSA citados, no Art. 3º desta lei, farão jus ao jeton, no valor de R$ 300 (trezentos reais), por sessão a que comparecerem.\nI - O jeton pago aos membros da JARI tem natureza indenizatória, transitória e circunstancial, não possuindo caráter salarial e não gerando direito à percepção em proventos de aposentadoria.\nII - O jeton será pago aos membros suplentes apenas quando da substituição dos membros titulares.\nIII - O valor do jeton citado no caput deste artigo será corrigido na mesma época e, no máximo, o mesmo índice aplicado aos servidores públicos municipais\" (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 27 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.675, de 27 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03674",
+   "short": "Lei 3674/2021",
+   "title": "Lei nº 3.674, de 27 de dezembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1866",
+   "first_law": "lei-2021-03674",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-12-29",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/1866/lei_no_3674_2022_-_cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "5defd23fca7f922e0d42acac5d592d046fece1fc718c41e59c4bcb5aa21c6d7c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.674, DE 27 DE DEZEMBRO DE 2021 Ementa: Acresce artigos a Lei nº 3.320 de 27 de novembro de 2017.\nO Prefeito do Município do Cabo de Santo Agostinho, Faço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O art. 5º da Lei nº 3.320 de 27 de novembro de 2017, passa a ter a seguinte redação:\n\"Art. 5º Os veículos removidos, nos termos desta Lei, ficarão a disposição dos seus respectivos proprietários ou responsáveis legais, pelo prazo de 90 (noventa) dias, a contar da data da remoção, podendo ser retirado a qualquer momento, desde que sejam cumpridas as seguintes exigências mencionadas a seguir:\nI - a retirada do veículo só poderá ser realizada pelo proprietário do veículo devidamente identificado, ou por procuração com firma reconhecida em cartório, mediante comprovação da propriedade do veículo, através da apresentação do Certificado de Registro e Licenciamento do Veículo - CRLV, do referido veículo.\nII - apresentação dos recibos de pagamento pelo serviço de remoção, e das diárias devidas.\nIII - comprovação de pagamento de débitos fiscais, impostos, taxas, multas, entre outros débitos relativos ao veículo apreendido.\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O art. 6º da Lei nº 3.320 de 27 de novembro de 2017, passa a ter a seguinte redação:\n\"Art. 6º Na hipótese dos veículos não serem reclamados por seus proprietários ou responsáveis legais, no prazo de 90 (noventa) dias, serão levados à hasta pública, nos termos do art.\n328 do Código de Trânsito Brasileiro - CTB. E da Resolução nº 331 do CONTRAN, de 14 de agosto de 2009, ficando os recursos arrecadados, neste ato, destinados à Secretaria Municipal de Defesa Social.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 27 de dezembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.674, de 27 de dezembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03633",
+   "short": "Lei 3633/2021",
+   "title": "Lei nº 3.633, de 28 de setembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1144",
+   "first_law": "lei-2021-03633",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-25",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/1144/lei-ordinaria-3633-2021-cabo-de-santo-agostinho-pe.pdf",
+     "sha256": "8c61107e3429ac57eb00e52aa95f729e609f1f22bb256c8ce653050fc09250a6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.633, DE 28 DE SETEMBRO DE 2021 Ementa: Dispõe sobre a Rua D, no loteamento Bom Conselho, no Município do Cabo de Santo Agostinho para Rua Sérgio Eufrásio Muniz.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Passa a denominar-se Rua Sérgio Eufrásio Muniz, a Rua D, no loteamento Bom Conselho, Ponte dos Carvalhos, no Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O modelo padrão e a localização das placas de sinalização obedecerão às orientações fornecidas pelo órgão municipal competente.\nParágrafo único. O Poder Executivo oficiará aos órgãos e serventias públicas, como Empresas Brasileira de Correios e Telégrafos e Serviço Registral de Imóveis da Comarca a alteração na denominação do logradouro, bem assim procederá às modificações necessárias nos cadastros municipais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 28 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.633, de 28 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03632",
+   "short": "Lei 3632/2021",
+   "title": "Lei nº 3.632, de 28 de setembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1128",
+   "first_law": "lei-2021-03632",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-11-25",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/1128/lei-ordinaria-3632-2021-cabo-de-santo-agostinho-pe.pdf",
+     "sha256": "d33e0d416a56561ac05affd5d4b47a831fc06f758d3f308bd2245543a8b28645",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.632, DE 28 DE SETEMBRO DE 2021 Ementa: Dispõe sobre a utilização de material publicitário nos veículos de transporte escolar do Município do Cabo de Santo Agostinho com intuito de combater o bullying infantil e a pedofilia.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituída, em caráter permanente, a campanha de combate ao bullying infantil e à pedofilia nos veículos utilizados pelo transporte escolar no âmbito do Município do Cabo de Santo Agostinho.\nParágrafo único. A campanha prevista no caput deste artigo tem o objetivo de conscientizar os estudantes e profissionais envolvidos nesse transporte, bem como a sociedade em geral.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Município do Cabo de Santo Agostinho autorizado a firmar convênios com instituições públicas e privadas para participar desta campanha, inclusive com fornecimento de material gráfico e de profissionais capacitados nesta temática.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O material gráfico utilizado na parte externa e interna dos veículos não poderá comprometer a segurança do trânsito, devendo respeitar o Código de Trânsito Brasileiro e as legislações municipais relacionadas ao tema.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 28 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.632, de 28 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03628",
+   "short": "Lei 3628/2021",
+   "title": "Lei nº 3.628, de 14 de setembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/992",
+   "first_law": "lei-2021-03628",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/992/lei_ordinaria_3628_14setembro2021.pdf",
+     "sha256": "8f36127003e401e3db60ecb9545a047a7a6aa40667a05d09489380abc450f366",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.628, DE 14 DE SETEMBRO DE 2021 Ementa: Dispõe sobre a remissão de IPTU dos imóveis que compõem o Reurb-S aprovado e concluído pelo Decreto Municipal nº 1.875/2020.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° Ficam remidos os créditos tributários, constituídos ou não, inclusive inscritos em Dívida Ativa, ajuizados ou não, referentes ao Imposto sobre a Propriedade Predial e Territorial - IPTU e à Taxa de Limpeza Pública - TLP, incidentes sobre os imóveis do núcleo urbano que compõem o Reurb-S aprovado e concluído por meio do Decreto Municipal nº 1.875, de 18 de março de 2020, com base no art. 172, incisos I e II do Código Tributário Nacional - CTN.\nParágrafo Único. A remissão prevista neste artigo se aplica aos créditos tributários cujo fato gerador tenha ocorrido até a efetiva conclusão do processo de regularização no núcleo urbano, desde que expedida a CRF.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta lei, consideram-se:\nI - Regularização Fundiária Urbana de Interesse Social (Reurb-S): procedimento aplicável ao núcleo urbano para fins de moradia, ocupado predominantemente por população de baixa renda e classificado pelo Município como de interesse social;\nII - Certidão de Regulação Fundiária (CRF): documento que certifica a aprovação da Reurb\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 14 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.628, de 14 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03626",
+   "short": "Lei 3626/2021",
+   "title": "Lei nº 3.626, de 14 de setembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1011",
+   "first_law": "lei-2021-03626",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/1011/lei_ord_3626_14setembro2021.pdf",
+     "sha256": "d82b1cae5bd7bbb9ba4b16424540d9ef11377a2b80bb9e014516a2479e4d136d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.626, DE 14 DE SETEMBRO DE 2021 Ementa:\nDispõe sobre reorganização de competências da estrutura administrativa da Prefeitura Municipal e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° A competência da Secretaria Municipal de Planejamento e Meio Ambiente - SMPMA, referente à elaboração de Plano plurianual, de Lei de Diretrizes Orçamentárias e dos Orçamentos Anuais, conforme o anexo I, da Lei municipal nº 2.467/2008, passa a ser competência da Secretaria Municipal de Gestão Pública - SMGP.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica criada, na estrutura da Secretaria Municipal de Gestão Pública - SMGP, a Superintendência de Orçamento Público - SOP, com autonomia orçamentária e financeira, ressalvada sua subordinação administrativa ao Secretário Municipal de Gestão Pública.\nParágrafo único. Compete à Superintendência de Orçamento Público:\nI - Coordenar as ações necessárias à elaboração, execução e controle do Orçamento Geral do município em cumprimento às determinações constitucionais.\nII - Coordenar as propostas da Lei de Diretrizes Orçamentárias (LDO), da Lei Orçamentária Anual (LOA) e elaboração do Plano Plurianual (PPA);\nIII - Articular junto a SEFA e demais órgãos competentes os estudos de estimativa de receita;\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O cargo de Assessor Especial, símbolo CC1-B, criado pela Lei nº 2.467 de 11 de dezembro de 2008, lotado na Secretaria Municipal de Gestão Pública, conforme disposto no anexo II do Decreto nº 283 de 02 de março de 2009, passa a ser denominado de Superintendente, símbolo CC1-B.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 14 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.626, de 14 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03624",
+   "short": "Lei 3624/2021",
+   "title": "Lei nº 3.624, de 13 de setembro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/973",
+   "first_law": "lei-2021-03624",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-09-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/973/lei_ord_3624_13setembro2021.pdf",
+     "sha256": "0b5ddc480ce717b6d4fc3f6fc10de2f5a9d760ecfec48c1811649c44beaecca6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.624, DE 13 DE SETEMBRO DE 2021.\nEmenta: autoriza o Poder Executivo a ceder, mediante cessão de direito real de uso, o imóvel situado à Rua Vigário João Batista, nº 82, Centro, Cabo de Santo Agostinho - CEP. 54505-470, pertencente ao Município do Cabo de Santo Agostinho, e dá outras providências.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica o Poder Executivo autorizado a ceder à AUGUSTA RESPEITAVEL LOJA SIMBOLICA FORTE CASTELO DO MAR N. 4.439, através de Cessão de Direito Real de Uso, pelo prazo de 10 (dez) anos, o imóvel situado à Rua Vigário João Batista, nº 82, Centro, Cabo de Santo Agostinho - CEP. 54505-470, com Inscrição Municipal sob o nº 1.3170.070.03.0194.0000.0 e Sequencial sob nº 1.003703.9.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O imóvel de que trata o artigo anterior, possui uma área de 567 m² (quinhentos e sessenta e sete metros quadrados), com uma área construída de 489m² (quatrocentos e oitenta e nove metros quadrados), tendo como testada principal 9m (nove metros) de largura e 63m (sessenta e três metros) de profundidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A entidade Cessionária se obriga, nos termos do que se dispuser o instrumento respectivo, a dar a destinação devida ao bem cedido, sob pena de rescisão contratual, respondendo a beneficiária por perdas e danos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A entidade Cessionária se obriga, ainda, a zelar e conservar o imóvel objeto da cessão e a restituí-lo nas condições em que se encontra, ultimado o prazo da Cessão ora autorizada.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de setembro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.624, de 13 de setembro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03623",
+   "short": "Lei 3623/2021",
+   "title": "Lei nº 3.623, de 3 de agosto de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/878",
+   "first_law": "lei-2021-03623",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/878/lei_ord_3623_03agosto2021.pdf",
+     "sha256": "7ef4adca0bb64a4743d52760e661cee39cdd0e857631e6560374820ebca85066",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.623, DE 03 DE AGOSTO DE 2021 Lei nº 3.623, de 03 de agosto de 2021 Ementa: Dispõe sobre a obrigatoriedade de disponibilização de uma ambulância à zona rural do Município.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - A Prefeitura Municipal, por meio da Secretaria de Saúde, disponibilizará obrigatoriamente, em tempo integral, ao menos uma ambulância exclusivamente para atender a zona rural do Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\nCabo de Santo Agostinho, 03 de agosto de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.623, de 3 de agosto de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03622",
+   "short": "Lei 3622/2021",
+   "title": "Lei nº 3.622, de 3 de agosto de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/877",
+   "first_law": "lei-2021-03622",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/877/lei_ord_3622_03agosto2021.pdf",
+     "sha256": "d109767315c639f9abddb7df5a5c04d73d6fea1688f79c0dcf7bb7be33a088a8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.622, DE 03 DE AGOSTO DE 2021 Lei nº 3.622, de 03 de agosto de 2021 Ementa: Dispõe sobre o programa \"Animal Legal\", visando o censo populacional de animais domésticos no município do Cabo de Santo Agostinho.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no município do Cabo de Santo Agostinho o Programa \"Animal Legal\" visando o censo estatístico de animais domésticos com intuito de localizar, cadastrar e orientar os proprietários desses animais sobre cuidados e controle de zoonoses.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O cadastramento da população animal junto ao programa servirá para controle, localização e estatística do número de animais domésticos no território do município do Cabo de Santo Agostinho.\nParágrafo único. O censo do programa \"Animal Legal\" será realizado a cada 02 (dois) anos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Caberá a Secretaria Municipal de Saúde - Controle de Zoonoses -, a gestão e competência desse programa.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Os servidores designados para as visitas domiciliares deverão preencher o questionário padronizado e distribuído pela Secretaria Municipal de Saúde, Controle de Zoonoses.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O formulário de pesquisa deverá conter no mínimo as seguintes informações:\nNúmero de animais de estimação;\nSexo;\nCondição reprodutiva (esterilizado ou não);\nIdentificação do visitador;\nTipo de alimentação e período em que é fornecida; e Condições de abrigo.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A presente Lei será regulamentada no prazo de 90 (noventa) dias da data de sua publicação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º Os custos com a execução desta Lei correrão por dotações orçamentárias próprias.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º Esta lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 03 de agosto de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.622, de 3 de agosto de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03621",
+   "short": "Lei 3621/2021",
+   "title": "Lei nº 3.621, de 3 de agosto de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/879",
+   "first_law": "lei-2021-03621",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/879/lei_ord_3621_03agosto2021.pdf",
+     "sha256": "5c7f7d15e633a6178cf20d1568529b6e929aa655c44e6fa3e0b7ecc923bc1aa2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.621, DE 03 DE AGOSTO DE 2021 Lei nº 3.621, de 03 de agosto de 2021 Ementa: Estabelece as igrejas, os templos religiosos de qualquer culto e as comunidades missionárias como atividade essencial no Município do Cabo de Santo Agostinho - PE.\nO PRESIDENTE DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE LEI:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei estabelece que as igrejas, os templos religiosos de qualquer culto, e as comunidades missionárias sejam reconhecidas, nos termos da legislação vigente, como atividades essenciais, para efeitos de política públicas, em especial nos períodos de calamidade pública no Município do Cabo de Santo Agostinho, sendo vedada a determinação de fechamento total de tais locais.\nParágrafo único. Poderá ser realizada a limitação do número de pessoas presentes em tais locais, de acordo com a gravidade da situação e desde que por decisão devidamente fundamentada da autoridade competente, devendo ser mantida a possibilidade de atendimento presencial em tais locais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entrará em vigor na data de sua publicação.\nCabo de Santo Agostinho, 03 de agosto de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.621, de 3 de agosto de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03620",
+   "short": "Lei 3620/2021",
+   "title": "Lei nº 3.620, de 30 de julho de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/817",
+   "first_law": "lei-2021-03620",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-02",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/817/lei_ord_3620_30julho2021.pdf",
+     "sha256": "ad55c6538868040815fa285905f313ab4ea40f7e865f1d9fec8f3822cbf5eae3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.620, DE 30 DE JULHO DE 2021 Ementa: Altera a Lei nº 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° O art. 2º da Lei nº 3.542, de 06 de julho de 2020, passará a vigorar com a seguinte redação:\n\"Art. 2° O Abono Covid-19 será de 15% (quinze por cento) sobre o valor do salário, referente ao período de julho de 2020 a 31 de dezembro de 2021. (NR)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 30 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.620, de 30 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03619",
+   "short": "Lei 3619/2021",
+   "title": "Lei nº 3.619, de 30 de julho de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/820",
+   "first_law": "lei-2021-03619",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-08-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/820/decreto_lei_3618_30julho2021.pdf",
+     "sha256": "84308f4c51dad139603078b7ae56619cf15118fe3f26f76dcee2387c6cd889a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.619, DE 30 DE JULHO DE 2021 Ementa:\nDispõe sobre a instituição do Programa de Escola em Tempo Integral na Rede Municipal de Ensino, estabelece os princípios e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica criado no âmbito do Município do Cabo de Santo Agostinho, gradativamente, o Programa de Escola em Tempo Integral, vinculado à Secretaria Municipal de Educação.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Educação em Tempo Integral nas escolas da Rede Municipal de Ensino do Cabo de Santo Agostinho, tem por finalidade:\nI - Ampliar a permanência do estudante na Unidade Escolar, presumindo a ampliação de tempos, espaços e oportunidades educacionais em uma perspectiva de currículo integrado.\nII - Ampliar o currículo escolar com ações complementares na perspectiva de alinhar teoria e prática, a partir de atividades que dialoguem com os Temas Contemporâneos Transversais e Integradores do Currículo Referência do Cabo de Santo Agostinho e também o acompanhamento pedagógico, o reforço e o aprofundamento da aprendizagem, a experimentação e a pesquisa científica, a cultura e as artes, as tecnologias da comunicação e informação, a afirmação da cultura dos direitos humanos, a preservação do meio ambiente, a promoção da saúde, entre outras, articuladas aos componentes curriculares e às áreas de conhecimento, a vivências e práticas socioculturais.\nIII - Contribuir com o aprimoramento do estudante como ser humano, incluindo a formação ética e o pensamento crítico para o desenvolvimento da autonomia intelectual.\nIV- Prover a adequação da infraestrutura física necessária para o pleno funcionamento das Escolas em Tempo Integral, com vistas à realização do modelo de educação integral.\nV - Prover as Escolas Municipais em Tempo Integral de equipamentos e recursos tecnológicos e financeiros necessários para a proficiência pedagógica e eficácia da gestão escolar.\nVI - Promover formação continuada em serviço para o corpo docente e administrativo das Escolas em Tempo Integral.\nVII - Ampliar o Índice de Desenvolvimento da Educação Básica - IDEB.\nParágrafo Único - As Escolas Municipais em Tempo Integral funcionarão de segunda a sexta feira, em dois turnos consecutivos e interligados pedagogicamente, sendo estes, manhã e tarde, com 04 (quatro) horas de duração cada um, totalizando um período de 08 (oito) horas diárias, atendendo crianças e adolescentes da Educação Infantil e Ensino Fundamental, assegurando a oferta de almoço e do lanche aos estudantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa ora instituído fundamentar-se-á nos seguintes Princípios e Diretrizes Pedagógicas:\nI - PRINCÍPIOS:\na) Integralidade - é um princípio que busca dar a devida atenção a todas as dimensões humanas, com equilíbrio entre os aspectos cognitivos, afetivos, psicomotores e sociais; ou seja, a integralidade vai além do aumento do tempo do estudante na Unidade Escolar, já que se deve levar em consideração que o processo formativo acontece ao longo da vida de uma pessoa, e que a escola contribui com a formação humana, por meio de práticas educativas associadas a diversas áreas do conhecimento, tais como cultura, arte, esporte, lazer, tecnologia, entre outras, visando o pleno desenvolvimento das potencialidades humanas.\nb) Intersetorialidade - assegura ações, vinculadas ou não a políticas públicas e articuladas a diferentes espaços, sujeitos, instituições e comunidades a fim de potencializar a Educação Integral e agregando os diferentes saberes por meio de parcerias junto às famílias, à comunidade, à vizinhança, ao bairro e a cidade.\nc) A intersetorialidade na Educação em Tempo Integral estabelece uma forma de organização colaborativa que venha contribuir na melhoria da qualidade da educação pública, e consequentemente, da sociedade.\nd) Transversalidade - busca por em prática a concepção interdisciplinar de conhecimento, vinculando a aprendizagem aos interesses e aos problemas reais dos estudantes e da comunidade, possibilitando a reconstrução da realidade por meio de projetos e temas que ligam a escola ao mundo.\ne) Diálogo escola/comunidade (territorialização) - diálogo como estratégia na implementação de políticas e projetos socioculturais que reconhecem as diferenças, promovem a equidade e criam ambientes colaborativos que consideram a diversidade dos sujeitos, da comunidade escolar e de seu entorno, resgatando tradições e culturas populares.\nf) Trabalho em rede e convivência escolar - nesse princípio, os atores escolares devem se pautar num trabalho colaborativo, socializando experiências e informações, com o objetivo de criar oportunidades de aprendizagem para os estudantes. Dessa forma, cada sujeito pode contribuir com o seu saber e a Rede, por sua vez, se torna um espaço de diálogo plural e diverso, tanto no âmbito da produção de conhecimentos quanto no âmbito político-administrativo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A estrutura organizacional da equipe gestora da Escola Municipal em Tempo Integral terá em sua composição as seguintes funções:\nI - (02) Dirigentes;\nII - (01) Secretário (a) Escolar;\nIII - (01) Supervisor (a).\nParágrafo Único: As funções constantes nos incisos deste artigo serão exercidas, exclusivamente, por profissionais do Quadro Ocupacional do Magistério Público Municipal do Cabo de Santo Agostinho.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O ingresso dos profissionais do Quadro Ocupacional do Magistério Público Municipal às Escolas em Tempo Integral, obedecerá aos seguintes critérios:\nI - Disponibilidade para dedicação exclusiva durante o horário de funcionamento da Unidade de Ensino em Tempo Integral;\nII -Seleção por meio de critérios específicos para o Programa de Escola em Tempo Integral, definidos pela Secretaria Municipal de Educação.\n§1º Aos profissionais do Quadro Ocupacional do Magistério Público Municipal, em regime de dedicação exclusiva, é vedado o desempenho de qualquer outra atividade pública ou privada, remunerada ou não, durante o horário de funcionamento da Unidade de Ensino em Tempo Integral.\n§2º O Supervisor Escolar das Unidades de Ensino em Tempo Integral assistirá a todas as turmas da respectiva escola.\n§3º A remoção do professor, integrante do Quadro Ocupacional do Magistério Público Municipal, das Escolas em Tempo Integral ocorrerá nos seguintes casos:\nI - Por solicitação, mediante requerimento escrito à Secretaria Municipal de Educação, encaminhado no final do ano letivo;\nII - Por insuficiência de aula, nas disciplinas para quais o professor está habilitado;\nIII - Por indicação do Conselho Escolar e homologação da Assembleia Geral, com prévia sindicância levada a cabo pela Secretaria Municipal de Educação, assegurada a ampla defesa e o contraditório, em casos de faltas graves e inadequação ou inadaptação do professor à escola.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Para os fins da presente Lei serão criadas as gratificações exclusivas para os profissionais de educação lotados no Programa de Escola em Tempo Integral:\nI - Dirigentes(as): fica assegurado um valor fixo de R$ 2.000,00 (dois mil reais) de gratificação acrescida à gratificação de função de Dirigente da Rede.\nII - Secretários(as): fica assegurado um valor fixo de R$ 2.500,00 (dois mil e quinhentos reais) de gratificação acrescida à gratificação de função de Secretário(a) da Rede.\nIII- Supervisores fica assegurado um valor fixo de R$ 2.500,00 (dois mil e quinhentos reais) de gratificação acrescida à gratificação de função de Secretário(a) da Rede.\nIV - Professores(as): fica assegurado um valor fixo de R$ 2.500,00 (dois mil e quinhentos reais) de gratificação acrescida à gratificação de função de Docência do Magistério da Rede.\n§1º Os professores que possuem 02 (dois) vínculos efetivos na Rede Municipal, sendo selecionados para compor o quadro de docência das Escolas em Tempo Integral, passarão a desenvolver suas atividades em uma das escolas desta Lei, mas não farão jus ao recebimento da gratificação de que trata o caput deste artigo.\n§2º A gratificação de que trata este artigo, cessará a partir da mesma data em que o (a) professor(a) deixar de exercer a função de Dirigente, Secretário(a), Supervisor e Docência no Programa Escola em Tempo Integral.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A criação das gratificações, dispostas no artigo 6º desta lei, só poderão ser efetivados após 31 de dezembro de 2021, em consonância com a determinação do Art. 8º, II, da Lei Complementar 173 de 27 de maio de 2020.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º A competência, as atribuições e as especificidades das Escolas Municipais em Tempo Integral serão disciplinadas por decreto do Poder Executivo Municipal.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As metas a serem alcançadas pelas Escolas Municipais de Tempo Integral serão estabelecidas em resolução pela Secretaria Municipal de Educação a qual também estabelecerá os critérios e a periodicidade em que serão avaliados os resultados.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10º",
+       "kind": "article",
+       "text": "Art. 10º As despesas decorrentes da aplicação desta Lei correrão à conta de dotações consignadas no orçamento vigente, podendo, se necessário, serem suplementadas.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11º",
+       "kind": "article",
+       "text": "Art. 11º O Poder Executivo Municipal regulamentará esta Lei, por Decreto, no prazo de 90 (noventa) dias, contados a partir da data de sua publicação.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12º",
+       "kind": "article",
+       "text": "Art. 12º Esta Lei entra em vigor na data de sua publicação, revogando quaisquer disposições em contrário.\nPalácio Joaquim Nabuco, em 30 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.619, de 30 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03618",
+   "short": "Lei 3618/2021",
+   "title": "Lei nº 3.618, de 14 de julho de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/785",
+   "first_law": "lei-2021-03618",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-07-15",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/785/lei_ord_3618_14julho2021.pdf",
+     "sha256": "6ec686db24b26481c42a1be6f412242280e74d9d4d7afdfb98797d4c0233ed9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.618, DE 14 DE JULHO DE 2021 Ementa: Altera a Lei nº 3.419, de 09 de janeiro de 2019, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º A Lei nº 3.419, de 09 de janeiro de 2019, passa a vigorar com a seguinte redação:\n\"Art. 1º Fica instituído o auxílio alimentação aos servidores da Câmara Municipal do Cabo de Santo Agostinho. (NR) ..........................\n§ 4º O valor do auxílio alimentação será disciplinado por Resolução, observados os limites orçamentários e legais. (AC)\"\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A ementa da Lei nº 3.419, de 09 de janeiro de 2019, passa a vigorar com a seguinte redação:\n\"Ementa: Institui o auxílio alimentação no âmbito da Câmara Municipal do Cabo de Santo Agostinho.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Até 31 de dezembro de 2021, o valor mensal do auxílio alimentação não poderá ser superior a R$ 436,10 (quatrocentos e trinta e seis reais e dez centavos).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Revoga-se o § 9º do art. 3º, da Lei nº 3.419, de 09 de janeiro de 2019.\nPalácio Joaquim Nabuco, em 14 de julho de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.618, de 14 de julho de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03617",
+   "short": "Lei 3617/2021",
+   "title": "Lei nº 3.617, de 25 de maio de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/687",
+   "first_law": "lei-2021-03617",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/687/lei_ord_3617_25maio2021.pdf",
+     "sha256": "f572d047fc9aec601c8ae2692a015e5e4f4c792c4e4a37049e2c7ccd13702800",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.617, DE 25 DE MAIO DE 2021 Ementa: Dá nome ao logradouro da rua do Mestre Joaquim Batista Ferreira, a atual rua dos Contramestres, no bairro de Pirapama, Regional Quatro, Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica denominado Rua do Mestre Joaquim Batista Ferreira, a antiga Rua dos Contramestres, bairro de Pirapama.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - As despesas decorrentes da execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 25 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.617, de 25 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03616",
+   "short": "Lei 3616/2021",
+   "title": "Lei nº 3.616, de 25 de maio de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/686",
+   "first_law": "lei-2021-03616",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/686/lei_ordinaria_3616_25maio2021.pdf",
+     "sha256": "48e14273b5d71a9a077e3dbd441b2a54b17bd0bcea648dd3d8ea9abae84db7b3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.616, DE 25 DE MAIO DE 2021 Ementa: Dispõe sobre o Turismo Cultural Histórico nas escolas da Rede Pública no Município.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Incentiva, no município do Cabo de Santo Agostinho, o turismo pedagógico voltado aos estudantes da Rede Pública Municipal com a finalidade de promover atividades extraclasses, no intuito de que os mesmos tenham acesso ao acervo cultural artístico e turístico na cidade.\nParágrafo único. Principais roteiros para o turismo pedagógico: Igreja Nossa Senhora de Nazaré, Ruinas do antigo Quartel - Forte Castelo do Mar, Engenho Massangana, Pedra da Pimenta, entre outros pontos turísticos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Para a implementação do turismo pedagógico, as instituições de ensino organizarão roteiros de discentes aos locais de visitação, de acordo com os principais pontos turísticos do Município.\nParágrafo único. Cada escola da rede municipal de ensino deverá prever em seu calendário letivo anual, ao menos uma vez, a realização de visitas pedagógicas, relacionando a sua proposta pedagógica, sempre sob a supervisão do corpo docente da instituição de ensino.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O poder público realizará parcerias com órgãos competentes em matéria de educação, cultura e turismo, com instituições públicas, bem como da iniciativa privada, para organização e realização dos roteiros de visitas, além de utilizar a estrutura de transporte escolar já disponível no âmbito da Secretaria Municipal de Educação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 25 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.616, de 25 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03615",
+   "short": "Lei 3615/2021",
+   "title": "Lei nº 3.615, de 25 de maio de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/697",
+   "first_law": "lei-2021-03615",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/697/lei_ord_3615_25maio2021.pdf",
+     "sha256": "36e91b4e03ccea9a3419bd049856286f62cf4e8d254eaf5e6623a0b482747d98",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.615, DE 25 DE MAIO DE 2021 Ementa: Dá a rua 1 (Um), em Pontezinha, o nome da Rua Afonso Torres Vasconcelos.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Dá a Rua 1 (Um), em Pontezinha, o nome de Rua Afonso Torres Vasconcelos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 25 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.615, de 25 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03614",
+   "short": "Lei 3614/2021",
+   "title": "Lei nº 3.614, de 25 de maio de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/688",
+   "first_law": "lei-2021-03614",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-06-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/688/lei_ord_3614_25maio2021.pdf",
+     "sha256": "101b78bc9e4ccd4960347440ba68ed6963ff6b844b059f77f2bfbad1f9630a57",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.614, DE 25 DE MAIO DE 2021 Ementa:\nDispõe sobre a colocação de brinquedos para portadores de necessidades especiais em parques, praças e outros locais públicos que são destinados à prática de esportes e lazer.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Autoriza o Poder Executivo do Município a remeterem recursos para a construção e reformas de parques, praças e outros locais que tem por objeto oferecer a prática de esportes e lazer, deverão prever a colocação de brinquedos e equipamentos desenvolvidos para utilização de pessoas portadoras de necessidades especiais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Os brinquedos e equipamentos apresentados na presente Lei deverão ser sinalizados, delimitando sua finalidade de serem adaptados para integração dos portadores de necessidades especiais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os novos projetos de parques, praças e outros locais públicos do município do Cabo de Santo Agostinho, destinados a prática de atividades de esportes e lazer deverão garantir acessibilidade para portadores de necessidades especiais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 25 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.614, de 25 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
