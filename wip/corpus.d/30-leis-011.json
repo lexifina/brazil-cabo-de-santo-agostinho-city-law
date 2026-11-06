@@ -1,0 +1,2307 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "44 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2021-03613": {
+   "label": "Lei nº 3.613, de 13 de maio de 2021",
+   "title": "Dá o nome Pedro Rossi à via XVI da Quadra F, situada no Distrito Industrial, no Município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2021-05-13",
+   "published": "2021-05-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/566",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03612": {
+   "label": "Lei nº 3.612, de 13 de maio de 2021",
+   "title": "Estabelece a prioridade dos profissionais da Educação nas ações preventivas disponibilizadas pelo Poder Público nos casos de reconhecimento de situação de emergência ou decretação de estado de calamidade pública em Saúde no Município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2021-05-13",
+   "published": "2021-05-14",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/567",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03611": {
+   "label": "Lei nº 3.611, de 26 de abril de 2021",
+   "title": "Institui o Centro de Ensino e Pesquisa de Segurança Pública Municipal e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-04-26",
+   "published": "2021-04-27",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/510",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03610": {
+   "label": "Lei nº 3.610, de 20 de abril de 2021",
+   "title": "Altera o caput do Art. 5º da Lei nº 3.502, de 09 de março de 2020, ampliando a meta de atendimento de famílias/usuários para 2.000 (dois mil) famílias/mês do Programa Bolsa Cidadã - PBC, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-04-20",
+   "published": "2021-04-27",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/509",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03609": {
+   "label": "Lei nº 3.609, de 20 de abril de 2021",
+   "title": "Institui o Fundo Municipal de Segurança Pública e Defesa Social do Cabo de Santo Agostinho e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-04-20",
+   "published": "2021-04-27",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/508",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03608": {
+   "label": "Lei nº 3.608, de 14 de abril de 2021",
+   "title": "Dá nome a Via Perimetral, conhecida como rua do Canal ao lado do colégio Modelo de Gaibu, em Gaibu - Cabo, passando a se denominar Rua Evandro Régis Alves Júnior, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-04-14",
+   "published": "2021-04-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/507",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03607": {
+   "label": "Lei nº 3.607, de 14 de abril de 2021",
+   "title": "Denomina de Praça Heleno Nunes de Morais, a praça localizada na rua Zumbi dos Palmares, no Trevo da 55, Vila Cohab, neste Município.",
+   "kind": "law",
+   "enacted": "2021-04-14",
+   "published": "2021-04-22",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/506",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03606": {
+   "label": "Lei nº 3.606, de 6 de abril de 2021",
+   "title": "Regulamenta a Escola do Legislativo do Cabo de Santo Agostinho, no âmbito da Câmara Municipal do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-04-06",
+   "published": "2021-04-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/456",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03604": {
+   "label": "Lei nº 3.604, de 19 de março de 2021",
+   "title": "Altera o art. 4º da Lei 3.426, de 08 de abril de 2019, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-03-19",
+   "published": "2021-03-19",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/455",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03603": {
+   "label": "Lei nº 3.603, de 19 de março de 2021",
+   "title": "Ratifica protocolo de intenções firmado entre Municípios brasileiros, com a finalidade de adquirir vacinas para combate à pandemia do coronavírus; medicamentos, insumos e equipamentos na área da saúde.",
+   "kind": "law",
+   "enacted": "2021-03-19",
+   "published": "2021-03-19",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/454",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03602": {
+   "label": "Lei nº 3.602, de 17 de fevereiro de 2021",
+   "title": "Altera o art. 1º e §8º do art. 3º da Lei 3.419, de 09 de janeiro de 2019, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-02-17",
+   "published": "2021-02-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/453",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2021-03601": {
+   "label": "Lei nº 3.601, de 16 de fevereiro de 2021",
+   "title": "Altera a Lei nº 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2021-02-16",
+   "published": "2021-02-17",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/451",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03600": {
+   "label": "Lei nº 3.600, de 10 de dezembro de 2020",
+   "title": "Fixa os subsídios dos Vereadores para o mandato de 2021 a 2024, e dá outras providências",
+   "kind": "law",
+   "enacted": "2020-12-10",
+   "published": "2021-01-07",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/180",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03596": {
+   "label": "Lei nº 3.596, de 4 de dezembro de 2020",
+   "title": "Dá o nome a Segunda Travessa do lado direito da rua Marquês do Recife, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua da Pedra do Arroz, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-12-04",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03595": {
+   "label": "Lei nº 3.595, de 4 de dezembro de 2020",
+   "title": "Dá o nome a Primeira Travessa do lado direito da rua Verenildo José dos Santos, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua Zuquinha, e dá outras providência.",
+   "kind": "law",
+   "enacted": "2020-12-04",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03594": {
+   "label": "Lei nº 3.594, de 4 de dezembro de 2020",
+   "title": "Dá o nome a Sexta Travessa do lado esquerdo da rua do Campo, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua Pedro Tempero, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-12-04",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03593": {
+   "label": "Lei nº 3.593, de 4 de dezembro de 2020",
+   "title": "Dá o nome a Quarta Travessa do lado esquerdo da rua do Campo, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua Josefa Camilo da Silva, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-12-04",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/5",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03592": {
+   "label": "Lei nº 3.592, de 4 de dezembro de 2020",
+   "title": "Dá o nome da rua 30, no Loteamento Santo Estevão, passando a se denominar Reginaldo Severino dos Santos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-12-04",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/6",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03591": {
+   "label": "Lei nº 3.591, de 4 de dezembro de 2020",
+   "title": "Dá o nome a Rua 24, lote 10 da quadra 28, na comunidade Loteamento Nova Morada, em Ponte dos Carvalhos, passando a se denominar Rua Maria Luiza dos Santos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-12-04",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/7",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03590": {
+   "label": "Lei nº 3.590, de 3 de dezembro de 2020",
+   "title": "Denomina de rua Severino Pedro Paes - Biu de Mineu, a rua que liga a BR-101 a linha férrea ao lado do Hospital Mendo Sampaio, Vila Novo Sesi, neste Município.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/20",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03589": {
+   "label": "Lei nº 3.589, de 3 de dezembro de 2020",
+   "title": "Denomina a rua conhecida como rua do Barro, em Pontezinha, de Rua Manoel Francisco dos Santos.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/21",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03588": {
+   "label": "Lei nº 3.588, de 3 de dezembro de 2020",
+   "title": "Denomina de rua André Martins Balau a rua Maragoggi, no bairro de Garapu, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/22",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03587": {
+   "label": "Lei nº 3.587, de 3 de dezembro de 2020",
+   "title": "Dá nome a praça no bairro da Vila Social Contra Mucambo, na rua Manoel C. dos Santos, denominada de Praça José Aniceto da Silva Filho, no nosso Município.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/18",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03586": {
+   "label": "Lei nº 3.586, de 3 de dezembro de 2020",
+   "title": "Dá nome a praça no bairro da Vila Social Contra Mucambo, na rua Manoel C. dos Santos, denominada de Praça José Aniceto da Silva Filho, no nosso Município.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/23",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03584": {
+   "label": "Lei nº 3.584, de 3 de dezembro de 2020",
+   "title": "Denomina rua Vinte e Oito em Ponte dos Carvalhos, que passará a chamar-se rua Gerson Botelho da Silva.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/25",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03583": {
+   "label": "Lei nº 3.583, de 3 de dezembro de 2020",
+   "title": "Denomina rua 01, em Ponte dos Carvalhos, que passará a se chamar de rua José Afonso da Cunha.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/26",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03581": {
+   "label": "Lei nº 3.581, de 3 de dezembro de 2020",
+   "title": "Regulamenta a declaração de utilidade pública de entidades que servem desinteressadamente à coletividade no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/28",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03580": {
+   "label": "Lei nº 3.580, de 3 de dezembro de 2020",
+   "title": "Dispõe sobre a inclusão do dia da capoeira no calendário oficial do Município.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/29",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03579": {
+   "label": "Lei nº 3.579, de 3 de dezembro de 2020",
+   "title": "Declara de utilidade pública a Sociedade Teatral e Cultural Nação do Divino, no Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/30",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03578": {
+   "label": "Lei nº 3.578, de 3 de dezembro de 2020",
+   "title": "Reconhece e incentiva o uso da bicicleta como meio efetivo de mobilidade urbana sustentável.",
+   "kind": "law",
+   "enacted": "2020-12-03",
+   "published": "2020-12-09",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/8",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03576": {
+   "label": "Lei nº 3.576, de 11 de novembro de 2020",
+   "title": "Dá o nome a Primeira Travessa do lado direito da rua Marquês do Recife, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua da Igreja Católica, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-16",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/10",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03575": {
+   "label": "Lei nº 3.575, de 11 de novembro de 2020",
+   "title": "Dá o nome a Quarta Travessa da rua do Campo, em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua Verenildo José dos Santos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-16",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/11",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03574": {
+   "label": "Lei nº 3.574, de 11 de novembro de 2020",
+   "title": "Dá o nome a Terceira Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua da Assembleia de Deus, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-16",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/13",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03573": {
+   "label": "Lei nº 3.573, de 11 de novembro de 2020",
+   "title": "Dá o nome a Segunda Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua Manoel José da Silva Filho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-16",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/14",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03572": {
+   "label": "Lei nº 3.572, de 11 de novembro de 2020",
+   "title": "Dá o nome a Primeira Travessa do Lado Esquerdo da rua Maria Gomes Sales em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua Professora Alto Maria Paulina, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-16",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/15",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03571": {
+   "label": "Lei nº 3.571, de 11 de novembro de 2020",
+   "title": "Denomina de rua Amaro José Rufino a Primeira Travessa Luiz Cabral de Oliveira, Cidade Garapu, neste Município.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-12",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/16",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03570": {
+   "label": "Lei nº 3.570, de 11 de novembro de 2020",
+   "title": "Denomina rua 30, em Ponte dos Carvalhos, que passará a se chamar rua Professor Antônio Câncio",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-12",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/31",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03569": {
+   "label": "Lei nº 3.569, de 11 de novembro de 2020",
+   "title": "Dá o nome à Praça localizada na Cidade Jardim, no bairro de Ponte dos Carvalhos, passando a se denominar Nação do Divino, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-11",
+   "published": "2020-11-12",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/32",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03568": {
+   "label": "Lei nº 3.568, de 10 de novembro de 2020",
+   "title": "Proíbe o manuseio, a utilização, a queima e a soltura de fogos de artifício que causem poluição sonora, como estouro e estampidos, assim como de quaisquer artefatos pirotécnicos de efeito sonoro ruidoso no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-10",
+   "published": "2020-11-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/33",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03567": {
+   "label": "Lei nº 3.567, de 10 de novembro de 2020",
+   "title": "Dispõe sobre criação e denominação da creche municipal Vereador Linaldo Jorge da Silva (Vereador Paulo da Barraca), localizada na rua Pinho, bairro de Pontezinha, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2020-11-10",
+   "published": "2020-11-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2690",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03566": {
+   "label": "Lei nº 3.566, de 10 de novembro de 2020",
+   "title": "Denomina de Dr. Zimone Farias Gomes, o Posto Médico da Torrinha.",
+   "kind": "law",
+   "enacted": "2020-11-10",
+   "published": "2020-11-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/35",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03565": {
+   "label": "Lei nº 3.565, de 10 de novembro de 2020",
+   "title": "Dispõe sobre denominação da Escola-Creche Professora Josiane Márcia da Silva, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-11-10",
+   "published": "2020-11-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/36",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03564": {
+   "label": "Lei nº 3.564, de 10 de novembro de 2020",
+   "title": "Dispõe sobre criação e denominação da creche municipal Vereador Linaldo Jorge da Silva (Vereador Paulo da Barraca), localizada na rua Pinho, bairro de Pontezinha, Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2020-11-10",
+   "published": "2020-11-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/37",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03560": {
+   "label": "Lei nº 3.560, de 10 de novembro de 2020",
+   "title": "Dispõe sobre denominação da rua João Batista Amarinho da Silva.",
+   "kind": "law",
+   "enacted": "2020-11-10",
+   "published": "2020-11-11",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/41",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2021-03613",
+   "short": "Lei 3613/2021",
+   "title": "Lei nº 3.613, de 13 de maio de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/566",
+   "first_law": "lei-2021-03613",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/566/decreto_lei_3613_13maio2021.pdf",
+     "sha256": "a29f0d9d6ed228d7bc4055f208d0e44f43e4cfdb2eb2f5e374b18c2cc29a37d8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.613, DE 13 DE MAIO DE 2021 Ementa: Dá o nome Pedro Rossi à via XVI da Quadra F, situada no Distrito Industrial, no Município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º. Dá o nome Pedro Rossi à via XVI da Quadra F, situada no Distrito Industrial, no Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.613, de 13 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03612",
+   "short": "Lei 3612/2021",
+   "title": "Lei nº 3.612, de 13 de maio de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/567",
+   "first_law": "lei-2021-03612",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-05-14",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/567/decreto_lei_3612_13maio2021.pdf",
+     "sha256": "353d50ef9456c2014a92c78b78d34daba17889c1fe98ce28a9968334f3b30528",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.612, DE 13 DE MAIO DE 2021 Ementa:\nEstabelece a prioridade dos profissionais da Educação nas ações preventivas disponibilizadas pelo Poder Público nos casos de reconhecimento de situação de emergência ou decretação de estado de calamidade pública em Saúde no Município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° Esta Lei estabelece a prioridade dos profissionais da Educação nas ações preventivas disponibilizadas pelo Poder Público nos casos de reconhecimento de situação de emergência ou decretação de calamidade pública em Saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Para os fins desta Lei, serão consideradas ações preventivas:\nI - aplicação de vacinas;\nII - realização de exames;\nIII - distribuição de equipamentos de segurança individual; e\nIV - testes diagnósticos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A prioridade nas ações preventivas será estendida aos profissionais das demais áreas que trabalhem em unidades educacionais destinadas ao atendimento da situação de emergência ou de calamidade pública em Saúde.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Nos casos em que a manutenção da ordem pública for necessária, a prioridade nas ações preventivas ficará estendida aos profissionais de Segurança Pública.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º A realização de testes diagnósticos nos profissionais priorizados por esta Lei deverá ocorrer, no mínimo, a cada 15 (quinze) dias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 13 de maio de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.612, de 13 de maio de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03611",
+   "short": "Lei 3611/2021",
+   "title": "Lei nº 3.611, de 26 de abril de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/510",
+   "first_law": "lei-2021-03611",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-27",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/510/lei_ord_3611_26abr2021.pdf",
+     "sha256": "fc51ce4281aba7f20a58e16ed7658fc8a4a2524447512e278d5a32a6be5dac2a",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.611, DE 26 DE ABRIL DE 2021 Ementa: Institui o Centro de Ensino e Pesquisa de Segurança Pública Municipal e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "Art. 1° - Fica instituído o Centro de Ensino e Pesquisa de Segurança Pública Municipal, com base no artigo 12, da Lei Federal nº 13.022/2014, integrado a estrutura da Secretaria Municipal de Defesa Social, como instrumento da capacitação e aperfeiçoamento profissional especializado do município do Cabo de Santo Agostinho.\n§1º - Ao Centro de Ensino e Pesquisa de Segurança Pública Municipal, compete o gerenciamento do processo de seleção e de aprendizagem, mediante critérios e metodologias para o desenvolvimento das ações de ensino profissional, com o objetivo de preparar o ingresso, prover formação, capacitação, aperfeiçoamento, reabilitação e especialização técnica, tática, operacional, doutrinária e profissional, aos servidores da área de segurança pública, defesa social, defesa civil, disciplinamento urbano e trânsito com o fim de torna-los aptos a desenvolver suas atividades, tendo em vista as inovações conceituais, doutrinárias, técnicas, metodológicas e tecnológicas.\n§2º - O Centro de Ensino e Pesquisa de Segurança Pública Municipal, conforme interesse público, poderá atender as outras áreas do poder público municipal, conforme necessidades apontadas por outras secretarias e desde que autorizadas pela Secretaria Municipal de Defesa Social - SMDS.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - São atribuições de Centro de Ensino e Pesquisa de Segurança Pública Municipal do Cabo de Santo Agostinho sem prejuízo de outras definidas em regulamento:\nI - Definir, implementar e coordenar as políticas e as ações de capacitação de pessoal, técnico especializado e profissional do sistema de segurança pública do município do Cabo de Santo Agostinho com base nas diretrizes nacionais de segurança pública;\nII - Executar as ações de capacitação nos níveis de formação, ensino, aprendizagem, pesquisa, treinamento, qualificação, especialização e aperfeiçoamento de pessoal técnico especializado e profissional do sistema de segurança pública, defesa social, trânsito e outras áreas, conforme interesse público do Município do Cabo de Santo Agostinho provendo pessoas e materiais para o seu funcionamento;\nIII - Realizar, executar, coordenar, planejar cursos de formação, capacitação, estágios e treinamentos dos órgãos e instituições do sistema de segurança pública, defesa social, trânsito e outras áreas, conforme interesse público do Município do Cabo do Santo Agostinho, em especial de Guarda Civil do município do Cabo de Santo Agostinho;\nIV - Atestar e certificar a formação, capacitação, capacidade técnica, dos alunos participantes de cursos de formação, capacitação, estágios e treinamentos dos órgãos e instituições de sistema de segurança pública, defesa social, trânsito e outras áreas, conforme interesse público do Município do Cabo do Santo Agostinho;\nV - Realizar avaliação psicológica do efetivo profissional ou de alunos de cursos de formação, capacitação, estágios e treinamentos dos órgãos e instituições de segurança pública municipal, inclusive para fins de obtenção de porte de arma, em consonância com a legislação vigente, por intermédio de profissional especializado, seja do quadro próprio da administração pública municipal ou contratado especificamente para tal e, ainda, por intermédio de empresa ou instituição sem fins lucrativos eventualmente contratada a qual se responsabilizará pela execução;\nVI - Realizar o processo de levantamento de necessidades de capacitação dos órgãos e instituições subordinados ao sistema de segurança pública municipal do município do Cabo de Santo Agostinho, bem como atender a de outras áreas de acordo com as necessidades do município;\nVII - Avaliar a eficiência e a eficácia das ações de ensino, pesquisa, capacitação, formação, treinamento, desenvolvimento e qualificação realizadas pelos discentes;\nVIII - Proceder à análise de correlação entre a formação, a capacitação, o treinamento, o cargo e o ambiente organizacional para fins de concessão de progressão por capacitação e incentivo à qualificação;\nIX - Proceder à análise, verificação e avaliação de servidores do Sistema de Segurança Pública e Trânsito, ou de outras áreas, outros órgãos e instituições, que eventualmente encontrem-se em treinamento, em especial sua capacidade administrativa e operacional, além de avaliar o nível de capacitação na avaliação situacional, na utilização de técnicas, táticas, no emprego de doutrinas, armamento ou equipamento específico, para fins de habilitação;\nX - Analisar requerimentos de afastamento e de licença para capacitação de servidores, verificando a consonância com o plano de desenvolvimento dos servidores;\nXI - Propor contratos, parcerias e convênios com entidades públicas ou privadas para fins de capacitação dos servidores;\nXII - Aceitar, matricular, cancelar matrícula, suspender e excluir alunos e autorizar ou não participação nos diversos níveis de formação, cursos, estágios, treinamentos e capacitações;\nXIII - Fomentar e promover a pesquisa visando a evolução do conhecimento dos servidores, órgãos e instituições do sistema de segurança pública e congêneres no âmbito do município do Cabo de Santo Agostinho;\nXIV - Elaborar e atualizar normas técnicas e de funcionamento relativas à sua área de atuação;\nXV - Realizar, supervisionar coordenar, controlar e fiscalizar, diretamente ou por entidade, sem fins lucrativos, contratada com essa específica finalidade, os concursos para os cargos de natureza efetiva de Guarda civil do município do Cabo de Santo Agostinho, bem como outros cargos do sistema de segurança pública e trânsito;\nXVI - Promover a formação e o ensino continuado também por intermédio da modalidade educacional do ensino a distância (EAD), adotando, no que couber, as regras aplicáveis à educação presencial;\nXVII - Realizar o processo seletivo, inclusive simplificado, para preenchimento de função de Professor ou Instrutor, mediante portaria da Secretaria Municipal de Defesa Social;\nXVIII - Estabelecer sistema padronizado de avaliação das disciplinas ministradas;\nXIX - Realizar avaliação do corpo docente e corpo discente;\nXX - Planejar e organizar as informações de contato interno e externo e sistematizar os dados obtidos para aprimoramento do processo de inteligência da seleção, formação e complementaridade dos alunos e candidatos;\nXXI - Gerenciar os atos atinentes à investigação ético-social, para a realização de cursos bem como nos concursos públicos de ingresso às carreiras de Guarda Civil e do sistema de segurança pública e trânsito;\nXXII - Obter, produzir e analisar dados para produção de conhecimentos destinados à tomada de decisões de nível estratégico, no âmbito de suas atribuições;\nXXIII - Captar, organizar e manter as informações necessárias à existência de bancos de dados seguros e eficazes para a consecução dos fins almejados;\nXXIV - Produzir dados estatísticos para identificação das necessidades de aperfeiçoamento e controle das atividades de seleção, formação e complementaridade dos guardas civis e dos servidores, sistema de segurança pública e trânsito;\nXXV - Identificar, apontar as consequentes providências a serem adotadas mediante cada caso concreto avaliado, elaborando relatórios para subsidiar os procedimentos;\nXXVI - Auxiliar na educação e conscientização dos guardas civis e dos servidores do sistema de segurança pública e trânsito;\nXXVII - Analisar temas e questões relativas aos Direitos Humanos que tenham incidência na atuação da Guarda Civil e no sistema de segurança pública e trânsito;\nXXVIII - Elaborar estudos e pareceres;\nXXIX - Elaborar trabalhos científicos e apresentar minutas de atos que visem incrementar a política de Direitos Humanos no âmbito da atuação da Guarda Civil e do sistema de segurança pública e trânsito do município do Cabo de Santo Agostinho;\nXXX - Providenciar e controlar a abertura e permanente atualização de prontuários e assentamentos sobre a vida escolar dos alunos;\nXXXI - Providenciar e controlar a elaboração de boletins de frequência dos alunos;\nXXXII - Providenciar e controlar a elaboração das atas das notas dos alunos e de sua média final de classificação;\nXXXIII - Proceder à orientação técnica e pedagógica dos professores e instrutores;\nXXXIV - Expedir atestados de frequência, certidões, declarações e Certificados de Conclusão de Cursos;\nXXXV - Realizar exames psicotécnicos, com vista à obtenção de porte ou registro de arma para Guardas Civis e servidores do sistema de segurança pública e ainda para integrantes de outras instituições, mediante convênio ou termo de cooperação pertinentes, por intermédio de servidor próprio ou mediante contratação de empresa ou serviços profissionais, devidamente habilitado;\nXXXVI - Armazenar produtos controlados permanentes e de consumo para utilização nos cursos, estágios e treinamentos;\nXXXVII - Utilizar, quando disponível ou mediante contratação, instalações adequadas para a prática de tiro, virtual e/ou real;\nXXXVIII - Elaborar manuais de aluno, definir regras e normas de convivência e fiscalizar o cumprimento das determinações reativas ao comportamento, postura e relacionamento dos alunos, professores e instrutores;\nXXXIX - Exercer o controle disciplinar, atitudinal, comportamental; e de frequência de candidatos/alunos, professores, instrutores e colaboradores, tomando as providências necessárias e adequadas;\nXL - Auxiliar a Procuradoria Geral, acompanhando e providenciando as informações necessárias no âmbito de atuação, em eventuais processos judiciais;\nXLI - Auxiliar a Procuradoria Geral, providenciando as informações necessárias no seu âmbito de atuação, para atendimento a questionamentos oriundos das Autoridades Públicas, Conselhos Profissionais e Ministério Público;\nXLII - Informar diretamente, quanto tal ato não requisitar necessariamente representação municipal, a questionamentos oriundos de Autoridades Públicas, Conselhos Profissionais e Ministério Público;\nXLIII - Solicitar, requerer, participar de processo para o credenciamento e registro junto ao Conselho Estadual de Educação ou de órgãos e entidades do Governo Federal;\nXLIV - Solicitar, requerer, apresentar projetos e participar de processo, junto a órgão e entidades dos Governos Estadual e Federal, bem como junto a qualquer órgão ou instituição pública ou privada para recebimento de recursos destinados a consecução de suas competências e atribuições; e\nXLV - Excluir, desligar, suspender e aplicar punições a alunos, professores ou instrutores que não cumprirem as regras e normas de convivência ou que venham a cometer ato incompatível com o decoro e conduta exigíveis a tais posições.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O Centro de Ensino e Pesquisa de Segurança Pública Municipal, será chefiado por um Diretor, equivalente ao nível de Secretário Executivo, símbolo CC1-A, nomeado em comissão por Ato do Prefeito Municipal, mediante proposta da Secretaria Municipal de Defesa Social - SMDS, a quem cabe dirigir, planejar, coordenar e supervisionar as atividades da área, conforme legislação em vigor;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A administração pública poderá conceder uma ajuda de custo, bolsa ou auxílio formação, ao aluno, regularmente matriculado no curso de formação de Guarda Civil ou que esteja participando de curso, estágio, formação, capacitação, no Centro de Ensino e Pesquisa de Segurança Pública Municipal ou em outra instituição, desde que no interesse do sistema de segurança pública do município.\n§1º - A ajuda de custo, bolsa ou auxílio formação para aluno do curso de formação de Guarda Civil terá natureza alimentar, e quando concedida será fixada por ato do poder executivo municipal, sobre o qual não incidirão quaisquer descontos.\n§2º - A ajuda de custo, bolsa ou auxílio formação para o servidor que esteja participando de curso, estágio, formação, capacitação fora do município, terá natureza alimentar, e quando concedida será fixada por ato do poder executivo municipal, considerando-se a natureza, duração e localização do curso, estágio, formação ou capacitação e sobre o qual não incidirão quaisquer descontos.\n§3º - O poder executivo municipal, ao conceder e fixar o valor da bolsa ou auxílio formação prevista nos parágrafos anteriores, observará modalidade de ensino, se presencial ou a distância do curso, estágio, formação ou capacitação que servidor ou candidato/aluno esteja realizando.\n§4º - Concedida a ajuda de custo, bolsa ou auxílio formação, a mesma deverá ser paga mensalmente e somente no período que durar o curso, estágio, formação ou capacitação, sendo permitido utilizar-se do mesmo momento de pagamento da folha regular dos servidores municipais ou realizar em folha em separado.\n§5º - No caso de eliminação ou desistência do aluno a ajuda de custo, bolsa ou auxílio formação, será devida proporcionalmente ao tempo de permanência no curso, estágio, formação ou capacitação.\n§6º - O período superior a 15 (quinze) dias será contado como 01 (um) mês para efeito de pagamento da ajuda de custo, bolsa ou auxílio formação.\n§7º - O período até 15 (quinze) dias será contado como 15 (quinze) dias para efeito de pagamento da ajuda de custo, bolsa ou auxílio formação.\n§8º - O Centro de Ensino e Pesquisa de Segurança Pública Municipal, fornecerá ao órgão competente a relação e dados necessários dos alunos para implementação da ajuda de custo, bolsa ou auxílio formação de que trata este artigo, informando a data de início e término para efeitos de pagamento, bem como a incidência de fato que enseje o cancelamento na forma do §4º deste artigo.\n§9º - O poder executivo fica autorizado a regular, no que couber, a forma e concessão da ajuda de custo, bolsa ou auxílio formação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O aluno obriga-se a cumprir as determinações do diretor, dos coordenadores, supervisores e instrutores do Centro de Ensino e Pesquisa de Segurança Pública Municipal, devendo ainda seguir as normativas e regras de convivência, segurança e do manual do aluno, sob pena de cometimento de grave falta disciplinar, inclusive com imediato desligamento.\n§1º - O aluno que não atingir os índices e metas estabelecidas será reprovado no curso, estágio ou capacitação que estiver participando.\n§2º - É facultado ao Centro de Ensino e Pesquisa de Segurança Pública Municipal estabelecer regras e normas objetivando a recuperação do aluno, onde, não sendo atingidos os índices ou metas estabelecidas, será o aluno reprovado no curso, estágio ou capacitação que estiver participando.\n§3º - O aluno que faltar com o respeito para com qualquer professor, instrutor, qualquer servidor ou para com outro aluno, será desligado do curso, estágio ou capacitação que estiver participando.\n§4º - É proibido ao aluno ausentar-se das salas de aula ou local de instrução sem a expressa autorização do professor, instrutor ou das esferas de direção do Centro de Ensino e Pesquisa de Segurança Pública Municipal, sob pena de cometimento de grave falta disciplinar, inclusive com desligamento do curso, estágio ou capacitação que estiver participando.\n§5º - É proibido ao aluno o porte e utilização, em sala de aula, nos locais de instrução ou nas dependências do Centro de Ensino e Pesquisa de Segurança Pública Municipal de aparelhos de comunicação ou eletrônicos, em especial de aparelhos celulares e rádios, sem a expressa autorização do professor, instrutor ou das esferas de direção do Centro de Ensino e Pesquisa de Segurança Pública Municipal, sob pena de cometimento de grave falta disciplinar, inclusive com desligamento do curso, estágio ou capacitação que estiver participando.\n§6º - Excetua-se da proibição constante do parágrafo anterior a utilização em momento de intervalos e folgas concedidas e somente no alojamento ou área externa do Centro de Ensino e Pesquisa de Segurança Pública Municipal.\n§7º - É proibido ao aluno o porte de equipamentos e utilização de uniformes que não os definidos e autorizados nas dependências do Centro de Ensino e Pesquisa de Segurança Pública Municipal sob pena de cometimento de grave falta disciplinar, inclusive com desligamento do curso, estágio ou capacitação que estiver participando.\n§8º - A Secretaria Municipal de Defesa Social fica autorizada a expedir, no que couber, os regulamentos e normas disciplinares, regulamentos de cursos, instruções ou estágios e manuais de aluno, conforme for o caso e a necessidade, inclusive aqueles que forem necessários para definição da apuração do desvio comportamental, apuração de faltas, aplicação de punições para alunos, instrutores e/ou professores.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Centro de Ensino e Pesquisa de Segurança Pública Municipal poderá se valer de professores, instrutores e colaboradores, oriundos de instituições de segurança pública das esferas federal, estadual ou municipal ou ainda pessoas físicas com notória capacitação, os quais serão empregados nas atividades de ensino, na condição colaborador técnico científico.\n§1º - O Poder Público Municipal, por intermédio da Secretaria Municipal de Defesa Social poderá realizar contratações de empresas e pessoas físicas para atendimento das necessidades do Centro de Ensino e Pesquisa de Segurança Pública Municipal, inclusive instituições sem fins lucrativos para realização e gestão de cursos, estágios, capacitações e instruções.\n§2º - As contratações previstas no parágrafo anterior deverão ser realizadas preferencialmente com instituições públicas congêneres ou, quando privadas, preferencialmente com instituições sem fins lucrativos, visando a consecução dos objetivos do Centro de Ensino e Pesquisa de Segurança Pública Municipal e atendimento do interesse público, e serão realizadas, sendo observadas a necessidade de celeridade, disponibilidade e da melhor gestão dos recursos, atendidos os requisitos legais e princípios da administração pública.\n§3º - O professor, instrutor ou colaborador, quando selecionado diretamente pelo Centro de Ensino, exercerá suas atividades na condição de colaborador eventual, de natureza transitória e eventual, não gerando qualquer outro vínculo ou obrigação com a administração pública.\n§4º - O professor, instrutor ou colaborador, ainda que prestador de serviço de empresa ou instituição sem fim lucrativo contratada, mesmo que voluntário, obriga-se a cumprir as determinações do diretor do Centro de Ensino e Pesquisa de Segurança Pública Municipal, devendo ainda seguir as normativas e regras de convivência, segurança e atendimento das normas pedagógicas e metas estabelecidas para cada disciplina, sob pena de imediato desligamento.\n§5º - O servidor público municipal do Cabo de Santo Agostinho, efetivo ou comissionado, poderá atuar na condição de professor ou instrutor, mediante autorização de sua chefia imediata, desde que haja compatibilidade ou compensação de horários.\n§6º - O Centro de Ensino e Pesquisa de Segurança Pública Municipal, poderá dispensar, por ato discricionário do Diretor, e a qualquer tempo, o professor, instrutor ou colaborador eventual, sem que para tanto seja necessário qualquer justificativa ou argumento.\n§7º - O professor ou instrutor que for dispensado ou desligado somente fará jus ao recebimento das aulas efetivamente ministradas.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Os professores, instrutores, coordenadores, superiores e colaboradores serão remunerados com o pagamento de horas aula, no limite da carga horária da disciplina ou cadeira que estiver ministrando, no conjunto de horas totais ministradas mensalmente.\n§1º - O valor da hora aula, para professor/instrutor titular, professor/instrutor adjunto, coordenadores, supervisores e auxiliares será fixada e reajustada, por ato do poder executivo municipal, mediante proposta da Secretaria Municipal de Defesa Social.\n§2º - A hora aula terá a duração de 50 (cinquenta) minutos.\n§3º - Para efeitos de totalização e facilitação do pagamento, poderá ser utilizado o critério de pagamento das horas totais por cadeira ou disciplina ministrada, devendo o Centro de Ensino e Pesquisa de Segurança Pública Municipal informar à Secretaria de Administração o critério adotado e dados para lançamento.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - O Centro de Ensino e Pesquisa de Segurança Pública Municipal, fornecerá ao órgão competente a relação e dados necessários dos instrutores/professores, titulares ou secundários, coordenadores, supervisores e auxiliares de instrução, bem como a carga horária total das aulas ministradas, indicando o valor a ser recebido para efeitos de pagamento, cabendo ao órgão competes as providências relativas ao cadastramento em folha e efetivo pagamento.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - O Poder Executivo fica autorizado a conceder Suprimento Especial de Fundos, para bens permanentes, serviços e consumo, a fim de atender necessidades imediatas do Centro de Ensino e Pesquisa de Segurança Pública Municipal.\n§1º - O Poder Executivo fica autorizado a fixar e reajustar o valor do Suprimento Especial de Fundos, por proposta da Secretaria Municipal de Defesa Social.\n§2º - O Poder Executivo fará previsão orçamentária própria para atender ao estabelecido neste artigo.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - As despesas decorrentes da execução da presente Lei correrão por conta de verbas próprias ou suplementadas se necessárias.\nParágrafo Único - O Centro de Ensino e Pesquisa de Segurança Pública Municipal poderá utilizar verbas oriundas do Fundo Municipal de Segurança Pública.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O Centro de Ensino e Pesquisa de Segurança Pública Municipal utilizará, preferencialmente, o espaço físico da Faculdade de Ciências Humanas e Sociais Aplicadas do Cabo de Santo Agostinho (FACHUCA), podendo utilizar outros espaços mediante a necessidade acadêmica.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - O Poder Executivo Municipal poderá expedir os atos próprios que se fizerem necessários à execução desta Lei.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 - A criação dos cargos, constantes no Anexo I desta lei, só poderão ser efetivados após 31 de dezembro de 2021, em consonância com a determinação do Art. 8º, II, da Lei Complementar 173 de 27 de maio de 2020.\nParágrafo Único - O Secretário Municipal de Defesa Social, delegará as atividades competentes dos cargos para servidores já efetivados no quadro de servidores municipal, ou cargos já existentes que estejam vacantes, a fim de iniciar os trabalhos do Centro de Ensino e Pesquisa de Segurança Pública Municipal.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14 - Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 26 de abril de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.611, de 26 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03610",
+   "short": "Lei 3610/2021",
+   "title": "Lei nº 3.610, de 20 de abril de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/509",
+   "first_law": "lei-2021-03610",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-27",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/509/lei_ord_3610_20abr2021.pdf",
+     "sha256": "357325b56974df90b9a3daa503c790bc9d1512fb18029aaf33244ad5514faeff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.610, DE 20 DE ABRIL DE 2021.\nEmenta: Altera o caput do Art. 5º da Lei nº 3.502, de 09 de março de 2020, ampliando a meta de atendimento de famílias/usuários para 2.000 (dois mil) famílias/mês do Programa Bolsa Cidadã - PBC, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° O art. 5º da Lei nº 3.502, de 09 de março de 2020, passará a vigorar com a seguinte redação:\n\"Art. 5° O Programa atenderá até 2.000 (dois mil) famílias/mês, podendo o Poder Executivo reduzir o número de beneficiários, conforme disponibilidade orçamentária.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de abril de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.610, de 20 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03609",
+   "short": "Lei 3609/2021",
+   "title": "Lei nº 3.609, de 20 de abril de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/508",
+   "first_law": "lei-2021-03609",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-27",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/508/lei_ord_3609_20abr2021.pdf",
+     "sha256": "97166fb3bcaccfbe854519dcefef911eee2a65cdaed9006160fe9abfd7a8ddd8",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.609, DE 20 DE ABRIL DE 2021 Ementa: Institui o Fundo Municipal de Segurança Pública e Defesa Social do Cabo de Santo Agostinho e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1°",
+       "kind": "article",
+       "text": "## Capítulo I DOS OBJETIVOS\nArt. 1°. Fica instituído, no âmbito do Município do Cabo de Santo Agostinho, o Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP, vinculado à Secretaria Municipal de Defesa Social - SMDS e destinado a garantir recursos para apoiar projetos, atividades e ações nas áreas de segurança pública, defesa social, prevenção à violência e para o desenvolvimento institucional do sistema de segurança pública do município do Cabo de Santo Agostinho - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. O Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP tem por finalidade:\nI - Avançar no desenvolvimento e implantação de instrumentos de participação e controle social, fortalecendo o diálogo e a articulação do poder público com a sociedade;\nII - Buscar a elevação das taxas de eficiência, eficácia e efetividade dos órgãos e instituições de segurança pública e defesa social do município, pelo desenvolvimento e implantação de modelos administrativos, orgânicos e funcionais que possibilitem maior agilidade, flexibilidade e capacidade de resposta às expectativas da sociedade e de ajustamento às mudanças ambientais;\nIII - Reformular e modernizar os modelos estruturais dos órgãos e instituições de segurança pública e defesa social do município, mediante definição de estratégias integradoras dos mecanismos de governança, promovendo a sinergia na consecução das metas de governo;\nIV - Fortalecer os mecanismos de comunicação com a sociedade civil, estreitando as relações interinstitucionais com outros órgãos e instituições de segurança pública e defesa social, municipais, estaduais e federais;\nV - Promover o processo de descentralização, o fortalecimento e a integração das políticas, estratégias, planos, programas institucionais, dos órgãos e instituições de segurança pública e defesa social do município, com o fim de corrigir as anomalias entre planejamento, execução e gestão;\nVI - Integrar o planejamento, o orçamento e a gestão da política municipal de segurança pública, inserindo métodos e técnicas que possibilitem o acompanhamento, monitoramento e a avaliação dos indicadores qualitativos de gestão dos respectivos órgãos;\nVII - Desenvolver o capital humano, qualificando os servidores nos campos técnico, gerencial e acadêmico;\nVIII - Modernizar a infraestrutura física, logística e de tecnologia da informação órgãos e instituições de segurança pública e defesa social do município;\nIX - Reestruturar e aparelhar os órgãos e instituições de segurança pública e defesa social do município, através da aquisição de mobiliário, maquinário, veículos, armamentos, munições, e demais equipamentos de apoio, indispensáveis ao desempenho mais eficiente de suas atribuições;\nX - Fortalecer a políticas municipais de proteção à pessoa;\nXI - Adquirir, estruturar e implantar sistemas de informações, de inteligência e investigação, bem como estatísticas de segurança municipal;\nXII - Apoiar programas de segurança comunitária, programas de prevenção ao delito, à violência e ao combate e uso indevido de drogas ilícitas;\nXIII - Contribuir para a criação e manutenção da política de proteção aos profissionais da segurança pública e suas famílias, em decorrência dos riscos da atividade profissional;\nXIV - Apoiar a criação e implementação de novas políticas de segurança pública e defesa social; e\nXV - Custear o pagamento de indenizações nas hipóteses de condenação do munícipio em ações judiciais, conforme legislação aplicável.\nParágrafo Único. Os recursos do Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP serão destinados, ainda, ao financiamento das políticas, planos, programas, projetos, investimentos de capital, encargos, despesas correntes, de custeio e de pagamento de diárias, relativas à manutenção e ao funcionamento das atividades meio e fins dos órgãos e instituições de segurança pública e defesa social do município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## Capítulo II DA GESTÃO\nArt. 3º. O Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP terá o Secretário Municipal de Defesa Social como Ordenador de Despesas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP será gerido por um órgão colegiado denominado de Conselho Gestor.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Fundo Municipal de Segurança Pública e Defesa Social gerido por um Conselho Gestor, órgão colegiado, que terá a seguinte composição:\nI - O Secretário Municipal de Defesa Social, na condição de Presidente do Conselho;\nII - O Comandante da Guarda Civil Municipal;\nIII - O Controlador Geral do Município;\nIV - O Secretário Municipal de Assuntos Jurídicos;\nV - O Secretário Municipal de Gestão Pública; e\nVI - O Secretário Municipal de Governo;\n§ 1º. Os membros do Conselho Gestor não receberão qualquer remuneração pela participação no colegiado.\n§ 2º. As decisões do Conselho Gestor serão homologadas pelo Presidente, Secretário Municipal de Defesa Social.\n§ 3º Ao Conselho Gestor compete zelar pela aplicação dos recursos do Fundo Municipal de Segurança Pública e Defesa Social.\n§ 4º O Conselho Gestor analisará, fiscalizará e aprovará a prestação de contas e o relatório de gestão apresentados pelo administrador do Fundo Municipal de Segurança Pública e Defesa Social.\n§ 5º. Toda e qualquer despesa e seu pagamento somente será realizada mediante autorização do Conselho Gestor e Homologação pelo Secretário Municipal de Defesa Social.\n§ 6º Na hipótese de ausência ou impedimentos dos membros titulares, estes indicarão seus respectivos suplentes.\n§ 7º O Conselho Gestor se reunirá regularmente na 1ª terça feira de cada mês, e extraordinariamente a qualquer tempo, mediante convocação de seu Presidente, que fará a convocação dos demais membros, com antecedência mínima de 02 (dois) dias.\n§ 8º O Conselho Gestor se reunirá com a presença de, no mínimo, 04 (quatro) de seus membros e decidirá por maioria.\n§ 9º Em caso de empate nas votações, o Presidente exercerá o voto de qualidade.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Compete ao Conselho Gestor:\nI - Aprovar a abertura e gerenciamento de contas;\nII - Analisar e aprovar a documentação e os atos administrativos do fundo;\nIII - Autorizar os pagamentos;\nIV - Aprovar a emissão de empenhos;\nV - Aprovar a prestação de contas e o relatório de gestão a ser apresentado ao Conselho Gestor;\nVI - Eleger o administrador do Fundo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP possuirá um administrador, que será responsável por:\nI - A gestão administrativa financeira do fundo;\nII - Elaborar relatórios administrativos, financeiros periódicos e prestações de contas;\nIII - Acompanhar os processos de abertura e gerenciamento de contas;\nIV - Preparar e redigir os documentos e atos administrativos;\nV - Realizar os pagamentos autorizados pelo conselho gestor;\nVI - Realizar a emissão de empenhos;\nVII - Publicar os atos administrativos do fundo.\nParágrafo Primeiro. O administrador responderá civil e penalmente por suas ações que venham a causar prejuízo ao Fundo Municipal de Segurança Pública e Defesa Social.\nParágrafo Segundo. Os investimentos financeiros a serem realizados pelo Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP deverão ser efetivados em fundos de investimentos com carteira preferencialmente em Títulos Públicos que possuam como gestores e/ou administradores e ainda obrigatoriamente como agente custodiante Bancos Públicos\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8°. Os recursos do Fundo Municipal de Segurança Pública e Defesa Social serão utilizados mediante plano de aplicação proposto pela Secretaria Municipal da Defesa Social e submetido à apreciação do Conselho Gestor.\nParágrafo Único. Os Recursos do Fundo Municipal de Segurança Pública e Defesa Social serão empregados no âmbito do Município do Cabo de Santo Agostinho, podendo, excepcionalmente, serem utilizados para a consecução de contratos, acordos, convênios e demais ajustes no âmbito de atuação do Consórcio Intermunicipal da Região Metropolitana que venha a ser criado.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º O Administrador do Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP apresentará, em até sessenta dias após o encerramento do exercício financeiro, ao Secretário Municipal da Defesa Social a prestação anual de contas e o relatório de gestão, que será encaminhado para aprovação pelo Conselho Gestor e conhecimento do Chefe do Executivo Municipal.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "## Capítulo III DAS RECEITAS\nArt. 10 Constituem receitas do Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP, instituído nesta Lei:\nI - Transferências à conta do orçamento municipal, consignada na Lei Orçamentária Anual e as verbas adicionais que a lei estabelecer no decurso de cada exercício;\nII - Receitas oriundas de convênios com instituições públicas, privadas e multilaterais;\nIII - Saldos financeiros de Fundos extintos;\nIV - Recursos de empréstimo para o desenvolvimento institucional dos órgãos e instituições de segurança pública e defesa social do município, desde que devidamente autorizados pela Câmara Municipal do Cabo de Santo Agostinho;\nV - Doações, auxílios, contribuições, subvenções, participações e outras contribuições de entidades públicas ou privadas, nacionais ou estrangeiras;\nVI - Transferências em contratos, acordos, convênios e demais ajustes firmados com entidades e organismos internacionais, federais, estaduais e municipais, públicas e privadas;\nVII - Doações em espécies, procedentes de pessoas físicas e de entidades públicas e privadas, nacionais e internacionais, bem como legados e outros recursos a este título destinados ao Fundo;\nVIII - Recursos revertidos ao município em face da decretação do perdimento de bens pelo cometimento de crimes;\nIX - Recursos financeiros repassados pelo Estado de Pernambuco;\nX - Recursos financeiros repassados pela União, no âmbito do Sistema Único de Segurança Pública SUSP, inclusive os provenientes do Fundo Nacional de Segurança Pública;\nXI - Recursos financeiros repassados de outros fundos cujo objeto seja compatível com o objeto do fundo instituído nesta Lei;\nXII - Recursos decorrentes da alienação de bens móveis e materiais, que constituem o acervo patrimonial da Secretaria Municipal de Defesa Social - SMDS e das suas instituições e órgãos vinculados;\nXIII - Recursos repassados na modalidade fundo a fundo oriundos da União;\nXIV - Outros recursos que forem destinados aos órgãos e instituições de segurança pública e defesa social municipais;\nXV - Arrecadação de multas provenientes da atuação de fiscalização da Secretaria Municipal de Defesa Social e dos órgãos e instituições de segurança pública municipal;\nXVI - Receitas advindas do não cumprimento de Termos de Ajustamento de Conduta - TAC, relativos à atuação de fiscalização da SMDS;\nXVII - As receitas provenientes das aplicações financeiras de seus recursos orçamentários e extra orçamentários, observada a legislação aplicável.\n§ 1º Os recursos a que se refere este artigo, serão depositados em contas correntes especiais e específicas, em nome do Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP, e serão movimentadas pelo Administrador instituído no Art. 4º, desta Lei, em conformidade com as disposições legais e de eventual Regulamento estabelecido.\n§ 2º As receitas oriundas do inciso X do caput terão destinação conforme diretrizes e critérios do Estado de Pernambuco.\n§ 3º As receitas oriundas do inciso XI do caput terão destinação conforme diretrizes e critérios do Ministério da Justiça e Segurança Pública.\n§ 4º As alienações de bens referidas neste artigo serão realizadas em leilão público.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "## Capítulo IV DAS DISPOSIÇÕES FINAIS\nArt. 11. O Fundo Municipal de Segurança Pública e Defesa Social - FUMSEP tem duração indeterminada, natureza contábil financeira, caráter relativo, gestão autônoma e será administrado pela Secretaria Municipal de Defesa Social - SMDS, com auxílio de um Conselho Gestor.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. O Poder Executivo Municipal poderá expedir os atos próprios que se fizerem necessários à execução desta Lei.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13. Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 20 de abril de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.609, de 20 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03608",
+   "short": "Lei 3608/2021",
+   "title": "Lei nº 3.608, de 14 de abril de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/507",
+   "first_law": "lei-2021-03608",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/507/lei_ord_3608_14abr2021.pdf",
+     "sha256": "133f0988f6274d66b9dd145cb77041f32470e0064dd5dcafad19396d1c00d756",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.608, DE 14 DE ABRIL DE 2021.\nEmenta: Dá nome a Via Perimetral, conhecida como rua do Canal ao lado do colégio Modelo de Gaibu, em Gaibu - Cabo, passando a se denominar Rua Evandro Régis Alves Júnior, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Rua Evandro Regis Alves Júnior a Via Perimetral, conhecida como Rua do Canal, ao lado do Colégio Modelo de Gaibu, em Gaibu, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de abril de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.608, de 14 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03607",
+   "short": "Lei 3607/2021",
+   "title": "Lei nº 3.607, de 14 de abril de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/506",
+   "first_law": "lei-2021-03607",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-22",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/506/lei_ord_3607_14abr2021.pdf",
+     "sha256": "05a858f69b219bfe01fa874f874c874114ba7f7d475ba16792953752f23feffb",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.607, DE 14 DE ABRIL DE 2021.\nEmenta: Denomina de Praça Heleno Nunes de Morais, a praça localizada na rua Zumbi dos Palmares, no Trevo da 55, Vila Cohab, neste Município.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei denomina de Praça Heleno Nunes de Morais, a praça localizada na rua Zumbi dos Palmares, no trevo da 55, Vila Cohab, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 14 de abril de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.607, de 14 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03606",
+   "short": "Lei 3606/2021",
+   "title": "Lei nº 3.606, de 6 de abril de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/456",
+   "first_law": "lei-2021-03606",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-04-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/456/lei_ord_3606_06abr2021.pdf",
+     "sha256": "b4172ae246347405eacf03105a618cff038cab1978ee5399ab426abaf2f99906",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.606, DE 06 DE ABRIL DE 2021.\nEmenta: Regulamenta a Escola do Legislativo do Cabo de Santo Agostinho, no âmbito da Câmara Municipal do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Regulamenta, no âmbito da Câmara Municipal do Cabo de Santo Agostinho, a Escola do Legislativo do Cabo de Santo Agostinho, com o objetivo de oferecer suporte conceitual de natureza técnico-administrativa às atividades legislativas e afins.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º São objetivos específicos da Escola do Legislativo do Cabo de Santo Agostinho:\nI - Oferecer aos parlamentares e aos servidores da Câmara Municipal do Cabo de Santo Agostinho suporte conceitual e treinamento para a elaboração de leis e para o exercício das atividades profissionais das áreas administrativas e legislativas;\nII - Promover a realização de cursos de ambientação aos novos vereadores e assessores parlamentares no início de cada legislatura;\nIII - Oferecer aos servidores e aos profissionais terceirizados conhecimentos básicos para o exercício de funções diversas dentro do Legislativo e fora dele, quando em atividades voltadas para o público ao qual servem;\nIV - Qualificar os servidores nas atividades de suporte técnico-administrativo ampliando a sua formação em assuntos legislativos;\nV - Desenvolver ações de educação para cidadania, visando a aproximação da sociedade ao parlamento municipal, principalmente a comunidade estudantil, como forma de colaborar com a realização de atividades parlamentares e políticas;\nVI - Desenvolver programas e atividades específicas objetivando a formação e a qualificação de lideranças comunitárias e políticas;\nVII - Estimular a pesquisa técnico-acadêmica voltada ao Legislativo, em cooperação com outras instituições pública e/ou privadas;\nVIII - Planejar e organizar eventos sobre temas de repercussão na sociedade que contribuam para a educação política e o aprimoramento da prática legislativa;\nIX - Integrar e gerenciar convênios, especialmente com o Senado Federal, com a Câmara dos Deputados, com as Assembleias Legislativas, com as Câmaras Municipais, com os Executivos Municipais, Estaduais e Federal, com as associações, com as entidades de classe, com os órgãos dos Poderes da União, com os Tribunais de Contas, com o Ministério Público, com as universidades, com as faculdades, com as escolas técnicas, e com as escolas de cursos de qualificação profissional, propiciando, entre outras atividades conjuntas, a participação de servidores e agentes políticos em videoconferências, treinamentos à distância e a realização de cursos de capacitação técnica e de cursos presenciais de formação acadêmica ou pós-acadêmica;\nX - Manter atividades de cooperação e intercâmbio com o Poder Legislativo em seus diversos níveis no Brasil, e com instituições de ensino e de pesquisa, escolas e universidades, propiciando, entre outras atividades conjuntas, a participação de parlamentares, servidores e agentes políticos em treinamento à distância;\nXI - Ser agente de capacitação de Vereadores e servidores de outras câmaras municipais e instituições, no cumprimento de compromissos firmados com instituições parceiras;\nXII - Desenvolver as ações do Memorial da Câmara e incentivar a realização, a elaboração e o desenvolvimento de projetos na área da história e memória política do Município do Cabo de Santo Agostinho;\nXIII - Manter uma biblioteca legislativa com um banco de informações e referências bibliográficas (publicações, teses, monografias, dissertações, entre outros) que tratem de questões e assuntos atinentes à política e legislação brasileira;\nXIV - Informar e capacitar a comunidade em temas afins as atividades institucionais do Poder Legislativo;\nXV - Desenvolver ações motivacionais, por meio de palestras, atividades e políticas de relações humanas;\nXVI - Desenvolver atividades de treinamento, capacitação e ambientação organizacional dos servidores em estágio probatório;\nXVII - Desenvolver ações de preparo e programas de aposentadoria dos servidores; e\nXVIII - Promover a valorização humana dos servidores, proporcionando bem-estar e qualidade de vida, por meio de ações e atividades.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Escola do Legislativo do Cabo de Santo Agostinho é diretamente subordinada a Mesa Diretora da Câmara Municipal do Cabo de Santo Agostinho.\nParágrafo único. A Escola do Legislativo terá autonomia organizativa, pedagógica e didática no planejamento, na execução e na avaliação de seus programas e atividades.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Escola do Legislativo do Cabo de Santo Agostinho tem a seguinte estrutura organizacional:\nI - Presidência;\nII - Direção;\nIII - Coordenação Pedagógica e de Projetos;\nIV - Conselho Geral\n§1º As funções administrativas, conforme estrutura organizacional proposta no caput deste artigo, serão desenvolvidas em regime de colaboração, respectivamente pelos seguintes agentes:\na) Presidência - Presidente da Câmara Municipal do Cabo de Santo Agostinho;\nb) Direção - por servidor da Câmara Municipal designado pelo Presidente;\nc) Coordenação Pedagógica e de Projetos - por servidor da Câmara Municipal designado pelo Presidente;\nd) Conselho Geral - por um membro da Mesa Diretora do Legislativo, designado pelo Presidente; pelo Diretor Jurídico, pelo Diretor Administrativo, pelo Assessor Legislativo e pelo Diretora da Escola do Legislativo.\n§2º O projeto pedagógico da Escola do Legislativo do Cabo de Santo Agostinho será executado com o apoio da Associação Brasileira das Escolas do Legislativo e de Contas - ABEL.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As funções e atividades administrativas de que trata esta Lei são consideradas de relevante interesse público e não serão remuneradas.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º A Mesa Diretora, no prazo de 90 dias, instituirá o Regimento Interno da Escola do Legislativo do Cabo de Santo Agostinho.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º A Escola do Legislativo do Cabo de Santo Agostinho integrará a Associação Brasileira das Escolas do Legislativo e de Contas - ABEL, e as redes das escolas dos Legislativos do Estado de Pernambuco.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º para atender as despesas decorrentes desta Lei serão usados recursos próprios do orçamento vigente, suplementados se necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Essa Lei entra em vigor na data de sua publicação.\nCabo de Santo Agostinho, 06 de abril de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.606, de 6 de abril de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03604",
+   "short": "Lei 3604/2021",
+   "title": "Lei nº 3.604, de 19 de março de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/455",
+   "first_law": "lei-2021-03604",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-19",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/455/lei_ord_3604_19mar2021.pdf",
+     "sha256": "fe2ed8b9508818271432cd982e3fc7e8641381f603fdbc50aaaa163f436c2e30",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.604, DE 19 DE MARÇO DE 2021.\nEmenta: Altera o art. 4º da Lei 3.426, de 08 de abril de 2019, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Altera o art. 4º da Lei 3.426, de 08 de abril de 2019, que passará a ter a seguinte redação:\n\"Os vencimentos dos servidores efetivos deste Poder Legislativo serão corrigidos pelo índice de correção do Índice de Preços ao Consumidor Amplo - IPCA, ou outro índice que o substitua, sempre no mês de janeiro.\n§1º para aplicação do disposto no caput do presente artigo, deverá ser observado o limite máximo de 70% (setenta por cento) do comprometimento da receita com o pagamento de pessoal, incluindo o gasto com o subsídio de seus Vereadores, conforme determina a Lei Complementar nº 101, de 04 de maio de 2000, em seus artigos 19 e 20 c/c o §1º do art. 29-A, da Constituição Federal de 1988.\n§2º Os vencimentos dos cargos comissionados deste Poder, serão corrigidos, levando-se em consideração disponibilidade orçamentária e a Lei de Responsabilidade Fiscal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Os vencimentos dos servidores comissionados deste Poder serão fixados em conformidade com o Quadro II, do Anexo II, constante do parágrafo único do artigo 7º da Lei nº 3.426, de 08 de abril de 2019.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, 19 de março de 2021\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.604, de 19 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03603",
+   "short": "Lei 3603/2021",
+   "title": "Lei nº 3.603, de 19 de março de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/454",
+   "first_law": "lei-2021-03603",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-03-19",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/454/lei_ord_3603_19mar2021.pdf",
+     "sha256": "67bf618ec983d0203cd296a15ea343ea74e87866fb3b33dfa24de540d5e30234",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.603, DE 19 DE MARÇO DE 2021.\nEmenta:\nRatifica protocolo de intenções firmado entre Municípios brasileiros, com a finalidade de adquirir vacinas para combate à pandemia do coronavírus;\nmedicamentos, insumos e equipamentos na área da saúde.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica ratificado, nos termos da lei federal nº 11.107/2005 e seu decreto federal regulamentador nº 6.017/2007, o protocolo de intenções firmado entre municípios de todas as regiões da República Federativa do Brasil, visando precipuamente a aquisição de vacinas para combate à pandemia do coronavírus, além de outras finalidades de interesse público relativas à aquisição de medicamentos, insumos e equipamentos na área da saúde.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O protocolo de intenções, após sua ratificação, converter-se-á em contrato de consórcio público.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O consórcio que ora se ratifica terá a personalidade jurídica de direito público, com natureza autárquica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Fica autorizada a abertura de dotação orçamentária própria para fins de cumprimento do Art.8º da Lei Federal 11.107/2005, podendo ser suplementadas em caso de necessidade.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 19 de março de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.603, de 19 de março de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03602",
+   "short": "Lei 3602/2021",
+   "title": "Lei nº 3.602, de 17 de fevereiro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/453",
+   "first_law": "lei-2021-03602",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-02-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/453/lei_ord_3602_17fev2021.pdf",
+     "sha256": "bf7f3cc8b4b6774544a141a81c5c318b3f83b6271c081dc976abafc155cb0a64",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.602, DE 17 DE FEVEREIRO DE 2021.\nEmenta: Altera o art. 1º e §8º do art. 3º da Lei 3.419, de 09 de janeiro de 2019, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Altera o art. 1º da Lei nº 3.419 de 09 de janeiro de 2019 que passará a ter a seguinte redação:\n\"Art. 1º Fica instituído o auxílio-alimentação para aos servidores efetivos da Câmara Municipal do Cabo de Santo Agostinho no valor mensal de R$ 436,10 (quatrocentos e trinta e seis reais e dez centavos).\n§1º Aos guardas de patrimônio, que trabalham em escala 12x36, será concedido o valor em dobro.\n§2º O auxílio-alimentação destina-se a subsidiar as despesas com a refeição do servidor efetivo, sendo concedido em pecúnia mediante pagamento mensal, a ser incluído em folha de pagamento correspondente.\n§3º Será pago quando o servidor se encontrar em licença para tratamento de saúde, em licença por motivo de doença em pessoa da família, em licença prêmio, em licença maternidade, em licença paternidade e férias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Altera o §8º do art. 3º da Lei nº 3.419 de 09 de janeiro de 2019 que passará a ter a seguinte redação:\n\"§8º - Não constituirá base de cálculo das contribuições ao Regime Próprio de Previdência Social do Município do Cabo de Santo Agostinho - Caboprev e não se configurará como rendimento tributável.\"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Permanecem inalteradas as demais disposições contidas na Lei nº 3.419, de 09 de janeiro de 2019.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. Esta Lei entrará em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 17 de fevereiro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.602, de 17 de fevereiro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2021-03601",
+   "short": "Lei 3601/2021",
+   "title": "Lei nº 3.601, de 16 de fevereiro de 2021",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/451",
+   "first_law": "lei-2021-03601",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-02-17",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2021/451/lei_ord_3601_16fev2021.pdf",
+     "sha256": "646eeb7773d04ef1d1cf04df8d5d901d1aa2e05420dfdaf8c487afbdb43b47a0",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.601, DE 16 DE FEVEREIRO DE 2021.\nEmenta: Altera a Lei nº 3.542, de 06 de julho de 2020, que dispõe sobre a criação do Abono Covid-19 para os profissionais da área de saúde, que atuam na linha de frente do enfrentamento à pandemia da covid-19, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1° O art. 2º da Lei nº 3.542, de 06 de julho de 2020, passará a vigorar com a seguinte redação:\n\"Art. 2° O Abono Covid-19 será de 15% (quinze por cento) sobre o valor do salário, referente ao período de julho de 2020 a 30 de junho de 2021. (NR)\n§ 1º Os servidores e/ou funcionários públicos que forem afastados do serviço por motivos de saúde, devido a contaminação pelo Covid-19, ou de outras patologias contraídas em função do exercício da atividade, o pagamento do abono salarial será mantido. (AC)\n§ 2º Não farão jus ao abono, os servidores que estiverem afastados de suas funções laborais no gozo de férias e licenças diversas, inclusive os servidores e funcionários afastados do seu posto de trabalho por se enquadrarem nos grupos de risco estabelecidos nos protocolos do Ministério da Saúde. \" (AC)\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Lei nº 3.542, de 06 de julho de 2020, passará a vigorar acrescida do seguinte artigo:\n\"Art. 2-A. A importância concedida a título de Abono COVID-19 possui natureza de combate à calamidade pública, e não se incorporará ao vencimento do servidor para qualquer efeito legal, não podendo ser utilizado como base de cálculo para quaisquer outras vantagens, inclusive para fins previdenciários. (AC)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° Esta lei entra em vigor na data de sua publicação.\nPalácio Joaquim Nabuco, em 16 de fevereiro de 2021.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.601, de 16 de fevereiro de 2021; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03600",
+   "short": "Lei 3600/2020",
+   "title": "Lei nº 3.600, de 10 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/180",
+   "first_law": "lei-2020-03600",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2021-01-07",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/180/ord-3600-2020-cabo_de_santo_agostinho-pe.pdf",
+     "sha256": "b1c956ce4e46b9ebc6476b28f85a89cffdd1118e00e5b771246998ccf5f4f63f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.600, DE 10 DE DEZEMBRO DE 2020.\nEmenta: Fixa os subsídios dos Vereadores para o mandato de 2021 a 2024, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º O Subsídio de Vereador da Câmara Municipal do Cabo de Santo Agostinho, para a legislatura 2021/2024, será sempre fixado, no valor de 50% (cinquenta por cento) do subsídio de Deputado a Assembleia Legislativa do Estado de Pernambuco, nos termos do art. 29, VI, alínea \"d\", da Constituição Federal.\n§1º Em razão do estabelecido no caput deste artigo, o valor fixado para o subsídio de Vereador da próxima legislatura corresponde, nesta data, a R$ 12.500,00 (doze mil e quinhentos reais).\n§2º O Presidente da Câmara Municipal receberá, além do subsídio fixado no parágrafo anterior, verba de representação mensal, de natureza indenizatória, no valor equivalente a 100% (cem por cento) do valor do subsídio previsto no §1º.\n§3º O total da despesa com o subsídio dos Vereadores não poderá ultrapassar o montante de 5% (cinco por cento) da receita do Município, nos termos do art. 29, VII, da Constituição Federal.\n§4º Sobre o subsídio incidirão o desconto previdenciário de 11% (onze por cento), calculado sobre o teto estabelecido pelo INSS - Instituto Nacional de Seguridade Social, e o desconto de Imposto de Renda Retido na Fonte.\n§5º Caso qualquer dos percentuais previstos no parágrafo anterior vier a ser alterado, o desconto previsto será automaticamente aplicado.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Vereador licenciado por moléstia devidamente comprovada ou para desempenhar missões temporárias de caráter cultural dou de interesse do Município terá direito ao subsídio integral.\nParágrafo único. O Vereador licenciado para tratar de interesses particulares não terá direito ao recebimento do subsídio.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Na convocação da Câmara nos recessos legislativos regimentalmente previstos é vedado o pagamento de parcela indenizatória, em razão da convocação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes com a execução da presente Lei correrão por conta de dotação própria consignada no orçamento vigente, suplementada se necessário for.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.600, de 10 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03596",
+   "short": "Lei 3596/2020",
+   "title": "Lei nº 3.596, de 4 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2",
+   "first_law": "lei-2020-03596",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/2/3596-20.pdf",
+     "sha256": "87320970f2bb23b4d4e8486b4b009d992b2911e857493f6665058917ecab4b8e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.596, DE 04 DE DEZEMBRO DE 2020.\nEmenta: Dá o nome a Segunda Travessa do lado direito da rua Marquês do Recife, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua da Pedra do Arroz, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua da Pedra do Arroz, a rua conhecida como Segunda Travessa do lado direito da rua Marques do Recife, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.596, de 4 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03595",
+   "short": "Lei 3595/2020",
+   "title": "Lei nº 3.595, de 4 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/3",
+   "first_law": "lei-2020-03595",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/3/3595-20.pdf",
+     "sha256": "1f5d6c0c6cebd77ad14cc33dd64d050a450cf0374582e67d73c9f6d7edd03068",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.595, DE 04 DE DEZEMBRO DE 2020.\nEmenta: Dá o nome a Primeira Travessa do lado direito da rua Verenildo José dos Santos, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua Zuquinha, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua Zuquinha, a rua conhecida como Primeira Travessa do lado direito da rua Verenildo José dos Santos, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.595, de 4 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03594",
+   "short": "Lei 3594/2020",
+   "title": "Lei nº 3.594, de 4 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4",
+   "first_law": "lei-2020-03594",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/4/3594-20.pdf",
+     "sha256": "db2951baa53c43529a7092ca4bce14230ef4205aa643d8b8aa425ebb5323d33b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.594, DE 04 DE DEZEMBRO DE 2020.\nEmenta: Dá o nome a Sexta Travessa do lado esquerdo da rua do Campo, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua Pedro Tempero, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua Pedro Tempero, a rua conhecida como Sexta Travessa do lado esquerdo da rua do Campo, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.594, de 4 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03593",
+   "short": "Lei 3593/2020",
+   "title": "Lei nº 3.593, de 4 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/5",
+   "first_law": "lei-2020-03593",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/5/3593-20.pdf",
+     "sha256": "a26a7615a136f41fcec4e93e03734963f278d6c124e44e877a5cdaccd3c32f42",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.593, DE 04 DE DEZEMBRO DE 2020.\nEmenta: Dá o nome a Quarta Travessa do lado esquerdo da rua do Campo, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua Josefa Camilo da Silva, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua Josefa Camilo da Silva, a rua conhecida como Quarta Travessa do lado esquerdo da rua do Campo, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.593, de 4 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03592",
+   "short": "Lei 3592/2020",
+   "title": "Lei nº 3.592, de 4 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/6",
+   "first_law": "lei-2020-03592",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/6/3592-20.pdf",
+     "sha256": "c069a32b5f46156ee1d8815fde9c5d42a8cd37eb9ab3d07ffd118bd90cfb9099",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.592, DE 04 DE DEZEMBRO DE 2020.\nEmenta: Dá o nome da rua 30, no Loteamento Santo Estevão, passando a se denominar Reginaldo Severino dos Santos, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Reginaldo Severino dos Santos a rua conhecida popularmente como rua 30, no loteamento Santo Estevão, Cabo de Santo Agostinho - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.592, de 4 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03591",
+   "short": "Lei 3591/2020",
+   "title": "Lei nº 3.591, de 4 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/7",
+   "first_law": "lei-2020-03591",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/7/3591-20.pdf",
+     "sha256": "c392d6d9fbebcd5375e6f4d85dcfb36865257705d1fd4b39aa864285206efff7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.591, DE 04 DE DEZEMBRO DE 2020.\nEmenta: Dá o nome a Rua 24, lote 10 da quadra 28, na comunidade Loteamento Nova Morada, em Ponte dos Carvalhos, passando a se denominar Rua Maria Luiza dos Santos, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Maria Luiza dos Santos a rua conhecida popularmente como Rua 24, lote 10, da quadra 28, na comunidade Loteamento Nova Morada, Ponte dos Carvalhos, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.591, de 4 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03590",
+   "short": "Lei 3590/2020",
+   "title": "Lei nº 3.590, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/20",
+   "first_law": "lei-2020-03590",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/20/3590-20.pdf",
+     "sha256": "3ffee84873042eb29dfd9f80e17f5cb394cef3f47aeef517ab6a85d4067a05d5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.590, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Denomina de rua Severino Pedro Paes - Biu de Mineu, a rua que liga a BR-101 a linha férrea ao lado do Hospital Mendo Sampaio, Vila Novo Sesi, neste Município.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei denomina de rua Severino Pedro Paes - Biu de Mineu, a rua que liga a BR-101 a linha férrea, ao lado do Hospital Mendo Sampaio, localizada na Vila Novo Sesi, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.590, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03589",
+   "short": "Lei 3589/2020",
+   "title": "Lei nº 3.589, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/21",
+   "first_law": "lei-2020-03589",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/21/3589-20.pdf",
+     "sha256": "663eaa675a87e378450fa59679994f9b8cae945da2b496bde524f3a04f870ec7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.589, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Denomina a rua conhecida como rua do Barro, em Pontezinha, de Rua Manoel Francisco dos Santos.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome a conhecida rua do Barro, em Pontezinha - Cabo de Santo Agostinho, passando a se denominar de Rua Manoel Francisco dos Santos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Colocação da placa indicativa com nome Manoel Francisco dos Santos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.589, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03588",
+   "short": "Lei 3588/2020",
+   "title": "Lei nº 3.588, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/22",
+   "first_law": "lei-2020-03588",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/22/3588-20.pdf",
+     "sha256": "333eeb0030e89ecf7612c348b73257e03861ddba58812427b825daba214c5979",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.588, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Denomina de rua André Martins Balau a rua Maragoggi, no bairro de Garapu, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denomina de rua André Martins Balau, a rua Maragogi no bairro de Garapu, no Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica revogada a Lei nº 2.760, de 3 de janeiro de 2011.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.588, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03587",
+   "short": "Lei 3587/2020",
+   "title": "Lei nº 3.587, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/18",
+   "first_law": "lei-2020-03587",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/18/3587-20.pdf",
+     "sha256": "93db10c268157fc0b58cf67ada99954c702a5b549e15b327804610c04ff79ebf",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.587, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Dá nome a praça no bairro da Vila Social Contra Mucambo, na rua Manoel C. dos Santos, denominada de Praça José Aniceto da Silva Filho, no nosso Município.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Praça José Aniceto da Silva filho, no nosso Município, a Praça no bairro da Vila Social Contra Mucambo, na rua Manoel C. dos Santos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.587, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03586",
+   "short": "Lei 3586/2020",
+   "title": "Lei nº 3.586, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/23",
+   "first_law": "lei-2020-03586",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/23/3586-20.pdf",
+     "sha256": "392013c53710183080342608eb9edfed61e48b37a5980b662393f402ad236a66",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.586, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Denomina a nova avenida do bairro de Suape, na cidade do Cabo de Santo Agostinho, que passa a se chamar de Avenida Inês Portela de Lemos.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina a nova avenida de Suape, próxima ao loteamento Cleide Miriam de Sá, que passe a se chamar Avenida Inês Portela de Lemos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.586, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03584",
+   "short": "Lei 3584/2020",
+   "title": "Lei nº 3.584, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/25",
+   "first_law": "lei-2020-03584",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/25/3584-20.pdf",
+     "sha256": "cf9474fbfe313d7ecfee7f729fddbe105f3779eaa6f3e5fd76d3a76535cdf808",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.584, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Denomina rua Vinte e Oito em Ponte dos Carvalhos, que passará a chamar-se rua Gerson Botelho da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina rua Vinte e Oito em Ponte dos Carvalhos, que passará a se chamar rua Gerson Botelho da Silva.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.584, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03583",
+   "short": "Lei 3583/2020",
+   "title": "Lei nº 3.583, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/26",
+   "first_law": "lei-2020-03583",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/26/3583-20.pdf",
+     "sha256": "3a39ebec4e55a2a366532b98b3a96057ec6d0c79b44031fccbfc0de250f7cdde",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.583, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Denomina rua 01, em Ponte dos Carvalhos, que passará a se chamar de rua José Afonso da Cunha.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina rua 01, em Ponte dos Carvalhos, que passará a se chamar de rua José Afonso da Cunha.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.583, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03581",
+   "short": "Lei 3581/2020",
+   "title": "Lei nº 3.581, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/28",
+   "first_law": "lei-2020-03581",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/28/3581-2020.pdf",
+     "sha256": "dbdbd1a47f16b740c6c4fa24a21ead9d500db70e5b6f1bd5db1fc72a958e9e24",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.581, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Regulamenta a declaração de utilidade pública de entidades que servem desinteressadamente à coletividade no município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei constitui norma para que as sociedades civis de direito privado, associações, fundações e demais instituições sem fins lucrativos, instaladas no âmbito do Município do Cabo de Santo Agostinho, sejam declaradas de utilidade pública.\nParágrafo único. As associações civis, as sociedades civis, associações com atividade social, recreativa, esportiva, instituições filantrópicas, de pesquisas científicas e fins culturais, e fundações constituídas no Município do Cabo de Santo Agostinho, com o fim exclusivo de servir desinteressadamente à coletividade, e sem fins de captação e lucros ou quaisquer tipos de caracterização comercial, poderão ser, por lei, declaradas de utilidade pública, mediante o preenchimento dos requisitos previstos nesta Lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A proposta de declaração de utilidade pública será objeto de projeto de lei de iniciativa do Poder Executivo ou da Câmara Municipal, por qualquer dos seus pares, e não poderá contemplar mais de uma entidade.\n§1º São condições indispensáveis para o reconhecimento de utilidade pública, observada a finalidade de cada associação:\nI. A entidade (matriz ou filial), deverá estar sediada no Cabo de Santo Agostinho, e ser detentora de personalidade jurídica há pelo menos um ano, contados da data da inscrição do ato constitutivo no respectivo registro, anterior a data da apresentação do projeto de lei, além de comprovada atuação contínua em favor da coletividade durante este mesmo interstício mínimo de tempo;\nII. Contribuir para o desenvolvimento e aprimoramento do ensino, da saúde, do transporte, dos serviços públicos e das atividades culturais e sociais do Município;\nIII. Auxiliar na formação da cultura local, através do pluralismo de ideias e da livre manifestação e expressão;\nIV. Executar atividades de caráter assistencial ou educacional; e\nV. Exercer quaisquer atividades que contribuam, diretamente, para o desenvolvimento científico, artístico, histórico, social e para a preservação do meio ambiente.\n§2º No projeto de lei a que se refere o caput deste artigo, deve constar a denominação integral e por extenso da entidade na forma de seu estatuto e o nome empresarial constante do Cadastro Nacional de Pessoa Jurídica - CNPJ, entre parênteses, se houver diferença de redação entre os mesmos.\n§3º É vedada a declaração de utilidade pública de entidade que tenha por objetivo a defesa de interesse ou prestação de serviços exclusivamente em favor de seus associados ou filiados, bem como de órgãos ou entidades que gozem de favor decorrente de contrato com pessoa jurídica de direito público.\n§4º O projeto de lei a que se refere o caput deste artigo, deve estar acompanhado da seguinte documentação:\nI. Cópia do estatuto da entidade, com alterações, se houver, devidamente registrado no competente Cartório de Registro Civil de Pessoa Jurídica;\nII. Cópia da ata da eleição e de posse dos integrantes dos órgãos de direção e deliberação, em exercício atual de mandato da entidade, com prova do respectivo registro no Cartório de Registro Civil de Pessoa Jurídica;\nIII. Inscrição atualizada do Cadastro Nacional de Pessoal Jurídica - CNPJ, junto à Receita Federal do Brasil;\nIV. Cópia da carteira de identidade - RG, e do Cadastro de Pessoas Físicas - CPF, do Presidente, Vice-Presidente e Tesoureiro, e demais membros da diretoria, se houver;\nV. Balanço patrimonial do exercício anterior, subscrito por Contador ou Técnico de Contabilidade, com registro regular no Conselho Regional de Contabilidade - CRC;\nVI. Relatório detalhado das atividades da entidade nos últimos 12 (doze) meses, em que fique evidenciada a prestação contínua de atividades filantrópicas, esportivas, educacionais e culturais, de caráter geral e indiscriminado, bem como proposta de trabalho para o concorrente exercício, demonstrando, ainda, os objetivos e finalidades da entidade, devidamente assinados pelo presidente da entidade, de modo a possibilitar a análise do cumprimento do requisito legal;\nVII. Prova, em disposição estatutária, de que os cargos de sua diretoria, conselhos fiscais, deliberativos ou consultivos, não são remunerados a qualquer título, e que a quantidade não distribui lucros, dividendos, bonificações ou vantagens a dirigentes e mantenedores ou associados da entidade, sob nenhuma forma ou pretexto;\nVIII. Prova, em disposição estatutária, que em caso de dissolução da entidade, os remanescentes serão destinados a entidades de mesmo formato jurídico, vedada a distribuição entre os associados;\nIX. Certificado de Regularidade do FGTS - CRF, Certidão Negativa de Débito que demonstre adimplência junto à Previdência Social, Certidão Negativa de Débitos de Tributos expedida pela Fazenda Pública Municipal, Estadual e Federal;\nX. Prova de que está em efetivo e contínuo funcionamento por, no mínimo, 1 (um) ano, a partir da data do requerimento, com exata observância dos princípios estatutários, através de atestado de funcionamento expedido pelo respectivo órgão da Administração Pública Municipal ou autoridade competente, quais sejam: Promotor de Justiça, Delegado de Polícia, Prefeito ou Juiz de Direito, que especificará o tempo em que a entidade está em plena atividade. Se mantenedora, deverá apresentar conjuntamente os relatórios das mantidas;\nXI. Balanço patrimonial e demonstrativo da receita e da despesa realizada nos últimos 12 (doze) meses, ainda que não subvencionadas com recursos públicos; e, e se subvencionadas, apresentar prestação de contas das subvenções e auxílios recebidos, todos devidamente assinados por contador e pelo presidente da entidade. Se a entidade for mantenedora, deverá apresentar conjuntamente os demonstrativos das suas mantidas;\nXII. Requerimento dirigido ao Prefeito ou ao Vereador, solicitando a declaração de utilidade pública municipal, conforme modelo anexo a esta Lei, e assinado por um dos integrantes da Diretoria atual;\nXIII. Atestado de idoneidade e ilibada conduta moral de seus dirigentes e conselheiros fiscais, inclusive dos suplentes, fornecido pelo órgão estadual de Segurança Pública, por Juiz de Direito ou por Promotor de justiça. A declaração é pessoal e intransferível;\nXIV. Parecer técnico do Conselho Municipal ou da Secretarial Municipal que compreenda a área de sua maior atuação;\nXV. Em se tratando de fundações, deverá ser apresentada, ainda cópia do Regimento Interno, devidamente registrado no Cartório de Registro Civil de Pessoa Jurídica, se houver, e do comprovante de aprovação de seu ato constitutivo e alterações posteriores, pelo Ministério Público;\nXVI. Quando se tratar de entidade educacional deverão ser apresentados os relatórios das gratuidades dos alunos que pagam mensalidades, e o último balancete mensal.\n§5º Na falta de quaisquer dos documentos enumerados no §4º deste artigo, será concedido prazo de até 60 dias para que a entidade cumpra as exigências, a partir da notificação, findo o prazo, caso os documentos não sejam apresentados, o processo será arquivado juntamente como projeto de lei proposto.\n§6º Não será aceito como relatório, a simples entrega de folhetos ou similares.\n§7º É expressamente proibida a entrega de documentos encadernados.\n§8º Denegado o pedido, não poderá ser renovado antes de decorridos seis (6) meses, a contar da data da publicação do despacho negatório;\n§9º A declaração ou a apresentação de documentos falsos, se comprovados posteriormente a lei específica de reconhecimento de utilidade pública, implica na nulidade imediata do ato e a suspensão de todos os seus efeitos.\n§10 O parecer de mérito da Comissão Permanente da Câmara Municipal ligada a área de atuação da entidade, deverá ser instruído com laudo de vistoria \"in loco\" na sede da entidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Se a entidade tiver modificada sua razão social ou denominação, a lei que declara de utilidade pública será alterada, por iniciativa do Poder Executivo ou do Poder Legislativo, devendo acompanhar a proposta a seguinte documentação:\nI. Copia da averbação no Cartório de Registro Civil de Pessoas Jurídicas da alteração estatutária; e\nII. Cópia da ata da eleição dos membros dos órgãos de direção e deliberação em exercício do mandato, devidamente registrado no Cartório de Registro Civil de Pessoa Jurídica.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Perderá os benefícios desta Lei e cessará os efeitos da declaração de utilidade pública a entidade que incorrer em um dos seguintes casos:\nI. Tiver substituído os fins estatutários ou negar-se a prestar os serviços neles compreendidos;\nII. Quando a entidade não renovar ou não tiver alvará de licença válido;\nIII. Não renovar, a cada 02 (dois) anos, prova de que atende o previsto nos incisos V a XII do §4º do art. 2º, devendo, para tal finalidade, apresentar cópia dos documentos que demonstrem o cumprimento de referidas obrigações;\nIV. Deixar de apresentar anualmente à Prefeitura Municipal e/ou a Câmara Municipal, relação circunstanciada dos serviços prestados à coletividade, conforme especificado no artigo 8º desta Lei;\nV. Quando a entidade alterar a sua razão social ou denominação e não solicitar à Câmara Municipal, no prazo de 180 (cento e oitenta) dias, contados do registro público, a necessária alteração da respectiva Lei que a declarou de utilidade pública;\ne\nVI. Deixar de apresentar, no prazo de 90 (noventa) dias da ocorrência do fato, à Prefeitura, o competente atestado de idoneidade e ilibada conduta moral destes, conforme previsto no inciso XIV do §4º do artigo 2º, caso haja alteração no quadro de dirigentes e conselheiros fiscais, inclusive dos suplentes.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Quando motivada a revogação de utilidade pública, e instruído o devido processo legal pelo Poder Executivo, a entidade deverá ser notificada para apresentar defesa.\n§1º A entidade terá 30 (trinta) dias para apresentar defesa, a contar da data da notificação, que poderá ser efetuada pela imprensa oficial no Município, caso não seja localizado qualquer membro da diretoria ou representante legal através de carta com aviso de recebimento remetido ao endereço da sede da entidade no Município.\n§2º Concluídos os procedimentos, em no máximo 60 (sessenta) dias, deve o processo ser encaminhado à Câmara Municipal para ser apreciado, em reunião da competente Comissão Permanente, que editará, se for o caso, Projeto de Lei revogando a Lei que originou a declaração de utilidade pública, para apreciação do Plenário.\n§3º O pedido de reconsideração do ato que cassar a declaração de utilidade pública não terá efeito suspensivo.\n§4º Cassada a utilidade pública, somente por meio de nova concessão legal poderá a entidade ser novamente declarada de utilidade pública, a qual apenas poderá ser requerida nos moldes do artigo 2º, depois de decorridos 2 (dois) anos da data de publicação oficial da Lei que a revogou.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º O nome das entidades declaradas de utilidade pública, serão inscritos na Prefeitura Municipal, em livro especial a esse fim destinado.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º As entidades declaradas de utilidade pública serão obrigadas a opinar sobre assuntos de sua especialidade, sempre que o Prefeito, o Vice-Prefeito, os Secretários do Poder Executivo ou os titulares de cargos que lhes sejam equiparados, os Vereadores ou os titulares de cargos de direção no âmbito da Câmara Municipal, assim o solicitar.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º As entidades declaradas de utilidade pública ficam obrigadas a apresentar anualmente à Prefeitura Municipal, à Câmara Municipal e ao Ministério Público do Estado de Pernambuco, até o dia 31 de março de cada ano:\nI. Relatório circunstanciado dos serviços e atividades prestadas a coletividade no exercício anterior, objetos da declaração de utilidade pública;\nII. Balanços e demonstrativos de receitas e despesas do ano imediatamente anterior, ainda que não tenham sido subvencionadas.\n§1º O relatório das atividades deverá ser apresentado, à Secretaria Municipal ligada a área de atuação da entidade, a qual fará análise e emitirá um parecer técnico no prazo máximo de 30 (trinta) dias, prazo esse prorrogável por igual período mediante motivação expressa.\n§2º Quando a entidade atuar em duas ou mais áreas distintas, o relatório das atividades deverá ser apresentado à Secretaria Municipal que compreenda a área de maior atuação da referida entidade.\n§3º o parecer técnico deverá ser encaminhado pela Secretaria Municipal à Prefeitura Municipal e à Câmara Municipal, para instruir o processo relacionado à análise do cumprimento das obrigações constantes neste artigo.\n§4º Fica ainda a entidade, caso receba recursos públicos, obrigada a prestar contas até o dia 31 e março de cada ano, dos valores recebidos à Comissão Permanente da Câmara Municipal, detalhando, através de planilha financeira, todos os gastos, com a devida nota fiscal.\n§5º Será cassada a declaração de utilidade pública, no caso de infração do disposto neste artigo, além das demais penalidades aplicadas a espécie.\n§6º A cassação da utilidade pública será feita em processo, instaurado \"ex-officio\", por Secretaria Municipal, pela Câmara Municipal ou ainda mediante Lei.\n§7º Será também cassada a declaração de utilidade pública, mediante representação documentada de qualquer interessado, sempre que se provar que a beneficiária deixou de preencher qualquer dos requisitos exigidos nesta Lei.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º Após a publicação da Lei de concessão, a declaração de utilidade pública será feita por Decreto do Poder Executivo, mediante requerimento da entidade dirigido ao Prefeito Municipal.\n§1º O Poder Executivo terá o prazo máximo de 30 (trinta) dias, após a data de registro do requerimento da entidade no protocolo da prefeitura, para decretar a entidade como Declarada de Utilidade Pública.\n§2º Para os benefícios desta Lei, a entidade deverá apresentar todos os anos, a Prefeitura Municipal, requerimento de renovação da Declaração de Utilidade pública acompanhado de comprovante de que foram cumpridas as obrigações especificadas no artigo 8º desta Lei.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 As entidades já declaradas de utilidade pública, para manter o benefício desta Lei serão obrigadas a cumprir os dispositivos do §4º do artigo 2º, cujos documentos deverão ser encaminhados ao Poder Executivo através do requerimento acompanhado de cópia da Lei que a declarou de utilidade pública.\n§1º As entidades que tratam o presente artigo, terão 180 (cento e oitenta) dias a partir da vigência da presente Lei, para regularizar sua situação junto a Prefeitura.\n§2º Após o período estipulado no §1º, se não cumpridas as exigências, a entidade perderá automaticamente o título de utilidade pública.\n§3º A Prefeitura Municipal encaminhará, no prazo máximo de 60 (sessenta) dias, após decorrido o prazo especificado no §1º deste artigo, relatório de todas as entidades que deixaram de cumprir o disposto no \"caput\" deste artigo, para que a competente Comissão Permanente edite projeto de lei revogando a Lei que originou a declaração de utilidade pública, para apreciação do Plenário.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 A declaração de utilidade pública, nos termos desta Lei, não implica na concessão de isenção fiscal, tampouco qualquer favor do Município, salvo a garantia do uso exclusivo, pelas associações civis, às sociedades civis e as fundações privadas, de emblemas, flâmulas, bandeiras ou distintivos próprios, devidamente registrados em seus estatutos.\nParágrafo único. O disposto neste artigo não impede a concessão de isenções previstas em Lei, nem a colaboração às entidades declaradas de utilidade pública, de acordo com as possibilidades e a critério do Poder Executivo.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.581, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03580",
+   "short": "Lei 3580/2020",
+   "title": "Lei nº 3.580, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/29",
+   "first_law": "lei-2020-03580",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/29/3580-20.pdf",
+     "sha256": "a0cb708b3c048445d27a5f8f5a6c875eb9d0cb0212e45564a4d33b3c6596776f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.580, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Dispõe sobre a inclusão do dia da capoeira no calendário oficial do Município.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica incluído no calendário oficial do Município o dia 03 de agosto como dia da Capoeira.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Fica incluído o dia da Capoeira no calendário oficial de eventos oficial do Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Durante a Semana da Capoeira serão realizadas apresentações, seminários, congressos e similares em escolas, órgãos públicos e privados, conforme programação a ser definida conjuntamente pelas Secretarias Municipais de Educação e Cultura e entidades privadas.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.580, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03579",
+   "short": "Lei 3579/2020",
+   "title": "Lei nº 3.579, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/30",
+   "first_law": "lei-2020-03579",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/30/3579-20.pdf",
+     "sha256": "a45067969b000ec3a6173076c5dfeffbb8581bd496b445bcafec5fe7efd6d186",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.579, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Declara de utilidade pública a Sociedade Teatral e Cultural Nação do Divino, no Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Declara de Utilidade Pública a Sociedade Teatral e Cultural Nação do Divino, com sede nesta cidade do Cabo de Santo Agostinho\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.579, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03578",
+   "short": "Lei 3578/2020",
+   "title": "Lei nº 3.578, de 3 de dezembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/8",
+   "first_law": "lei-2020-03578",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-12-09",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/8/3578-20.pdf",
+     "sha256": "293b55309868d3f9593dcc238089c37bed29f6ce74b0c6bfccf09c8130d465d9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.578, DE 03 DE DEZEMBRO DE 2020.\nEmenta: Reconhece e incentiva o uso da bicicleta como meio efetivo de mobilidade urbana sustentável.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica reconhecido e incentivado, no âmbito do Município do Cabo de Santo Agostinho, o uso de bicicleta como meio efetivo de mobilidade urbana sustentável.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O incentivo ao uso da bicicleta ocorrerá por meio de:\nI. Promoção de ações e projetos em favor dos ciclistas, a fim de aprimorar as condições para o seu deslocamento; e\nII. Integração da bicicleta ao sistema de transporte público existente.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São objetivos desta Lei:\nI. Possibilitar a redução do uso do automóvel nos trajetos de curta e longa distância;\nII. Estimular o uso da bicicleta como meio de transporte alternativo e sustentável;\nIII. Promover a bicicleta como modalidade de deslocamento urbano eficiente, saudável e ecologicamente correto;\nIV. Incentivar o associativismo entre os ciclistas e usuários dessa modalidade de transporte; e\nV. Estimular conexão entre cidades, por meio de rotas seguras para o deslocamento cicloviário, voltados para o turismo e o lazer.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para incentivar o uso da bicicleta como meio de mobilidade sustentável, poderão ser realizadas campanhas publicitárias de educação e de conscientização, com ênfase nas normas de segurança no trânsito que envolvam os ciclistas\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 03 de dezembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.578, de 3 de dezembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03576",
+   "short": "Lei 3576/2020",
+   "title": "Lei nº 3.576, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/10",
+   "first_law": "lei-2020-03576",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-16",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/10/3576-20.pdf",
+     "sha256": "bfbd76fe0c281f18b15a4ee019bb2772a51d077ac456038a0cd25d87f5f2fa47",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.576, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Dá o nome a Primeira Travessa do lado direito da rua Marquês do Recife, em Jussaral, Cabo de Santo Agostinho, passando a se denominar rua da Igreja Católica, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua da Igreja Católica, a rua conhecida como Primeira Travessa do lado direito da rua Marques do Recife, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.576, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03575",
+   "short": "Lei 3575/2020",
+   "title": "Lei nº 3.575, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/11",
+   "first_law": "lei-2020-03575",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-16",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/11/3575-20.pdf",
+     "sha256": "15558fa3571fa38599266d68b12af68f66bd56da702c7329ca6223d0a02c3d1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.575, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Dá o nome a Quarta Travessa da rua do Campo, em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua Verenildo José dos Santos, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua Verenildo José dos Santos, a rua conhecida como Quarta Travessa da rua do Campo, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.575, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03574",
+   "short": "Lei 3574/2020",
+   "title": "Lei nº 3.574, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/13",
+   "first_law": "lei-2020-03574",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-16",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/13/3574-20.pdf",
+     "sha256": "4d42a7bd4ead1f535e8368027b31234455296aa150d0e55803708cd913cba28f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.574, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Dá o nome a Terceira Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua da Assembleia de Deus, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua da Assembleia de Deus a rua conhecida como Terceira Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.574, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03573",
+   "short": "Lei 3573/2020",
+   "title": "Lei nº 3.573, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/14",
+   "first_law": "lei-2020-03573",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-16",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/14/3573-20.pdf",
+     "sha256": "5e4328968a5248128ad253ab97e2d76d9cf32c73370defbd50e21afa083ad218",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.573, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Dá o nome a Segunda Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua Manoel José da Silva Filho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua Manoel José da Silva Filho a rua conhecida como Segunda Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.573, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03572",
+   "short": "Lei 3572/2020",
+   "title": "Lei nº 3.572, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/15",
+   "first_law": "lei-2020-03572",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-16",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/15/3572-20.pdf",
+     "sha256": "c4f315478856c4eee3c0ad9de8548658f96dea8fe6c4a1676447940dfd825e01",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.572, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Dá o nome a Primeira Travessa do Lado Esquerdo da rua Maria Gomes Sales em Jussaral - Cabo de Santo Agostinho, passando a se denominar rua Professora Alto Maria Paulina, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de rua Professora Alto Maria Paulina a rua conhecida como Primeira Travessa do Lado Esquerdo da rua Maria Gomes Sales, em Jussaral, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.572, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03571",
+   "short": "Lei 3571/2020",
+   "title": "Lei nº 3.571, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/16",
+   "first_law": "lei-2020-03571",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-12",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/16/3571-20.pdf",
+     "sha256": "c670829c965c2f114758ccee58e57b5918b82ed2772b8697a74c1ce2fb53c105",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.571, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Denomina de rua Amaro José Rufino a Primeira Travessa Luiz Cabral de Oliveira, Cidade Garapu, neste Município.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Esta Lei denomina de rua Amaro José Rufino a Primeira Travessa Luiz Cabra de Oliveira, localizada na Cidade Garapu, neste Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.571, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03570",
+   "short": "Lei 3570/2020",
+   "title": "Lei nº 3.570, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/31",
+   "first_law": "lei-2020-03570",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-12",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/31/3570-20.pdf",
+     "sha256": "7cec2f164ed7e5a105dd7721f256259cdd7b75710212c63fbd51ef42c8283b55",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.570, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Denomina rua 30, em Ponte dos Carvalhos, que passará a se chamar rua Professor Antônio Câncio.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina a rua 30, em Ponte dos Carvalhos, que passará a se chamar rua Professor Antônio Câncio.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.570, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03569",
+   "short": "Lei 3569/2020",
+   "title": "Lei nº 3.569, de 11 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/32",
+   "first_law": "lei-2020-03569",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-12",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/32/3569-20.pdf",
+     "sha256": "69a9af029451538a2f305d9fd48372a422186461026b66402de317fcd87e486b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.569, DE 11 DE NOVEMBRO DE 2020.\nEmenta: Dá o nome à Praça localizada na Cidade Jardim, no bairro de Ponte dos Carvalhos, passando a se denominar Nação do Divino, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá o nome a Praça localizada na Cidade Jardim, no bairro de Ponte dos Carvalhos, passando a se denominar Nação do Divino, e dá outras providências.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 11 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.569, de 11 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03568",
+   "short": "Lei 3568/2020",
+   "title": "Lei nº 3.568, de 10 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/33",
+   "first_law": "lei-2020-03568",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/33/3568-20.pdf",
+     "sha256": "ec35dfe40383eae616a06e0b1719c2368b227f40ec8a104dbddd13f573cf2b9d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.568, DE 10 DE NOVEMBRO DE 2020.\nEmenta: Proíbe o manuseio, a utilização, a queima e a soltura de fogos de artifício que causem poluição sonora, como estouro e estampidos, assim como de quaisquer artefatos pirotécnicos de efeito sonoro ruidoso no município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibido o manuseio, a utilização, a queima e a soltura de fogos de artifício que causem poluição sonora, como estouros e estampidos, assim como de quaisquer artefatos pirotécnicos de efeito sonoro ruidoso em todo território do município do Cabo de Santo Agostinho.\nParágrafo Único. Excetuam-se os fogos de vista, assim denominados aqueles que produzem efeitos visuais sem estouros ou estampidos, assim como similares que acarretam barulho de baixa intensidade.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A proibição a que se refere esta Lei se estende a todo Município, em recintos fechados e abertos, áreas públicas e privadas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias, contados da data da sua publicação.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Utilizar fogos de artifício que causem poluição sonora, como estouros e estampidos: pena - multa no valor de um salário mínimo.\nParágrafo Único. A pena será aplicada em dobro em caso de reincidência.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.568, de 10 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03567",
+   "short": "Lei 3567/2020",
+   "title": "Lei nº 3.567, de 10 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2690",
+   "first_law": "lei-2020-03567",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/2690/3567-20.pdf",
+     "sha256": "2fd61faa04a53d26bfb06c8df333de00cc14d5bde4ac9835ff426809a508e9ff",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.567, DE 10 DE NOVEMBRO DE 2020.\nEmenta: Dispõe sobre criação e denominação da creche municipal Vereador Linaldo Jorge da Silva (Vereador Paulo da Barraca), localizada na rua Pinho, bairro de Pontezinha, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina Creche de Pontezinha para Linaldo Jorge da Silva, localizada à rua do Pinho, bairro de Pontezinha, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo Municipal providenciar a colocação da placa de nomenclatura de que se trata esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.567, de 10 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03566",
+   "short": "Lei 3566/2020",
+   "title": "Lei nº 3.566, de 10 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/35",
+   "first_law": "lei-2020-03566",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/35/3566-20.pdf",
+     "sha256": "1fb8634335c301ff64e4423e7f3e99d6e0020b56474512bac34bf68335966b29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.566, DE 10 DE NOVEMBRO DE 2020.\nEmenta: Denomina de Dr. Zimone Farias Gomes, o Posto Médico da Torrinha.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Dr. Zimone Farias Gomes, o Posto Médico da Torrinha, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.566, de 10 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03565",
+   "short": "Lei 3565/2020",
+   "title": "Lei nº 3.565, de 10 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/36",
+   "first_law": "lei-2020-03565",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/36/3565-20.pdf",
+     "sha256": "b80746881b453b7c031b32cdbf60a30633e1c6bada051d3ad957ba0ddf8fd138",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.565, DE 10 DE NOVEMBRO DE 2020.\nEmenta: Dispõe sobre denominação da Escola-Creche Professora Josiane Márcia da Silva, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada de Professora Josiane Márcia da Silva, a Escola-Creche que será construída na rua Aldino Francisco da Silva - Cohab, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.565, de 10 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03564",
+   "short": "Lei 3564/2020",
+   "title": "Lei nº 3.564, de 10 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/37",
+   "first_law": "lei-2020-03564",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/37/3564-20.pdf",
+     "sha256": "b235d0416910939615db1e337af06160820273142f617cb53606d3ba9257f858",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.564, DE 10 DE NOVEMBRO DE 2020.\nEmenta: Dispõe sobre criação e denominação da creche municipal Vereador Linaldo Jorge da Silva (Vereador Paulo da Barraca), localizada na rua Pinho, bairro de Pontezinha, Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina Creche de Pontezinha para Linaldo Jorge da Silva, localizada à rua do Pinho, bairro de Pontezinha, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete ao Poder Executivo Municipal providenciar a colocação da placa de nomenclatura de que se trata esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.564, de 10 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03560",
+   "short": "Lei 3560/2020",
+   "title": "Lei nº 3.560, de 10 de novembro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/41",
+   "first_law": "lei-2020-03560",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-11-11",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/41/3560-20.pdf",
+     "sha256": "99fc60322cdab7c808aac53acb7faceb097b34cbc5f359d822c92a0d9061c62d",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.560, DE 10 DE NOVEMBRO DE 2020.\nEmenta: Dispõe sobre denominação da rua João Batista Amarinho da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica denominada rua João Batista Amarinho da Silva, a via conhecida como rua 10, localizada no bairro da Bela Vista, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Essa Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de novembro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.560, de 10 de novembro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
