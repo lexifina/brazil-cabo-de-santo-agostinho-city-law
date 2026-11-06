@@ -1,0 +1,2216 @@
+{
+ "country": {
+  "code": "BR-PE-CABO-DE-SANTO-AGOSTINHO",
+  "name": "Cabo de Santo Agostinho",
+  "slug": "brazil-cabo-de-santo-agostinho-city",
+  "lang": "pt",
+  "tz": "America/Recife",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho (SAPL)",
+   "email": "sapl@cabodesantoagostinho.pe.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Cabo de Santo Agostinho, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Cabo de Santo Agostinho, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.cabodesantoagostinho.pe.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "40 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2020-03512": {
+   "label": "Lei nº 3.512, de 18 de março de 2020",
+   "title": "Denomina oficialmente a Praça Edésio Ramos, localizada em Ponte dos Carvalhos e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-03-18",
+   "published": "2020-03-20",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/72",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03511": {
+   "label": "Lei nº 3.511, de 18 de março de 2020",
+   "title": "Dá a praça localizada na rua do Porto, bairro de São Francisco, o nome de Praça Benedito Félix da Silva.",
+   "kind": "law",
+   "enacted": "2020-03-18",
+   "published": "2020-03-20",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/73",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03509": {
+   "label": "Lei nº 3.509, de 16 de março de 2020",
+   "title": "Dispõe sobre a proibição da distribuição gratuita ou venda de sacolas plásticas a consumidores em todos os estabelecimentos comerciais do Município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-03-16",
+   "published": "2020-03-20",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/75",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03505": {
+   "label": "Lei nº 3.505, de 10 de março de 2020",
+   "title": "Declara como patrimônio cultural imaterial do município do Cabo de Santo Agostinho, o \"costume da pesca artesanal do peixe Xaréu, na Praia de Pedra de Xaréu\", e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-03-10",
+   "published": "2020-03-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/79",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03504": {
+   "label": "Lei nº 3.504, de 9 de março de 2020",
+   "title": "Institui no calendário municipal o dia do Pastor Evangélico.",
+   "kind": "law",
+   "enacted": "2020-03-09",
+   "published": "2020-03-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/80",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03503": {
+   "label": "Lei nº 3.503, de 9 de março de 2020",
+   "title": "Institui o dia do coveiro no âmbito do Município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-03-09",
+   "published": "2020-03-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/81",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03502": {
+   "label": "Lei nº 3.502, de 9 de março de 2020",
+   "title": "Dispõe sobre a criação do Programa Bolsa Cidadã, revoga a Lei nº 3.020 de 05 de novembro de 2014 e a Lei nº 3.221 de 11 de julho de 2017 e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-03-09",
+   "published": "2020-03-18",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/82",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03501": {
+   "label": "Lei nº 3.501, de 28 de fevereiro de 2020",
+   "title": "Dispõe sobre Declaração de Utilidade Pública da Igreja Presbiteriana, localizada em Ponte dos Carvalhos, no município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2020-02-28",
+   "published": "2020-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/83",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03500": {
+   "label": "Lei nº 3.500, de 27 de fevereiro de 2020",
+   "title": "Dá nome à rua 29, no cruzamento com a rua do Dendê, Charnequinha, passando a se denominar Sebastiana Maria Francisca, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-02-27",
+   "published": "2020-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/34",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03499": {
+   "label": "Lei nº 3.499, de 21 de fevereiro de 2020",
+   "title": "Dispõe sobre a criação de cargos de provimento efetivo e vagas no âmbito do Poder Executivo, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-02-21",
+   "published": "2020-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/84",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03498": {
+   "label": "Lei nº 3.498, de 21 de fevereiro de 2020",
+   "title": "Dispõe sobre a ampliação no número de vagas de cargo comissionado e cria o cargo de visitador no âmbito da Assistência Social do Município do Cabo de Santo Agostinho, e dá outras providências",
+   "kind": "law",
+   "enacted": "2020-02-21",
+   "published": "2020-03-10",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/85",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03496": {
+   "label": "Lei nº 3.496, de 20 de fevereiro de 2020",
+   "title": "Institui o \"Dia do Sim\" no âmbito do Município do Cabo de Santo Agostinho, autoriza a celebração de convênio e parceria para realização do casamento, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-02-20",
+   "published": "2020-03-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/87",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2020-03495": {
+   "label": "Lei nº 3.495, de 20 de fevereiro de 2020",
+   "title": "Dispõe sobre a criação do Programa Municipal Mãe Feliz e dá outras providências.",
+   "kind": "law",
+   "enacted": "2020-02-20",
+   "published": "2020-03-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/88",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03492": {
+   "label": "Lei nº 3.492, de 27 de dezembro de 2019",
+   "title": "Dispõe sobre a implantação de um programa de políticas públicas visando a proteção dos direitos da pessoa com Transtorno do Espectro Autista (TEA), no Município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2019-12-27",
+   "published": "2019-12-31",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/92",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03491": {
+   "label": "Lei nº 3.491, de 12 de dezembro de 2019",
+   "title": "Regulamenta a concessão de auxílio transporte para os servidores efetivos do Poder Legislativo Municipal.",
+   "kind": "law",
+   "enacted": "2019-12-12",
+   "published": "2019-12-16",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/93",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03490": {
+   "label": "Lei nº 3.490, de 26 de novembro de 2019",
+   "title": "Dispõe sobre denominação da rua Maria Lucas da Silva.",
+   "kind": "law",
+   "enacted": "2019-11-26",
+   "published": "2019-11-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/94",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03488": {
+   "label": "Lei nº 3.488, de 26 de novembro de 2019",
+   "title": "Dispõe sobre denominação da rua Gerson Luiz Lopes.",
+   "kind": "law",
+   "enacted": "2019-11-26",
+   "published": "2019-11-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/96",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03487": {
+   "label": "Lei nº 3.487, de 7 de novembro de 2019",
+   "title": "Dispõe sobre a obrigatoriedade da Unidade de Vigilância de Zoonoses disponibilizar cadastros para feiras de adoção \"on line\" no Cabo de Santo Agostinho\".",
+   "kind": "law",
+   "enacted": "2019-11-07",
+   "published": "2019-11-28",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/97",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03486": {
+   "label": "Lei nº 3.486, de 5 de novembro de 2019",
+   "title": "Autoriza a implantação de sistemas de alarme e monitoramento eletrônico nas escolas municipais do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/98",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03485": {
+   "label": "Lei nº 3.485, de 5 de novembro de 2019",
+   "title": "Dispõe sobre a distribuição gratuita de exemplares do Estatuto da Criança em toda a rede municipal de saúde do município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-05",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/99",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03484": {
+   "label": "Lei nº 3.484, de 5 de novembro de 2019",
+   "title": "Dispõe sobre a criação de ciclovias/ciclofaixas localizadas nas principais avenidas do Município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-14",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/100",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03483": {
+   "label": "Lei nº 3.483, de 5 de novembro de 2019",
+   "title": "Dispõe sobre a concessão de meia-entrada para radialistas, jornalistas e publicitários em estabelecimentos e eventos culturais, esportivos, de lazer e entretenimento no âmbito do município do Cabo de Santo Agostinho.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/101",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03482": {
+   "label": "Lei nº 3.482, de 5 de novembro de 2019",
+   "title": "Declara de Utilidade Pública a Associação de Moradores do bairro do Malaquias.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/102",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03481": {
+   "label": "Lei nº 3.481, de 5 de novembro de 2019",
+   "title": "Institui no Município do Cabo de Santo Agostinho o direito das pessoas com Transtorno do Espectro Autista utilizarem as vagas de estacionamento destinadas a veículos que transportem pessoas com deficiência ou com deficiência ou com dificuldade de locomoção, de acordo com o artigo 47 da Lei Federal nº 13.146, de 6 de julho de 2015, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/103",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03480": {
+   "label": "Lei nº 3.480, de 5 de novembro de 2019",
+   "title": "Dispõe sobre a proibição de nomeação para cargos em comissão de pessoas condenadas pela Lei Maria da Penha - Lei 11.340, de 07 de agosto de 2006, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-05",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/104",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03479": {
+   "label": "Lei nº 3.479, de 4 de novembro de 2019",
+   "title": "Determina a prioridade no atendimento e a gratuidade na emissão dos documentos que indica para as mulheres em situação de risco, de violência doméstica, de violência familiar e demais ocorrências.",
+   "kind": "law",
+   "enacted": "2019-11-04",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/105",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03478": {
+   "label": "Lei nº 3.478, de 4 de novembro de 2019",
+   "title": "Regulamenta a destinação de mercadorias apreendidas no município do Cabo de Santo Agostinho, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-04",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/106",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03476": {
+   "label": "Lei nº 3.476, de 4 de novembro de 2019",
+   "title": "Institui a Semana Municipal de Incentivo à Doação de Órgãos, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-04",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/108",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03475": {
+   "label": "Lei nº 3.475, de 4 de novembro de 2019",
+   "title": "Institui a obrigatoriedade da realização de palestras sobre noções de primeiros socorros aos alunos da rede municipal, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-11-04",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/109",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03474": {
+   "label": "Lei nº 3.474, de 4 de novembro de 2019",
+   "title": "Institui o Plano Municipal de Turismo da Cidade do Cabo de Santo Agostinho, para prever objetivos específicos do turismo pedagógico.",
+   "kind": "law",
+   "enacted": "2019-11-04",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/110",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03473": {
+   "label": "Lei nº 3.473, de 28 de outubro de 2019",
+   "title": "Dispõe sobre denominação da rua José Amaro da Silva.",
+   "kind": "law",
+   "enacted": "2019-10-28",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/111",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03472": {
+   "label": "Lei nº 3.472, de 28 de outubro de 2019",
+   "title": "Dispõe sobre denominação da rua Arlindo Inácio Ferreira.",
+   "kind": "law",
+   "enacted": "2019-10-28",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/112",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03470": {
+   "label": "Lei nº 3.470, de 28 de outubro de 2019",
+   "title": "Dispõe sobre denominação da rua Maria da Conceição da Silva.",
+   "kind": "law",
+   "enacted": "2019-10-28",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/114",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03469": {
+   "label": "Lei nº 3.469, de 28 de outubro de 2019",
+   "title": "Dispõe sobre denominação da rua José Joaquim da Silva.",
+   "kind": "law",
+   "enacted": "2019-10-28",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/115",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03468": {
+   "label": "Lei nº 3.468, de 28 de outubro de 2019",
+   "title": "Dispõe sobre denominação da rua Silvia Maria da Silva.",
+   "kind": "law",
+   "enacted": "2019-10-28",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/116",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03467": {
+   "label": "Lei nº 3.467, de 28 de outubro de 2019",
+   "title": "Dispõe sobre denominação da rua Joseane Márcia da Silva.",
+   "kind": "law",
+   "enacted": "2019-10-28",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/117",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03466": {
+   "label": "Lei nº 3.466, de 25 de outubro de 2019",
+   "title": "Dispõe sobre denominação da Rua Amaro Alves da Silva.",
+   "kind": "law",
+   "enacted": "2019-10-25",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/118",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03465": {
+   "label": "Lei nº 3.465, de 25 de outubro de 2019",
+   "title": "Dispõe sobre denominação da Rua Maria Augusta de Araújo Barbosa.",
+   "kind": "law",
+   "enacted": "2019-10-25",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/119",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03464": {
+   "label": "Lei nº 3.464, de 21 de outubro de 2019",
+   "title": "Dá o nome à rua conhecida como rua da Ladeira, na Granja São Judas Tadeu, próximo a Escola Municipal Amaro Pê Cavalcante, Engenho Castelo, S/Nº, Zona Rural - Cabo de Santo Agostinho, passando a se denominar rua Manoel Teodósio de Carvalho.",
+   "kind": "law",
+   "enacted": "2019-10-21",
+   "published": "2019-11-13",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/120",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2019-03463": {
+   "label": "Lei nº 3.463, de 8 de outubro de 2019",
+   "title": "Cria e regulamenta a Comissão Permanente de Processo Administrativo e de Sindicância, e dá outras providências.",
+   "kind": "law",
+   "enacted": "2019-10-08",
+   "published": "2019-10-14",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/121",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2020-03512",
+   "short": "Lei 3512/2020",
+   "title": "Lei nº 3.512, de 18 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/72",
+   "first_law": "lei-2020-03512",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-20",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/72/3512-20.pdf",
+     "sha256": "1c7c163a8d2cbe4f6519a773b7362dd7a7f60b0575cb58e65092bf4cc35ca017",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.512, DE 18 DE MARÇO DE 2020.\nEmenta: Denomina oficialmente a Praça Edésio Ramos, localizada em Ponte dos Carvalhos e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina oficialmente de Praça Edésio Ramos, a praça conhecida como Praça Dona Zefinha, localizada na rua Enfermeira Dona Zefinha, bairro de Ponte dos Carvalhos, Cabo de Santo Agostinho - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 18 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.512, de 18 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03511",
+   "short": "Lei 3511/2020",
+   "title": "Lei nº 3.511, de 18 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/73",
+   "first_law": "lei-2020-03511",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-20",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/73/3511-20.pdf",
+     "sha256": "be0e9a7ed7bec6d4694d7056c34cb00f182243a35c5d5f7b2b064bd706ec1c11",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.511, DE 18 DE MARÇO DE 2020.\nEmenta: Dá a praça localizada na rua do Porto, bairro de São Francisco, o nome de Praça Benedito Félix da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Dá a praça localizada na rua do Porto, bairro de São Francisco, o nome de Praça Benedito Félix da Silva.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entrará em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 18 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.511, de 18 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03509",
+   "short": "Lei 3509/2020",
+   "title": "Lei nº 3.509, de 16 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/75",
+   "first_law": "lei-2020-03509",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-20",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/75/3509-20.pdf",
+     "sha256": "0d27a418b8ec97cf8ca0228cad18207e8bd3c0ae0c71ff8d12fc031fb5a6c51e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.509, DE 16 DE MARÇO DE 2020.\nEmenta:\nDispõe sobre a proibição da distribuição gratuita ou venda de sacolas plásticas a consumidores em todos os estabelecimentos comerciais do Município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica proibida a distribuição gratuita ou a venda de sacolas plásticas aos consumidores para o acondicionamento e transporte de mercadorias adquiridas em estabelecimentos comerciais no Município do Cabo de Santo Agostinho.\nParágrafo único. Os estabelecimentos comerciais devem estimular o uso de sacolas reutilizáveis, assim consideradas aquelas que sejam confeccionadas com material resistente e que suportem o acondicionamento e transporte de produtos e mercadorias em geral.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2° Os estabelecimentos comerciais de que trata o art. 1º ficam obrigados a afixar placas informativas, com as dimensões de 40 cm X40 cm, junto aos locais de embalagem de produtos e caixas registradoras, com o seguinte teor:\n\"Contribua para preservação dos nossos recursos naturais! Use sacolas reutilizáveis. \"\n"
+      },
+      "art-0003": {
+       "label": "Art. 3°",
+       "kind": "article",
+       "text": "Art. 3° O disposto nos art. 1º e 2º desta Lei deverá ser implementado até 31 de dezembro.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4°",
+       "kind": "article",
+       "text": "Art. 4° O disposto nesta Lei não se aplica:\nAs embalagens originais das mercadorias;\nAs embalagens de produtos alimentícios vendidos a granel; e As embalagens de produtos alimentícios que vertam água.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5°",
+       "kind": "article",
+       "text": "Art. 5° Os fabricantes, distribuidores e estabelecimentos comerciais ficam proibidos de inserir em sacolas plásticas para o acondicionamento e transporte de mercadorias a rotulagem degradáveis, assim como as terminologias oxide-gradáveis, oxibiodegradáveis, foto -degradáveis e biodegradáveis, e mensagens que indiquem suposta vantagem ecológica de tais produtos.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6°",
+       "kind": "article",
+       "text": "Art. 6° O descumprimento das disposições contidas nesta Lei sujeitará o infrator às penalidades previstas na Lei Federal nº 9.605, de 12 de fevereiro de 1998.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7°",
+       "kind": "article",
+       "text": "Art. 7° A fiscalização da aplicação desta Lei será realizada pela Gestão Municipal de Meio Ambiente.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8°",
+       "kind": "article",
+       "text": "Art. 8° As despesas com a execução desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9°",
+       "kind": "article",
+       "text": "Art. 9° Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 16 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.509, de 16 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03505",
+   "short": "Lei 3505/2020",
+   "title": "Lei nº 3.505, de 10 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/79",
+   "first_law": "lei-2020-03505",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/79/3505-20.pdf",
+     "sha256": "3d8e82b7c896afb5cecde262f69e42d9323e668df28581e851a00c143b501b54",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.505, DE 10 DE MARÇO DE 2020.\nEmenta: Declara como patrimônio cultural imaterial do município do Cabo de Santo Agostinho, o \"costume da pesca artesanal do peixe Xaréu, na Praia de Pedra de Xaréu\", e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica declarado como patrimônio cultural imaterial do Município do Cabo de Santo Agostinho o \"costume da pesca artesanal do peixe denominado Xaréu, na localidade da praia de Pedra de Xaréu\".\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º (vetado)\n"
+      },
+      "art-0003": {
+       "label": "Art.3º",
+       "kind": "article",
+       "text": "Art.3º (vetado)\n"
+      },
+      "art-0004": {
+       "label": "Art.4º",
+       "kind": "article",
+       "text": "Art.4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 10 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.505, de 10 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03504",
+   "short": "Lei 3504/2020",
+   "title": "Lei nº 3.504, de 9 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/80",
+   "first_law": "lei-2020-03504",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/80/3504-20.pdf",
+     "sha256": "b39c5ae86b30e8666aec17fcf3a8c51c3cb53363de2320e3977bce44f4606d13",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.504, DE 09 DE MARÇO DE 2020.\nEmenta: Institui no calendário municipal o dia do Pastor Evangélico.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído no calendário do Municipal, a 2ª sexta-feira do mês de agosto, como o Dia Municipal do Pastor Evangélico.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 09 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.504, de 9 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03503",
+   "short": "Lei 3503/2020",
+   "title": "Lei nº 3.503, de 9 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/81",
+   "first_law": "lei-2020-03503",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/81/3503-20.pdf",
+     "sha256": "e43512bf51791363113d01ec18cf717f3d5deb0107d93d6164195ed422bf90e4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.503, DE 09 DE MARÇO DE 2020.\nEmenta: Institui o dia do coveiro no âmbito do Município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o dia 03 de novembro como o Dia do Coveiro no município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Dia Municipal do Coveiro não será considerado feriado municipal.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 09 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.503, de 9 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03502",
+   "short": "Lei 3502/2020",
+   "title": "Lei nº 3.502, de 9 de março de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/82",
+   "first_law": "lei-2020-03502",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-18",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/82/3502-20.pdf",
+     "sha256": "231cdc9b90788eb243bc4b3ff3e38ac5f278543554f5f30760133e451e06afc3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.502, DE 09 DE MARÇO DE 2020.\nEmenta: Dispõe sobre a criação do Programa Bolsa Cidadã, revoga a Lei nº 3.020 de 05 de novembro de 2014 e a Lei nº 3.221 de 11 de julho de 2017 e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica Instituído no âmbito do Município do Cabo de Santo Agostinho/PE, o Programa Bolsa Cidadã, a ser executado sob a coordenação, supervisão e avaliação da Secretaria Municipal de Programas Sociais - SMPROS, para famílias em situação de vulnerabilidade social e/ou situação de risco social e pessoal, e que comprovem residência no município de no mínimo 01 (um) ano.\n§1º O programa será monitorado por comissão formada pelas titulares das gerências de Benefícios Socioassistenciais e Transferência de Renda; Proteção Especial de Média e Alta Complexidade e Proteção Social Básica, nomeada através de portaria a ser expedida pela Secretaria Municipal de Programas Sociais - SMPROS.\n§2º A comissão terá por finalidade a operacionalização e acompanhamento do cumprimento das condicionalidades estabelecidas por esta lei para ingresso e permanência no programa.\n§3º O recadastramento das famílias ocorrerá periodicamente, sendo ao menos a cada 02 (dois) anos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Todas as famílias a serem beneficiadas com o Programa, deverão estar devidamente inscritas no Cadastro Único de Assistência Social - CAD ÚNICO, mantendo-se atualizados seus dados cadastrais e cumprindo as condicionalidades exigidas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O Programa Bolsa Cidadã, criado por esta Lei, tem como objetivos:\nI - Prestar assistência social às famílias do Cabo de Santo Agostinho/PE, que se encontram em situação de vulnerabilidade social e/ou situação de risco social e pessoal, de acordo com o Parecer e Relatório Social efetivado por técnicos sociais da Secretaria Municipal de Programas Sociais;\nII - Ampliar as possibilidades de elevação dos níveis de qualidade de vida e, consequentemente, de melhoria do índice de Desenvolvimento das Famílias no Cabo de Santo Agostinho/PE, por intermédio de transferência de renda;\nIII - Minimizar os índices de evasão e repetência nas Escolas Públicas de Ensino Regular ou Supletivo; envolvendo os dependentes das famílias beneficiárias deste Programa;\nIV - Implementar as formas de incentivo e garantias, para que o cronograma de vacinação das crianças seja regularmente cumprido;\nV - Garantir a participação dos usuários nos equipamentos socioassistenciais do município, a fim de estimular a integração familiar e comunitária;\nVI - Construir mecanismos de monitoramento, participação e avaliação contínua do Programa envolvendo técnicos sociais e beneficiários.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Serão contemplados com a execução do Programa Bolsa Cidadã, por meio de concessão de transferência de renda, famílias residentes no Município do Cabo de Santo Agostinho, que se encontram em situação de vulnerabilidade social e/ou situação de risco social e pessoal, de acordo com relatório e parecer social, inseridos no Cadastro Único da Assistência Social do governo federal, que possuam renda per capita mensal de até ¼ (um quarto) do salário mínimo vigente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º O Programa atenderá até 1.600 (mil e seiscentas) famílias/mês, podendo o Poder Executivo reduzir o número de beneficiários, conforme disponibilidade orçamentária.\n"
+      },
+      "art-0006": {
+       "label": "Art.6º",
+       "kind": "article",
+       "text": "Art.6º O valor do benefício a ser repassado pelo Programa Bolsa Cidadã será de R$ 250,00 (duzentos e cinquenta reais) por família, em situação de extrema pobreza, sendo possível o acúmulo com outros benefícios assistenciais, quer seja municipal, estadual ou federal, respeitando os requisitos dispostos na Lei Orgânica da Assistência Social - LOAS Nº 8.742/1993.\n"
+      },
+      "art-0007": {
+       "label": "Art.7º",
+       "kind": "article",
+       "text": "Art.7º A Secretaria Municipal de Programas Sociais - SMPROS, realizará periodicamente recadastramento de todos os beneficiários, a fim de acompanhar e fiscalizar o preenchimento dos requisitos exigidos por esta Lei, sempre mediante Relatório Social.\n"
+      },
+      "art-0008": {
+       "label": "Art.8º",
+       "kind": "article",
+       "text": "Art.8º O benefício será pago às famílias, mensalmente, por meio de cartão magnético a ser expedido por instituição financeira oficial.\nParágrafo Único. A instituição financeira poderá expedir extratos bancários especificando os valores concedidos pela Prefeitura Municipal do Cabo de Santo Agostinho/PE.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º As famílias beneficiárias do Programa Bolsa Cidadã deverão preencher os requisitos de permanência, que ficarão sujeitas às condicionalidades de educação, saúde e assistência social, sob pena de suspensão e cancelamento do benefício, de acordo com o que preconizam esta Lei e as demais normas regulamentadoras vigentes que permeiam a execução do referido Programa Municipal.\n§1º Nos casos em que o beneficiário tenha dependentes menores de 18 (dezoito) anos, deverá apresentar declaração de frequência escolar de no mínimo 75% (setenta e cinco por cento) e carteira de vacinação atualizada.\n§2º As famílias beneficiárias devem ser referenciadas e acompanhadas através do Serviço de Proteção e Atendimento Integral à Família - PAIF ou demais programas, projetos e serviços socioassistenciais desenvolvidos nos respectivos Centro de Referência da Assistência Social - CRAS de abrangência.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 O prazo de permanência no Programa Bolsa Cidadã será de 2 (dois) anos, podendo ser prorrogado por mais 2 (dois) anos em casos excepcionais, devidamente avaliados pela Secretaria de Programas Sociais - SMPROS, através de Relatório Social fundamentado.\nParágrafo Único. Caso persista a situação de vulnerabilidade e/ou risco social e pessoal mencionados, o benefício poderá ser mantido a fim de garantir o acesso aos mínimos sociais, sempre mediante prévia avaliação e parecer social.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 Os recursos para a realização do Programa Bolsa Cidadã serão consignados na dotação do Órgão Orçamentário da Secretaria Municipal de Programas Sociais - SMPROS, da Unidade Orçamentária do Fundo Municipal de Assistência Social.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 Fica revogada as Leis nº 3.020 de 05 de novembro de 2014 e nº 3.221.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13 Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 09 de março de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.502, de 9 de março de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03501",
+   "short": "Lei 3501/2020",
+   "title": "Lei nº 3.501, de 28 de fevereiro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/83",
+   "first_law": "lei-2020-03501",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/83/3501-20.pdf",
+     "sha256": "278fd92862a5ee69c6a53a8b2409945cf033ac2e7ab9683fa3b1de8988d00ce7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.501, DE 28 DE FEVEREIRO DE 2020.\nEmenta: Dispõe sobre Declaração de Utilidade Pública da Igreja Presbiteriana, localizada em Ponte dos Carvalhos, no município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica declarada de Utilidade Pública a Igreja Presbiteriana de Ponte dos Carvalhos, localizada na Avenida Diomedes Ferreira, nº 416, Ponte dos Carvalhos, Cabo de Santo Agostinho, Pernambuco, CEP - 54.515-070, inscrita no CNPJ sob o nº 01.845.664/0001-14, fundada me 11/04/1982, devidamente registrada sob o nº 373, às fls 86v, no dia 26/12/1996, no cartório do 1º Ofício de Títulos e Documentos Particulares do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de fevereiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.501, de 28 de fevereiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03500",
+   "short": "Lei 3500/2020",
+   "title": "Lei nº 3.500, de 27 de fevereiro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/34",
+   "first_law": "lei-2020-03500",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/34/3500-20.pdf",
+     "sha256": "c6ae28b341c7594fbf471e13400ac9ca19d560b9d54d2793a1c9cf62a1bbf44b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.500, DE 27 DE FEVEREIRO DE 2020.\nEmenta: Dá nome à rua 29, no cruzamento com a rua do Dendê, Charnequinha, passando a se denominar Sebastiana Maria Francisca, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Denomina de Sebastiana Maria Francisca a rua conhecida como rua 29, no cruzamento com a rua do Dendê, Charnequinha, Cabo de Santo Agostinho - PE.\n"
+      },
+      "art-0002": {
+       "label": "Art.2º",
+       "kind": "article",
+       "text": "Art.2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 27 de fevereiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.500, de 27 de fevereiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03499",
+   "short": "Lei 3499/2020",
+   "title": "Lei nº 3.499, de 21 de fevereiro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/84",
+   "first_law": "lei-2020-03499",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/84/3499-20.pdf",
+     "sha256": "43b3f173e6c3ba8a31a7f7581a0f726361cdf26c292b82142ac09d1e4bbc0024",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.499, DE 21 DE FEVEREIRO DE 2020.\nEmenta: Dispõe sobre a criação de cargos de provimento efetivo e vagas no âmbito do Poder Executivo, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Ficam criados, para exercício exclusivo no âmbito do Poder Executivo, os cargos efetivos abaixo discriminados, todos para provimento mediante concurso público de provas, ou de provas e títulos:\nINSTRUTOR DE MÚSICA - INSTRUMENTO - FLAUTA TRANSVERSAL ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE FLAUTA TRANSVERSAL, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - CLARINETE ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE CLARINETE, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - SAXOFONE ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE SAXOFONE, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - TROMPETE ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE TROMPETE, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - TROMBONE ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE TROMBONE, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - TUBA/BOMBARDINO ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE TUBA/BOMBARDINO, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - VIOLÃO ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE VIOLÃO, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS INSTRUTOR DE MÚSICA - INSTRUMENTO - BATERIA ENSINO MÉDIO COMPLETO E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO ORIENTAR ATIVIDADES DE BATERIA, TEORIA MUSICAL APLICADA, PERCEPÇÃO E PRATICA DE CONJUNTO NA ESCOLA MUNICIPAL DE MÚSICA JOSÉ LADISLAU PIMENTEL OU EM OUTROS LOCAIS DETERMINADOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO.\nELABORAR E CUMPRIR PLANOS DE TRABALHO DE ACORDO COM A SUA FUNÇÃO DIANTE DAS PROPOSTAS DA INSTITUIÇÃO QUE ESTIVER LOTADO.\nPARTICIPAR DE CONCERTOS E EVENTOS CULTURAIS PROMOVIDOS PELA REDE MUNICIPAL DE ENSINO.\n150H MENSAIS MÉDICO HEBIATRA SUPERIOR COMPLETO E ESPECIALIZAÇÃO EM PEDIATRIA HEBIATRA.\nPRATICAR TODOS OS ATOS PERTINENTES À MEDICINA NA ÁREA DE PEDIATRIA HEBIATRA E, EM ESPECIAL, PRESCREVER E APLICAR ESPECIALIDADES FARMACÊUTICAS DE USO INTERNO E EXTERNO INDICADOS EM MEDICINA; ATESTAR, NO SETOR DE SUA ATIVIDADE PROFISSIONAL, ESTADOS MÓRBIDOS E OUTROS; ATUAR NA ÁREA DE SUA ESPECIALIDADE; REALIZAR OUTRAS AÇÕES INERENTES À FUNÇÃO.\n20H PEDAGOGO SUPERIOR COMPLETO ACOMPANHAR OS USUÁRIOS, VISANDO MONITORAR O DESENVOLVIMENTO DA APRENDIZAGEM; ELABORAR E EXECUTAR ATIVIDADES DE REFORÇO; ELABORAR JUNTO ÀS FAMÍLIAS/INDIVÍDUOS O PLANO INDIVIDUAL OU FAMILIAR CONSIDERANDO AS ESPECIFICIDADES DE CADA CASO; REALIZAR VISITAS DOMICILIARES E INSTITUCIONAIS; ELABORAR RELATÓRIOS E PARECERES TÉCNICOS E OUTROS DOCUMENTOS FORMAIS;\nREALIZAR ARTICULAÇÃO E ENCAMINHAMENTOS MONITORADOS PARA A REDE SOCIOASSISTENCIAL;\nALIMENTAR REGISTROS E SISTEMAS DE INFORMAÇÃO SOBRE AS AÇÕES DESENVOLVIDAS; PARTICIPAR DAS ATIVIDADES DE PLANEJAMENTO, MONITORAMENTO E AVALIAÇÃO;\nENTRE OUTRAS CORRELATAS.\n40H PSICOPEDAGOGO SUPERIOR COMPLETO EM PSICOPEDAGOGIA OU LICENCIATURA DIVERSAS E ESPECIALIÇÕES EM PSICOPEDAGOGIA.\nFAZER INTERVENÇÃO PSICOPEDAGÓGICA JUNTO AOS PROFESSORES, ESTUDANTES, FAMÍLIAS/ESCOLAS DA REDE MUNICIPAL PARA PROMOVER O DESENVOLVIMENTO NEUROPSICOMOTOR DOS ESTUDANTES COM DEFICIÊNCIAS E DIFICULDADES DE APRENDIZAGEM NOS DIVERSOS NÍVEIS DE ESCOLARIDADES;\nREALIZAR ANAMNESE COM OS PAIS OU RESPONSÁVEIS, PARA CONHECER MELHOR O ALUNO SEGUIR UMA LINHA DE PESQUISA NA CONSTRUÇÃO DE POSSÍVEIS DIAGNÓSTICOS A RESPEITO DAS DIFICULDADES DE APRENDIZAGEM A PARTIR DAS POSSÍVEIS QUEIXAS;\nPROCEDER ENCAMINHAMENTOS AOS PROFISSIONAIS DE SAÚDE DE ACORDO COM AS NECESSIDADES DOS ALUNOS;\nPROMOVER ENCONTROS COM DIRETORES, COORDENADORES, ESTUDANTES E COMUNIDADE ESCOLAR, PARA REALIZAÇÃO DE ESCLARECIMENTO E ENVOLVIMENTO COM A INCLUSÃO DESSE ESTUDANTE NA ESCOLA;\nUTILIZAR METODOLOGIA PSICOPEDAGOGICA CLÍNICA, PARA FACILITAR AVANÇO ESCOLAR DOS ESTUDANTES;\nFAZER ENTREVISTAS, OBSERVAR, ACOMPANHAR E ENTREGAR DEVOLUTIVA DO PROCESSO EDUCACIONAL DESSE ESTUDANTE NO ATENDIMENTO, ÀS UNIDADES ESCOLARES E COORDENAÇÃO DE EDUCAÇÃO ESPECIAL, NA SECRETARIA MUNICIPAL DE EDUCAÇÃO;\nFORMAR GRUPOS DE TRABALHOS, COM MAIS DE UM ESTUDANTE PARA APRENDER A VIVER COLETIVAMENTE, PRINCIPALMENTE OS AUTISTAS;\nASSESSORAR OS DOCENTES EM CASOS DE DIFICULDADES DE APRENDIZAGEM DO ESTUDANTE DOM DEFICIÊNCIA;\nACOMPANHAR O PROCESSO DE INCLUSÃO DO ESTUDANTE COM ATENDIMENTO PSICOPEDAGÓGICO, NAS UNIDADES ESCOLARES;\nFAZER AVALIAÇÃO PSICOPEGAGÓGICA DE APRENDIZAGEM DOS ESTUDANTES BIMESTRAMENTE.\n40H PROFESSOR DE EDUCAÇÃO ESPECIAL- BRAILLE ENSINO SUPERIOR COMPLETO EM PEDAGOGIA OU MAGISTÉRIO E CURSO DE BRAILLE COM CARGA HORÁRIA MÍNIMA DE HORAS.\nREALIZAR TRANSCRIÇÃO DE DOCUMENTOS E MATERIAL DIDÁTICO DO SISTEMA CONVENCIONAL (ESCRITA EM TINTA) PARA O SISTEMA BRAILLE E VICE E VERSA; ENSINAR O SISTEMA BRAILLE (LEITURA, ESCRITA E CÁLCULO), ASSIM COMO ORIENTAÇÃO ESPACIAL E MOBILIDADE AOS ESTUDANTES CEGOS;\nPRODUZIR RECURSOS PEDAGÓGICOS ADAPTADOS ÀS NECESSIDADES ESPECÍFICAS DOS ESTUDANTES;\nCONTRIBUIR PARA ELABORAÇÃO DE PARECERES AVALIATIVOS DOS ESTUDANTES;\nPARTICIPAR DE FORMAÇÕES CONTINUADAS E EM SERVIÇO, ALÉM DE ENCONTROS PEDAGÓGICOS TAIS COMO REUNIÕES DE PAIS, REUNIÕES DE PLANEJAMENTO E ELABORAÇÃO DO PROJETO POLÍTICO PEDAGÓGICO E CONSELHOS DE CLASSE; ELABORAR E CUMPRIR PLANO DE AULA, A PARTIR DO PLANO DE TRABALHO DO PROFESSOR REGENTE 150H PROFESSOR DE EDUCAÇÃO ESPECIAL -SALA DE RECURSOS MULTIFUNCIONAIS (SEM) GRADUAÇÃO EM PEDAGOGIA;\nE ESPECIALIZAÇÃO EM EDUCAÇÃO ESPECIAL. ART.\n12 DA RESOLUÇÃO CNE/CEB Nº 04/2009.\nIDENTIFICAR, ELABORAR, PRODUZIR E ORGANIZAR SERVIÇOS, RECURSOS PEDAGÓGICOS DE ACESSIBILIDADE E ESTRATÉGIAS CONSIDERANDO AS NECESSIDADES ESPECÍFICAS DOS ESTUDANTES DA EDUCAÇÃO ESPECIAL;\nELABORAR E EXECUTAR PLANO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO AEE, AVALIANDO A FUNCIONALIDADE E APLICABILIDADE DOS RECURSOS PEDAGÓGICOS E DE ACESSIBILIDADE;\nORGANIZAR O TIPO E O NÚMERO DE ATENDIMENTO AOS ESTUDANTES NA SALA DE RECURSOS MULTIFUNCIONAIS;\nACOMPANHAR A FUNCIONALIDADE E A APLICABILIDADE DOS RECURSOS PEDAGÓGICOS E DE ACESSIBILIDADE NA SALA DE AULA COMUM DO ENSINO REGULAR, BEM COMO EM OUTROS AMBIENTES;\n150H ESTABELECER PARCERIAS COM AS ÁREAS INTERSETORIAIS NA ELABORAÇÃO DE ESTRATÉGIAS E NA DISPONIBILIZAÇÃO DE RECURSOS E DE ACESSIBILIDADE;\nORIENTAR PROFESSORES E FAMÍLIAS SOBRE OS RECURSOS PEDAGÓGICOS E DE ACESSIBILIDADE UTILIZADOS PELO(A) ESTUDANTE;\nENSINAR E USAR A TECNOLOGIA ASSISTIVA DE FORMA A AMPLIAR HABILIDADES FUNCIONAIS DOS ESTUDANTES, PROMOVENDO AUTONOMIA E A PARTICIPAÇÃO;\nESTABELECER ARTICULAÇÃO COM OS (AS) PROFESSORES (AS) DA SALA DE AULA COMUM, VISANDO À DISPONIBILIZAÇÃO DOS SERVIÇOS, DOS RECURSOS PEDAGÓGICOS E DE ACESSIBILIDADE E DAS ESTRATÉGIAS QUE PROMOVEM A PARTICIPAÇÃO DOS ESTUDANTES GESTOR SOCIAL ENSINO SUPERIOR COMPLETO EM SOCIOLOGIA OU CIENCIAS SOCIAIS;\nREALIZAR PESQUISAS TEÓRICA E DE CAMPO, DIAGNÓSTICOS, PROGNÓSTICOS, TRABALHOS, PLANOS, PROGRAMAS E PROJETOS ATINENTES À REALIDADE SOCIAL; SUBSIDIAR A GERÊNCIA DE DIREITOS HUMANOS ATRAVÉS DE ORIENTAÇÃO E INFORMAÇÕES PERTINENTES AOS SEGMENTOS SOCIAIS:\nIGUALDADE RACIAL, COMUNIDADES TRADICIONAIS, LGBT, PESSOA IDOSA, PESSOA COM DEFICIÊNCIA;\nPARTICIPAR DE ATIVIDADES DE PLANEJAMENTO, MONITORAMENTO E AVALIAÇÃO; PARTICIPAR DAS INSTÂNCIAS DE CONTROLE SOCIAL;\nEMITIR RELATÓRIOS E PARECERES TÉCNICOS;\nENTRE OUTRAS ATIVIDADES CORRELATAS.\n40H TÉCNICO AMBIENTAL ENSINO MÉDIO COMPLETO E CURSO TÉCNICO EM MEIO AMBIENTE E REGISTRO NO CONSELHO PROFISSIONAL ESPECÍFICO APLICAR METODOLOGIAS PARA MINIMIZAR IMPACTOS AMBIENTAIS, INCLUSIVE EDUCAÇÃO AMBIENTAL;\nAPLICAR PARÂMETROS ANÁLITICOS DE QUALIDADE DO AR, ÁGUA E SOLO, BEM COMO DA POLUIÇÃO SONORA E VISUAL; ANALISAR OS PARAMETROS DE QUALIDADE AMBIENTAL;\nPARTICIPAR DO PLANEJAMENTO, IMPLEMENTAÇÃO E MANUTENÇAO DO SISTEMA DE GESTÃO AMBIENTAL;PARTICIPAR DA ELABORAÇÃO DE LICENCIAMENTO AMBIENTAL PARA REFORMA OU INSTALAÇÃO DE NOVOS EQUIPAMENTOS; COLETAR DADOS E ACOMPANHAR O ENGENHEIRO DE MEIO AMBIENTE EM: AUTORIZAÇÃO AMBIENTAL DE FUNCIONAMENTO, LICENÇAS E FORMULÁRIO INTEGRADO DE CARACTERIZAÇÃO DE EMPEENDIMENTO (FCEI); PARTICIPAR DA ELABORAÇÃO DE RELATORIOS, DO PLANO DE CONTROLE AMBIENTAL (PCA) DE QUALQUER ESTABELECIMENTO CUJA ATIVIDADE CRIA PASSIVO AMBIENTAL, DO RELATÓRIO DE CONTROLE AMBIENTAL (RCA) E DO ESTUDO/RELATORIO DE IMPACTO AMBIENTAL (EIA/ RIMA) 40H\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A investidura nos cargos efetivos de que trata o art. 1º desta Lei dar-se-á por meio de concurso público de provas ou de provas e títulos, exigindo-se curso de graduação em nível superior ou certificado de conclusão de ensino médio, conforme o nível do cargo, e observada a legislação aplicável.\n§ 1º O concurso público observará o disposto em edital, devendo ser constituído de prova escrita e podendo, ainda, incluir provas orais e avaliação de títulos.\n§ 2º O concurso público referido no caput deste artigo poderá ser realizado por áreas de especialização, organizado em uma ou mais fases, incluindo, se for o caso, curso de formação, conforme dispuser o edital de abertura do certame, observada a legislação pertinente.\n§ 3º O edital definirá as características de cada etapa do concurso público, os critérios eliminatórios e classificatórios, bem como eventuais restrições e condicionantes.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º As despesas decorrentes da execução desta Lei correrão por conta das dotações próprias do orçamento vigente, suplementadas, se necessário, nos limites legais, obedecidas as recomendações da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 21 de fevereiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.499, de 21 de fevereiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03498",
+   "short": "Lei 3498/2020",
+   "title": "Lei nº 3.498, de 21 de fevereiro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/85",
+   "first_law": "lei-2020-03498",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-10",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/85/3498-20.pdf",
+     "sha256": "61eba92c4bf042895301358e92193163ff81a761fa60b6bdfedcd291a5af3dda",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.498, DE 21 DE FEVEREIRO DE 2020 Ementa: Dispõe sobre a ampliação no número de vagas de cargo comissionado e cria o cargo de visitador no âmbito da Assistência Social do Município do Cabo de Santo Agostinho, e dá outras providências O Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. Fica instituído, para o exercício exclusivo no âmbito do Poder Executivo, o cargo de provimento em comissão no Programa Federal Criança Feliz, nas seguintes disposições:\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. Fica instituído, para o exercício exclusivo no âmbito do Poder Executivo, o cargo de visitador para o Programa Federal Criança Feliz, nas seguintes disposições:\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Os ocupantes dos cargos criados nos artigos anteriores deverão obedecer os seguintes requisitos:\nI - O Coordenador deverá possuir nível superior, preferencialmente, nas áreas de Psicologia, Assistência Social, Pedagogia, Terapia Ocupacional e terá as seguintes atribuições:\narticular-se com as diferentes áreas para a instituição e composição do Comitê Gestor e do Grupo Técnico Municipal e apoiar seus trabalhos;\ncoordenar procedimentos para regulamentação do programa em seu âmbito;\ndisponibilizar orientações e outros materiais sobre o programa adicionais àqueles disponibilizados pela Coordenação Nacional e Estadual;\nmanter permanente articulação com as áreas que integram o Criança Feliz em âmbito local, com Comitê Gestor e com o Grupo Técnico Municipal, de modo a assegurar alinhamento e convergência de esforços;\nmanter articulação com o Comitê Gestor Municipal visando a elaboração do Plano de Ação do Programa Criança Feliz em seu âmbito;\ncoordenar a integração entre as diferentes áreas que compõem o programa, visando a implantação do Plano de Ação e o monitoramento das ações de responsabilidade do Município;\narticular-se com a Gestão Municipal da Assistência Social e demais áreas que integram o programa em âmbito local para a realização de seminários intersetoriais e outras ações de mobilização;\ndivulgar o Criança Feliz em âmbito local para a rede e para as famílias;\nmobilizar o debate intersetorial e a sensibilização de diferentes setores para participação e apoio ao programa, inclusive gestores municipais, conselhos setoriais e de direitos, coordenadores do Cadastro Único e do Bolsa Família e outros;\nacompanhar a implementação das ações do programa de sua responsabilidade, considerando, dentre outros aspectos, as orientações, protocolos e referências metodológicas para a elaboração do Plano de Ação disponibilizadas pela Coordenação Nacional;\ncoordenar a realização de diagnóstico local sobre a Primeira Infância, com informações de diferentes políticas e complementando as que versem sobre o público prioritário;\napoiar o processo de territorialização das famílias que compõem o público prioritário das visitas domiciliares, apoiar os trabalhos do Comitê Gestor e a busca ativa;\narticular com a Gestão da Assistência Social a composição da equipe das visitas domiciliares e sua participação nas ações de capacitação e educação permanentes desenvolvidas pelo Estado/União;\napoiar a participação dos visitadores nas ações desenvolvidas pelo Estado para a capacitação dos mesmos;\nPlanejar, em articulação com o Comitê Gestor, ações complementares de capacitação e de educação permanente;\nAssegurar o registro das visitas domiciliares e implantar ações de monitoramento do Programa de acordo com diretrizes nacionais.\nII - Os visitadores deverão possuir nível médio, nas áreas de educação social/orientação social e/ou cuidador social, ou nível superior, conforme a Resolução do CNAS nº 9/2014 e a Resolução do CNAS nº 17/2011, respectivamente. Possuindo as seguintes atribuições:\nObservar os protocolos de visitação e fazer os devidos registros das informações acerca das atividades desenvolvidas;\nConsultar e recorrer ao coordenador sempre que necessário;\nRegistrar as visitas em formulário próprio;\nIdentificar e discutir com o coordenador demandas e situações que requeiram encaminhamentos para a rede, visando sua efetivação (como educação, cultura, justiça, saúde ou assistência social).\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. A criação de tais cargos atende as atribuições que competem ao município e que estão previstas no art. 6º, inciso III, da Resolução CNAS nº 19, de 24 de novembro de 2016, Resolução esta que institui o Programa Primeira Infância no SUAS, que corresponde à participação da política de assistência social no Programa Criança Feliz.\nParágrafo único. A criação destes cargos responde à nova realidade administrativa, gerando a necessidade de atuação do profissional dessa área em busca da melhoria contínua da prestação do serviço público.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. Os cargos de que trata o art. 2º desta Lei serão alocados na Secretaria Municipal de Programa Sociais - SMPROS e a investidura dos mesmos dar-se-á por meio de Portaria.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. As despesas decorrentes para pagamento dos profissionais que tratam esta Lei correrão por conta das dotações federais do orçamento vigente, suplementadas, se necessário, nos limites legais, obedecidas as recomendações da Lei Complementar Federal nº 101, de 04 de maio de 2000.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista em 21 de fevereiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.498, de 21 de fevereiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03496",
+   "short": "Lei 3496/2020",
+   "title": "Lei nº 3.496, de 20 de fevereiro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/87",
+   "first_law": "lei-2020-03496",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/87/3496-20.pdf",
+     "sha256": "5064a4a763c1804b077df7177388a99c2c95d9809878a62d2ab5787346b3f405",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.496, DE 20 DE FEVEREIRO DE 2020.\nEmenta: Institui o \"Dia do Sim\" no âmbito do Município do Cabo de Santo Agostinho, autoriza a celebração de convênio e parceria para realização do casamento, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica instituído o Projeto denominado Dia do Sim, a ser realizado anualmente, nos meses de junho e dezembro.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Executivo Municipal poderá celebrar convênios, parcerias e outros instrumentos jurídicos previstos em lei, com os Cartórios de Registro Civil, com o Poder Judiciário, com a Defensoria Pública e outras instituições de direito público, a fim de viabilização do Casamento Comunitário.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para participar do casamento civil, os casais interessados deverão se inscrever, atentando Edital a ser publicado anualmente.\nParágrafo Único - O casal deverá preencher os seguintes requisitos:\nI - ser residente no município do Cabo de Santo Agostinho;\nII - comprovar situação de baixa renda;\nIII - estar em conformidade com a Lei nº 10.406, de 10 de janeiro de 2002 - Código Civil - no tocante à capacidade, habilitação e casamento, bem como cumprir os requisitos previstos no Art. 1.512, Parágrafo Único, da mesma Lei.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Não haverá custos para os nubentes, nos termos do\nArtigo 1.512, Parágrafo Único, do Código Civil, que assegura a habilitação para o casamento, o registro e a primeira certidão, isentos de selos, emolumentos e custas para pessoas que apresentem declaração de hipossuficiência econômica.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Suprimido.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Decreto do Executivo regulamentará esta Lei, no que for necessário, no prazo de 30 (trinta) dias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 20 de fevereiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.496, de 20 de fevereiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2020-03495",
+   "short": "Lei 3495/2020",
+   "title": "Lei nº 3.495, de 20 de fevereiro de 2020",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/88",
+   "first_law": "lei-2020-03495",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2020-03-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2020/88/3495-20.pdf",
+     "sha256": "a3f08b6ae9b6738621a11c8cce70f437a81dac38a3a65ea35e4298b136f22eb4",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.495, DE 20 DE FEVEREIRO DE 2020.\nEmenta: Dispõe sobre a criação do Programa Municipal Mãe Feliz e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I - DOS OBJETIVOS\nArt. 1º. Fica instituído o Programa Municipal Mãe Feliz em conformidade com a Lei Municipal 2.335 de 06 de junho de 2006, com a finalidade de promover o acesso das mulheres em estado gravídico-puerperal, em situação de vulnerabilidade e/ou risco sociais, às políticas públicas de assistência social, a fim de melhorar a qualidade de vida da família beneficiária.\nParágrafo único. O Programa constante no caput deste artigo será executado pela Secretaria Municipal de Programas Sociais que deverá garantir as condições necessárias para a realização das ações planejadas.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. O Programa Municipal Mãe Feliz possui os seguintes objetivos:\nI - promover o acesso das gestantes residentes no município do Cabo de Santo Agostinho às políticas públicas, apresentando mecanismos e proporcionando qualidade de vida às mulheres e suas famílias;\nII - articular, formular e executar ações que promovam a redução da mortalidade materna e infantil no Município do Cabo de Santo Agostinho;\nIII - promover ações integrais e humanizadas à mulher durante o ciclo gravídico-puerperal;\nIV - fortalecer os vínculos entre mãe e filhos(as) por intermédio das ações planejadas da Gerência de Proteção Social Básica;\nV - fortalecer a segurança alimentar e nutricional das gestantes cadastradas no Programa e de suas famílias por meio de ações de educação alimentar e da articulação de programas governamentais e não-governamentais na área de assistência social.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## CAPÍTULO II - DAS BENEFICIÁRIAS E DO CADASTRAMENTO\nArt. 3º. O Programa Mãe Feliz destina-se às gestantes residentes no Município do Cabo de Santo Agostinho, usuárias do Sistema Único de Assistência Social - SUAS.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As beneficiárias do Programa deverão estar cadastradas no Cadastro Único do Governo Federal - CADÚnico.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "## CAPÍTULO III - DOS SERVIÇOS E AÇÕES DO PROGRAMA\nArt. 5º. As mulheres cadastradas no Programa serão beneficiadas com as seguintes ações e benefícios:\nI - acompanhamento psicossocial à gestante;\nII - educação em segurança alimentar e nutricional;\nIII - fornecimento de kit enxoval básico para o recém-nascido.\nIV - oferta de cesta básica de gêneros alimentícios a partir do sexto mês de gestação e, após o nascimento, até o sexto mês de vida da criança;\nV - oferta de vale-transporte à gestante para acesso aos grupos nos Centros de Referência de Assistência Social - CRAS.\n§ 1º. As gestantes cadastradas no Programa serão beneficiadas com o kit enxoval, que trata o inciso III do caput deste artigo, ao final da gestação;\n§ 2º. A oferta de que trata o inciso IV será promovida mediante avaliação psicossocial e nutricional.\n§ 3º. A oferta de vale-transporte de que trata o inciso V será promovida pela Secretaria Municipal de Programas Sociais.\n§ 4º. A concessão de vale-transporte ocorrerá após a comprovação, por meio de relatório social, da impossibilidade de deslocamento até os CRAS, devido à vulnerabilidade e/ou risco social enfrentados pela gestante.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "## CAPÍTULO IV - DAS ATRIBUIÇÕES DOS ÓRGÃOS MUNICIPAIS\nArt. 6º. Para o desenvolvimento e monitoramento das atividades do Programa Municipal Mãe Feliz deverá ser constituído um Grupo Gestor composto pelos representantes das gerências de Benefícios Socioassistenciais e Transferência de Renda, de Proteção Social Básica e de Proteção Social Especial de Média e Alta Complexidade da Secretaria Municipal de Programas Sociais - SMPROS.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. Compete ao Grupo Gestor do Programa Municipal Mãe Feliz:\nI - gerir, coordenar e monitorar o Programa Municipal Mãe Feliz;\nII - realizar articulações no âmbito municipal, a fim de viabilizar os objetivos do Programa;\nIII - definir estratégias para garantir o ingresso e a permanência das gestantes e seus familiares no programa e nas políticas públicas Socioassistenciais;\nIV - prestar informações ao Governo Municipal sobre os resultados da execução e do acompanhamento do Programa.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "## CAPÍTULO V - DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS\nArt. 8º. O ingresso ao Programa acontecerá por demanda espontânea proveniente do atendimento na sede da Secretaria Municipal de Programa Sociais e dos Centros de Referência de Assistência Social - CRAS do Município.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. O Programa será executado a partir da realização de encontros mensais com as gestantes, cujos temas serão de cunho socioeducativo, trabalhando temáticas que privilegiem a troca de experiências e o sentimento de pertencimento em relação ao respectivo grupo social.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10. A equipe social deverá realizar visitas domiciliares para conhecer e acompanhar a realidade familiar das gestantes.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11. Durante o processo de acompanhamento, as gestantes serão encaminhadas à rede socioassistencial para atendimentos diversos.\nParágrafo único. Esses encaminhamentos deverão apresentar contra-referência.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12. Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 20 de fevereiro de 2020.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.495, de 20 de fevereiro de 2020; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03492",
+   "short": "Lei 3492/2019",
+   "title": "Lei nº 3.492, de 27 de dezembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/92",
+   "first_law": "lei-2019-03492",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-31",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/92/3492-19.pdf",
+     "sha256": "2ea7bda4933108149c86c967e3d7e1f5bb3bd21ee06f7cc38d35870c61c407ba",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.492 DE 27 DE DEZEMBRO DE 2019.\nEmenta: Dispõe sobre a implantação de um programa de políticas públicas visando a proteção dos direitos da pessoa com Transtorno do Espectro Autista (TEA), no Município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Autoriza a implantação de um Programa de Política Municipal de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista (TEA), no âmbito do Município do Cabo de Santo Agostinho.\n§1º. Para os efeitos desta Lei é considerada pessoa com transtorno do espectro autista aquela portadora de síndrome clínica caracterizada na forma dos seguintes incisos I ou II:\nI - deficiência persistente e clinicamente significativa da comunicação e de interação sociais, manifestada por deficiência marcada de comunicação verbal e não verbal usada para interação social; ausência de reciprocidade social; falência em desenvolver e manter relações apropriadas ao seu nível de desenvolvimento;\nII - padrões restritivos e repetitivos de comportamentos, interesses e atividades, manifestados por comportamentos motores ou verbais estereotipados ou por comportamentos sensoriais incomuns, excessiva aderência e rotinas e padrões de comportamento ritualizados;\ninteresses restritos e fixos.\n§2º - A pessoa com transtorno do espectro autista é considerada pessoa com deficiência, para todos os efeitos legais.\n§3º - A pessoa com Transtorno do Espectro Autista não será submetida a tratamento desumano ou degradante, não será privada de sua liberdade ou do convívio familiar, bem como não sofrerá discriminação por motivo de deficiência.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O Município do Cabo de Santo Agostinho deverá implementar um Programa de Política Municipal de Proteção dos Direitos da Pessoa com Transtorno do Espectro Autista em Observância, obrigatoriamente, às exigências da Lei Federal nº 12.764, de 27 de dezembro de 2012.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º São direitos da pessoa com Transtorno do Espectro Autista aqueles assegurados pela Constituição Federal e pelo art. 3º, da Lei Federal nº 12.764, de 27 de dezembro de 2012.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Para o fiel cumprimento da implementação da Política Municipal dos Direitos das Pessoas com Transtorno do Espectro Autista, fica o Poder Executivo autorizado a firmar convênios com pessoas jurídicas de direito privado, desde que especializadas no atendimento às pessoas com Transtorno do Espectro Autista.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Fica instituído, no âmbito do Município do Cabo de Santo Agostinho, o Dia Municipal da Conscientização do Autismo a ser comemorado no dia 02 abril.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 27 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.492, de 27 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03491",
+   "short": "Lei 3491/2019",
+   "title": "Lei nº 3.491, de 12 de dezembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/93",
+   "first_law": "lei-2019-03491",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-12-16",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/93/3491-19.pdf",
+     "sha256": "4f68203b1bdb0b1944e4748cbf191310ba166accfaefd5d3a13c2e32ff75c8ee",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.491 DE 12 DE DEZEMBRO DE 2019.\nEmenta: Regulamenta a concessão de auxílio transporte para os servidores efetivos do Poder Legislativo Municipal.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º Fica instituído o auxílio transporte aos servidores efetivos da Câmara Municipal do Cabo de Santo Agostinho, no valor correspondente ao gasto com os deslocamentos, mediante pagamento mensal, a ser incluído em folha.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O valor do auxílio transporte, de que trata esta Lei, será atualizado no percentual do aumento das passagens, sempre que houver o reajuste, e será calculado de acordo com o valor necessário aos deslocamentos do servidor, nos percursos residência-trabalho e vice-versa, de acordo o endereço fornecido ao departamento de pessoal e constante no cadastro do servidor.\nParágrafo único. O Poder Legislativo Municipal do Cabo de Santo Agostinho participará dos gastos de deslocamento do servidor com a ajuda de custo equivalente à parcela que exceder a 3% (três por cento) de seu salário básico.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O auxílio transporte instituído por esta Lei:\n§1º não tem natureza salarial ou remuneratória;\n§2º não se incorporará, para quaisquer efeitos, aos vencimentos ou proventos, bem como sobre ele não incidirá vantagem alguma a que faça jus o servidor;\n§3º Não será acumulável, sob qualquer forma, para cálculo simultâneo como os que importem em acréscimo de outra vantagem em pecúnia, como diárias, ajuda de custo, verbas indenizatórias, etc;\n§4º no mês em que houver acúmulo com as vantagens previstas no § 3º deste artigo, o pagamento será feito de forma proporcional aos dias em que não incidirem as vantagens previstas no parágrafo anterior;\n§5º é vedado seu pagamento nas licenças, afastamentos, e nas férias;\n§6º no mês em que houver licença ou afastamento em prazo menor que 30 dias, o pagamento será feito de forma proporcional aos dias trabalhados;\n§7º não será computado para efeito de décimo terceiro salário;\n§8º não constituirá base de cálculo das contribuições ao Regime Próprio de Previdência Social do Município do Cabo de Santo Agostinho - Caboprev.\n§9º Não será concedido ao servidor efetivo que estiver ocupando cargo comissionado ou função comissionada.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 12 de dezembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.491, de 12 de dezembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03490",
+   "short": "Lei 3490/2019",
+   "title": "Lei nº 3.490, de 26 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/94",
+   "first_law": "lei-2019-03490",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/94/3490-19.pdf",
+     "sha256": "8a3d0fab4ba45a1a6d046d86d6b768b110286487959e29ce983099dc27e77247",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.490 DE 26 DE NOVEMBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua Maria Lucas da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua Maria Lucas da Silva, a via atualmente conhecida como Rua Dez, localizada no bairro do Malaquias, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 26 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.490, de 26 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03488",
+   "short": "Lei 3488/2019",
+   "title": "Lei nº 3.488, de 26 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/96",
+   "first_law": "lei-2019-03488",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/96/3488-19.pdf",
+     "sha256": "c04afd0cde09b43810a477de9c4e20c68daea4f753dfee21330dbb1003978e9f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.488 DE 26 DE NOVEMBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua Gerson Luiz Lopes.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua Gerson Luiz Lopes, a via atualmente conhecida como Rua Onze, localizada no bairro do Malaquias, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 26 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.488, de 26 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03487",
+   "short": "Lei 3487/2019",
+   "title": "Lei nº 3.487, de 7 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/97",
+   "first_law": "lei-2019-03487",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-28",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/97/3487-19.pdf",
+     "sha256": "23bcfeb2a7300cefa7312b25988d30c33ea38f67c86d41a2efe6438d3518bf1f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.487 DE 07 DE NOVEMBRO DE 2019.\nEmenta: Dispõe sobre a obrigatoriedade da Unidade de Vigilância de Zoonoses disponibilizar cadastros para feiras de adoção \"on line\" no Cabo de Santo Agostinho\".\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica obrigada a Unidade de Vigilância de Zoonoses a disponibilizar fotos e histórico de todos os animais recolhidos em suas dependências para criação de feira \"on line\", permanente no Município.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Compete Unidade de Vigilância de Zoonoses divulgação do site para as doações dos animais, assim como a divulgação de posse responsável\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica permitida, a Unidade de Vigilância de Zoonoses, a utilização de parcerias com outros sites, disponibilizando as fichas de cadastro dos animais recolhidos no Município, para divulgação da feira de adoção.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 07 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.487, de 7 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03486",
+   "short": "Lei 3486/2019",
+   "title": "Lei nº 3.486, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/98",
+   "first_law": "lei-2019-03486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/98/3486-19.pdf",
+     "sha256": "52ae7ff2742b405472e75449c1b1b036c30f1be0e608ad98f27c9bb406b9bdd2",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.486 DE 05 DE NOVEMBRO DE 2019.\nEmenta: Autoriza a implantação de sistemas de alarme e monitoramento eletrônico nas escolas municipais do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica autorizada a instalação de alarme e monitoramento eletrônico nas escolas de rede municipal de ensino no Cabo de Santo Agostinho com utilização de Câmeras de Segurança.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Cada unidade escolar deverá ter no mínimo três câmeras de segurança com recursos de gravação que registrem permanentemente as suas áreas externas, áreas de acesso e principais instalações internas.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Fica a Secretaria de Defesa Social do Município autorizada a desenvolver conjuntamente com a Secretaria de Educação os estudos preliminares, projeto, proposta final e plano de execução.\nParágrafo único. O projeto deve ser implantado prioritariamente nas unidades onde foram constatados os maiores índices de violência, assaltos e arrombamentos\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.486, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03485",
+   "short": "Lei 3485/2019",
+   "title": "Lei nº 3.485, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/99",
+   "first_law": "lei-2019-03485",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-05",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/99/3485-19.pdf",
+     "sha256": "6c2e7442971fd011b32ca80d253f15f769cd0b93b67c9d6c48afb9f8ace17afe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.485 DE 05 DE NOVEMBRO DE 2019.\nEmenta: Dispõe sobre a distribuição gratuita de exemplares do Estatuto da Criança em toda a rede municipal de saúde do município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Ficam as maternidades públicas do Município do Cabo de Santo Agostinho obrigadas a disponibilizar gratuitamente, uma versão imprensa e atualizada do Estatuto da Criança e do Adolescente - Lei Federal nº 8.069, de 13 de julho de 1990, para o familiar responsável que for realizar o registro da criança.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º O exemplar impresso deve ser disponibilizado para o familiar ou responsável que acompanhar o recém-nascido.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A entrega do ECA deve ser realizada no momento da alta hospitalar, acompanhado da Declaração de Nascido Vivo, documento de identidade provisória, aceita em todo território nacional.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.485, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03484",
+   "short": "Lei 3484/2019",
+   "title": "Lei nº 3.484, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/100",
+   "first_law": "lei-2019-03484",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-14",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/100/3484-19.pdf",
+     "sha256": "061e113cf1335cdb69157e73422598dbfaeab0db5f21cc8d46f3a0d7b6c3fdab",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.484 DE 05 DE NOVEMBRO DE 2019.\nEmenta:\nDispõe sobre a criação de ciclovias/ciclofaixas localizadas nas principais avenidas do Município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Autoriza a denominação de ciclovias/ciclofaixas no Município do Cabo de Santo Agostinho.\n§1º Entende-se por ciclovias a pista de uso exclusivo de bicicletas e outros ciclos, com segregação física do tráfego lindeira motorizado ou não motorizado, com sinalização viária, podendo ter piso diferenciado no mesmo plano da pista de rolamento ou no nível da calçada.\n§2º Entende-se por ciclofaixas a faixa de rolamento de uso exclusivo à circulação de ciclos, com segregação visual do tráfego lindeiro, podendo ter piso diferenciado no mesmo plano da pista de rolamento.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º (vetado)\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.484, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03483",
+   "short": "Lei 3483/2019",
+   "title": "Lei nº 3.483, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/101",
+   "first_law": "lei-2019-03483",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/101/3483-19.pdf",
+     "sha256": "aa841128af2ffcec3cce50ca0a96d55ebffb44ccc86d13ef759d37dd2bdaa798",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.483 DE 05 DE NOVEMBRO DE 2019.\nEmenta: Dispõe sobre a concessão de meia-entrada para radialistas, jornalistas e publicitários em estabelecimentos e eventos culturais, esportivos, de lazer e entretenimento no âmbito do município do Cabo de Santo Agostinho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Torna assegurado o pagamento de 50% do valor realmente cobrado pelo ingresso nas casas de eventos, de espetáculos teatrais, musicais, circenses, de exibição cinematográfica, de eventos culturais, artísticos e de lazer, praças desportivas e similares, aos radialistas, jornalistas e publicitários.\nParágrafo único. A meia-entrada corresponderá sempre à metade do valor do ingresso cobrado, ainda que, sobre seu preço, incidam descontos em atividades promocionais.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Consideram-se casas de eventos, para efeitos desta Lei, os estabelecimentos que realizarem espetáculos musicais, artísticos, circenses, teatrais, cinematográficos, atividades sociais, recreativas e quaisquer outras que proporcionam lazer, cultura e entretenimento, inclusive, aquelas contempladas no art. 1º desta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A prova da condição prevista no artigo 1º para o recebimento do benefício será a apresentação do registro profissional emitido pelo Ministério do Trabalho ou sindicato a que estão submetidas as referidas classes.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.483, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03482",
+   "short": "Lei 3482/2019",
+   "title": "Lei nº 3.482, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/102",
+   "first_law": "lei-2019-03482",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/102/3482-19.pdf",
+     "sha256": "784b90895d2a20927633caf7a306c1c3d6ee59e723b2254a3e5194d03711b6fe",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.482 DE 05 DE NOVEMBRO DE 2019.\nEmenta: Declara de Utilidade Pública a Associação de Moradores do bairro do Malaquias.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica declarada de Utilidade Pública Municipal a Associação dos Moradores do bairro do Malaquias, devidamente constituída em 18 de abril de 1986, situada a rua Quatro, 39, Malaquias, Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.482, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03481",
+   "short": "Lei 3481/2019",
+   "title": "Lei nº 3.481, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/103",
+   "first_law": "lei-2019-03481",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/103/3481-19.pdf",
+     "sha256": "7addf528293b85def021236d9b6764c983d3d0ccd537ec1ec2133a4d0df7aa62",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.481 DE 05 DE NOVEMBRO DE 2019.\nEmenta: Institui no Município do Cabo de Santo Agostinho o direito das pessoas com Transtorno do Espectro Autista utilizarem as vagas de estacionamento destinadas a veículos que transportem pessoas com deficiência ou com deficiência ou com dificuldade de locomoção, de acordo com o artigo 47 da Lei Federal nº 13.146, de 6 de julho de 2015, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituído no Município do Cabo de Santo Agostinho o direito das pessoas com Transtorno do Espectro Autista de utilizarem as vagas de estacionamento destinadas a veículos que transportem pessoas com deficiência ou com dificuldade de locomoção, de acordo com o artigo 47 da Lei Federal nº 13.146, de 6 de julho de 2015.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Para os fins desta Lei são estabelecidas as seguintes definições:\n§1º Pessoa com mobilidade reduzida: aquela que tenha, por qualquer motivo, dificuldade de movimentação, permanente ou temporária, gerando redução efetiva da coordenação motora ou da percepção, incluindo idoso, gestante, lactante, pessoa com criança de colo e obeso, conforme dispõe o artigo 3º, inciso IX, da Lei Federal nº 13.146, de julho de 2015.\n§2º Pessoa com Transtorno do Espectro Autista: aquela portadora de síndrome clínica caracterizada na forma dos seguintes incisos I ou II, conforme preconiza o §1º da Lei Federal nº 12.764, de 27 de dezembro de 2012:\ndeficiência persistente e clinicamente significativa da comunicação e da interação social, manifestada por deficiência marcada de comunicação verbal e não verbal usada para interação social; ausência de reciprocidade social; falência em desenvolver e manter relações apropriadas ao seu nível de desenvolvimento; e padrões restritivos e repetitivos de comportamentos, interesses e atividades, manifestadas por comportamentos motores ou verbais estereotipados ou por comportamentos sensoriais incomuns: excessiva aderência a rotinas e padrões de comportamento ritualizados;\ninteresses restritos e fixos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Torna-se direito da pessoa com Transtorno do Espectro Autista obter a credencial que permite a utilização das vagas de estacionamento destinada a veículos que transportem pessoas com deficiência ou com dificuldade de locomoção, sem necessidade de comprovação de mobilização reduzida.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.481, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03480",
+   "short": "Lei 3480/2019",
+   "title": "Lei nº 3.480, de 5 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/104",
+   "first_law": "lei-2019-03480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/104/3480-19.pdf",
+     "sha256": "3aad6683250446d3c1e95cf89358a900a5dc3858fc5af414ede82723c37e52c3",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.480 DE 05 DE NOVEMBRO DE 2019.\nEmenta: Dispõe sobre a proibição de nomeação para cargos em comissão de pessoas condenadas pela Lei Maria da Penha - Lei 11.340, de 07 de agosto de 2006, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica terminantemente vedada a nomeação, para todos os cargos em comissão de livre nomeação e exoneração, de pessoas que tiverem sido condenadas nas condições previstas na Lei Federal nº 11.430, de 07 de agosto de 2006 - Lei Maria da Penhas, no âmbito da Administração Pública direta e indireta do Município do Cabo de Santo Agostinho, e no Poder Legislativo do Município.\nParágrafo único. A vedação também é estendida ao cidadão ou cidadã condenados por maus tratos, abandono, e violência contra a pessoa idosa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A vedação de nomeação constante no art. 1º é efetiva após a condenação em decisão transitada em julgado.\nParágrafo único. O cidadão ou a cidadã condenado com base na Lei Maria da Penha, Lei Federal nº 11.340, de 07 de agosto de 2006, ou condenados por maus tratos, abandono e violência contra a pessoa idosa, só poderão assumir algum cargo ou função comissionada, após o cumprimento integral da pena sentenciada, em conformidade com a legislação.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 05 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.480, de 5 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03479",
+   "short": "Lei 3479/2019",
+   "title": "Lei nº 3.479, de 4 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/105",
+   "first_law": "lei-2019-03479",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/105/3479-19.pdf",
+     "sha256": "f721d424bf663366409cf69fe1f254f7ce4c17f41128ffd47d92bfdc94ca1419",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.479 DE 04 DE NOVEMBRO DE 2019.\nEmenta: Determina a prioridade no atendimento e a gratuidade na emissão dos documentos que indica para as mulheres em situação de risco, de violência doméstica, de violência familiar e demais ocorrências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º É assegurada a gratuidade e a prioridade na emissão de documentos de identificação, cadastros oficiais de programas sociais, de programas habitacionais e programas correlatos no âmbito municipal, para as mulheres em situação de risco, de violência doméstica, de violência familiar e ocorrências que ponham em risco sua integridade física, moral, psicológica e social.\nParágrafo único. A prioridade de que dispõe o caput deste artigo é a garantia do atendimento para emissão de documentos de identificação, carteira do trabalho, certidões de âmbito municipal, certidão de propriedade imobiliária, certidões de nascimento, certificados escolares municipais, certidões de vacinação de dependentes, cadastros de programas sociais do Município, do Governo Estadual e do Governo Federal em que o Poder Executivo do Cabo de Santo Agostinho seja o emissor responsável independentemente de senhas ou marcações prévias.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A prioridade no atendimento se dará mediante a apresentação de um dos seguintes documentos:\ntermo de encaminhamento de unidade da rede de proteção e atendimento às mulheres em situação de violência doméstica e familiar;\ncópia do boletim de ocorrência emitido por órgão competente, preferencialmente, pela Delegacia Especializada de Atendimento à Mulher, que conste a vítima ter perdido em razão da violência; e termo de medida protetiva expedida pelo Juiz da Comarca.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º O atendimento deverá ser realizado com presteza e celeridade, de modo que venha minimizar os constrangimentos e a violência física e moral que a vítima sofrera.\nParágrafo único. É direito da mulher vítima de violência ter o seu atendimento de forma reservada, caso assim necessite.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Caberá a secretaria municipal pertinente elaborar o rol de atendimentos em que seja concedida a prioridade e a gratuidade em todos os aspectos necessários para sua efetiva aplicação.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.479, de 4 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03478",
+   "short": "Lei 3478/2019",
+   "title": "Lei nº 3.478, de 4 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/106",
+   "first_law": "lei-2019-03478",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/106/3478-19.pdf",
+     "sha256": "a7f1cbaf04d75c39c9e05a851b66077e93fc484fe112391ef4fe4bacd485d046",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.478 DE 04 DE NOVEMBRO DE 2019.\nEmenta: Regulamenta a destinação de mercadorias apreendidas no município do Cabo de Santo Agostinho, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Toda mercadoria apreendida no Município será recolhida pelo Setor de Controle Urbano do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Após a apreensão, a mercadoria passará por uma triagem e caso possua condições sanitárias para o consumo será destinada a doação.\nParágrafo único. Toda mercadoria apreendida será destinada as instituições como: ONGs, creches, abrigo de idosos e entidades que realizem trabalhos filantrópicos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A doação deverá ocorrer no prazo de até 30 dias, a contar da apreensão.\n§1º O prazo mencionado no caput desse artigo não se aplica aos gêneros alimentícios, que deverão ser doados de imediato, após a devida inspeção.\n§2º Aos definidos como perecíveis aplicar-se-á a regra do §1º deste artigo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.478, de 4 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03476",
+   "short": "Lei 3476/2019",
+   "title": "Lei nº 3.476, de 4 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/108",
+   "first_law": "lei-2019-03476",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/108/3476-19.pdf",
+     "sha256": "e8e754827a3fc4d52ce0134d564e4353f795844c9ed6c2ea78635700682e855e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.476 DE 04 DE NOVEMBRO DE 2019.\nEmenta: Institui a Semana Municipal de Incentivo à Doação de Órgãos, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica instituída a \"Semana Municipal de Incentivo a Doação de Órgãos\", a ser realizada na última semana do mês de setembro, dando ênfase especial ao dia 27 de setembro - Dia Nacional da Doação de Órgãos.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º A Semana Municipal de Incentivo a Doação de Órgãos tem por objetivo:\nestimular as atividades de promoção e apoio à doação de órgãos, tecidos e partes do corpo humano para fins de transplantes;\nsensibilizar e conscientizar a população sobre a importância da doação de órgãos;\npromover a orientação da sociedade através da realização de palestras educativas, simpósios, divulgação na mídia, boletins informativos e outras formas de publicidade no sentido de incentivar a doação de órgãos; e promover atividades recreativas junto às entidades, associações e hospitais, no sentido de divulgar os benefícios resultantes da doação de órgãos ou realização de transplante.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º A Semana Municipal de Incentivo à Doação de Órgãos será comemorada com destaque e extensivamente divulgada, ficando autorizado o Poder Público Municipal a estabelecer e organizar calendário de atividades a serem desenvolvidas durante a semana.\nParágrafo único. O Poder Executivo, por meio de sua Secretaria de Saúde, poderá providenciar material de divulgação da Semana Municipal de Incentivo à Doação de Órgãos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º A Semana Municipal de Incentivo à Doação de Órgãos, deverá ser incluída no calendário oficial do Município e realizada anualmente.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.476, de 4 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03475",
+   "short": "Lei 3475/2019",
+   "title": "Lei nº 3.475, de 4 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/109",
+   "first_law": "lei-2019-03475",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/109/3475-19.pdf",
+     "sha256": "6cbf5fcc6209eae59e9c26d457da3af5236110ac5f444ce6b1fc4b37ed700285",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.475 DE 04 DE NOVEMBRO DE 2019.\nEmenta: Institui a obrigatoriedade da realização de palestras sobre noções de primeiros socorros aos alunos da rede municipal, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica o Poder Executivo obrigado a realizar palestras de conscientização e orientação sobre noções básicas de \"primeiros socorros\" destinadas aos alunos da rede pública de ensino no âmbito do Município do Cabo de Santo Agostinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º As palestras deverão ocorrer pelo menos uma vez por ano, durante o período letivo, em todas as escolas municipais, e serão ministradas por profissionais devidamente qualificados.\nParágrafo Único. Para fins previstos no caput deste artigo, o Poder executivo poderá firmar convênios com os órgãos da Secretarias Estaduais, bem como Secretarias Municipais.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º Além das palestras, fica também o Poder Executivo Municipal autorizado a confeccionar e distribuir todo e qualquer tipo de material contendo as noções básicas de primeiros socorros destinados aos alunos, professores e demais funcionários de todos os setores que fazem parte da estrutura organizacional das escolas municipais.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.475, de 4 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03474",
+   "short": "Lei 3474/2019",
+   "title": "Lei nº 3.474, de 4 de novembro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/110",
+   "first_law": "lei-2019-03474",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/110/3474-19.pdf",
+     "sha256": "f1ec176e808dafc05f77c4bf59e2d943f371fdeab96e0310da5b14a70bafed49",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.474 DE 04 DE NOVEMBRO DE 2019.\nEmenta: Institui o Plano Municipal de Turismo da Cidade do Cabo de Santo Agostinho, para prever objetivos específicos do turismo pedagógico.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1°",
+       "kind": "article",
+       "text": "Art.1°. A presente Lei institui a Política Municipal de Turismo na Cidade do Cabo de Santo Agostinho, em observância aos princípios constitucionais da livre iniciativa, da descentralização, da regionalização e do desenvolvimento econômico-social justo e sustentável, com a finalidade de promover, incentivar e desenvolver o turismo do Município, garantindo a qualidade de vida da comunidade e o bem-estar do turista.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2°",
+       "kind": "article",
+       "text": "Art. 2°. O turismo pedagógico, referido no art. 1º desta Lei, inerente ao patrimônio ambiental, histórico, cultural, artístico e paisagístico do Município, tendo os seguintes objetivos específicos:\nRealização de visitas monitoradas de estudantes aos parques, praças, ruas e bairros quem contenham elementos desse patrimônio, bem como a monumentos, museus, teatros, bibliotecas, faculdades e unidade/instituto universitário;\nPleno acesso dos estudantes a esse patrimônio, com democratização do conhecimento, compreensão integrada, estimulo e fortalecimento da consciência crítica sobre as questões que os envolvem;\nPromoção, valorização e incentivo a participação individual e coletiva, permanente e responsável, na preservação desse patrimônio\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º. Esta Lei entrará em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 04 de novembro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.474, de 4 de novembro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03473",
+   "short": "Lei 3473/2019",
+   "title": "Lei nº 3.473, de 28 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/111",
+   "first_law": "lei-2019-03473",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/111/3473-19.pdf",
+     "sha256": "839ba673b77c7e4389b2bc3d692a2be9421dcc03f6fee9846954eff64f39a1ea",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.473 DE 28 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua José Amaro da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua José Amaro da Silva, a via atualmente conhecida como Rua Oito, localizada no bairro do Malaquias, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.473, de 28 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03472",
+   "short": "Lei 3472/2019",
+   "title": "Lei nº 3.472, de 28 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/112",
+   "first_law": "lei-2019-03472",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/112/3472-19.pdf",
+     "sha256": "16879ef80ab68d3a261683104348f2ec2407f2224e8fd8462bc399e7c4a3d066",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.472 DE 28 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua Arlindo Inácio Ferreira.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua Arlindo Inácio Ferreira, a via conhecida como Rua Sete, localizada no bairro de Malaquias, Cabo de Santo Agostinho, PE\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.472, de 28 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03470",
+   "short": "Lei 3470/2019",
+   "title": "Lei nº 3.470, de 28 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/114",
+   "first_law": "lei-2019-03470",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/114/3470-19.pdf",
+     "sha256": "c232b7ebf7eb7f36b5602c58604d87871157b29c37913abc3a866a72796b77aa",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.470 DE 28 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua Maria da Conceição da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denomina rua Maria da Conceição da Silva, a atual rua Cinco, localizada no bairro do Malaquias, CEP: 54.525-130, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.470, de 28 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03469",
+   "short": "Lei 3469/2019",
+   "title": "Lei nº 3.469, de 28 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/115",
+   "first_law": "lei-2019-03469",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/115/3469-19.pdf",
+     "sha256": "18cef8a6854d52d6864959dcc192c79a8b97381cdf1aeb3006dee3d641fe70ae",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.469 DE 28 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua José Joaquim da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua José Joaquim da Silva, a via atualmente conhecida como Rua Quatro, localizada no bairro do Malaquias, CEP:\n54.515-071, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.469, de 28 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03468",
+   "short": "Lei 3468/2019",
+   "title": "Lei nº 3.468, de 28 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/116",
+   "first_law": "lei-2019-03468",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/116/3468-19.pdf",
+     "sha256": "7bf7a2c1176fb6bd30c3debfa813d84321ce495b73a11019636ef3a042983123",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.468 DE 28 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua Silvia Maria da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua Silvia Maria da Silva, a via atualmente conhecida como Rua Seis, localizada no bairro do Malaquias, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.468, de 28 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03467",
+   "short": "Lei 3467/2019",
+   "title": "Lei nº 3.467, de 28 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/117",
+   "first_law": "lei-2019-03467",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/117/3467-19.pdf",
+     "sha256": "27ed5c51424caefee703bdd3826fae866a98b913085dad5701bb49eafb812649",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.467 DE 28 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da rua Joseane Márcia da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada Rua Joseane Márcia da Silva, a via atualmente conhecida como Rua Doze, localizada no bairro do Malaquias, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 28 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.467, de 28 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03466",
+   "short": "Lei 3466/2019",
+   "title": "Lei nº 3.466, de 25 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/118",
+   "first_law": "lei-2019-03466",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/118/3466-19.pdf",
+     "sha256": "ae894abfa9b9faf2a59536cfc7c00274e5a68bffe7447be74d3b547a8385adf6",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.466 DE 25 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da Rua Amaro Alves da Silva.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada rua Amaro Alves da Silva, a via atualmente conhecida como rua Treze, localizada no bairro do Malaquias, - Cabo de Santo Agostinho/PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 25 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.466, de 25 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03465",
+   "short": "Lei 3465/2019",
+   "title": "Lei nº 3.465, de 25 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/119",
+   "first_law": "lei-2019-03465",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/119/3465-19.pdf",
+     "sha256": "801b79fee50b11162033725213459b47a141e6777a0fb2ebd5845e1e62383dec",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.465 DE 25 DE OUTUBRO DE 2019.\nEmenta: Dispõe sobre denominação da Rua Maria Augusta de Araújo Barbosa.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Fica denominada rua Maria Augusta de Araújo Barbosa, a via atualmente conhecida como rua Dezesseis, localizada no bairro do Malaquias, - Cabo de Santo Agostinho/PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 25 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.465, de 25 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03464",
+   "short": "Lei 3464/2019",
+   "title": "Lei nº 3.464, de 21 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/120",
+   "first_law": "lei-2019-03464",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-11-13",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/120/3464-19.pdf",
+     "sha256": "dd8f42008a95e985e201d6ce9537a18aac6daa03f2efefa31e571178be47801b",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.464 DE 21 DE OUTUBRO DE 2019.\nEmenta: Dá o nome à rua conhecida como rua da Ladeira, na Granja São Judas Tadeu, próximo a Escola Municipal Amaro Pê Cavalcante, Engenho Castelo, S/Nº, Zona Rural - Cabo de Santo Agostinho, passando a se denominar rua Manoel Teodósio de Carvalho.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art.1º",
+       "kind": "article",
+       "text": "Art.1º Denomina de rua Manoel Teodósio de Carvalho a rua conhecida como rua da Ladeira, na Granja São Judas Tadeu, próximo a Escola Municipal Amaro Pê Cavalcante, Engenho Castelo, S/Nº, Zona Rural, Cabo de Santo Agostinho, PE.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º Esta Lei entra em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 21 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.464, de 21 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2019-03463",
+   "short": "Lei 3463/2019",
+   "title": "Lei nº 3.463, de 8 de outubro de 2019",
+   "url": "https://sapl.cabodesantoagostinho.pe.leg.br/norma/121",
+   "first_law": "lei-2019-03463",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2019-10-14",
+     "source_url": "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2019/121/3463-19.pdf",
+     "sha256": "350215015f68fc30896f991a76e6df8c7ac5b87e4cbea06b7384ec2827df9a6c",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 3.463 DE 08 DE OUTUBRO DE 2019.\nEmenta: Cria e regulamenta a Comissão Permanente de Processo Administrativo e de Sindicância, e dá outras providências.\nO Prefeito do Município do Cabo de Santo Agostinho:\nFaço saber que a Câmara Municipal aprova e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º. A presente Lei institui a Comissão Permanente de Sindicância e Processo Administrativo Disciplinar da Câmara de Vereadores do Cabo de Santo Agostinho.\nParágrafo único. A Comissão seguirá os princípios constitucionais da legalidade, impessoalidade, moralidade, publicidade e eficiência e demais princípios gerais do direito, assegurando ao indiciado o direito ao contraditório e à ampla defesa.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º. A Comissão será constituída por 03 (três) membros titulares e 03 (três) suplentes, designados por Portaria do Presidente da Câmara de Vereadores do Cabo de Santo Agostinho, dentre servidores efetivos e estáveis do quadro funcional deste Poder Legislativo Municipal.\nParágrafo único. A Comissão Permanente de Sindicância e Processo Administrativo Disciplinar terá a validade de um ano, após a publicação de sua Portaria, e poderá haver a recondução dos seus membros.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º.\nO(a) presidente da Comissão deverá possuir, preferencialmente, ensino superior completo em Direito, e terá como atribuições:\nI - Receber a denúncia, bem como tomar as providências necessárias para apuração das irregularidades;\nII - Comunicar ao Departamento de Pessoal deste Poder Legislativo acerca da abertura da sindicância ou do processo administrativo disciplinar para o devido registro no assento funcional;\nIII - Observar e atestar a validade das portarias, citações e todos os documentos dos autos, respeitando os dispositivos e os prazos legais;\nIV - Coordenar os trabalhos e reuniões da comissão, promover a tomada de compromisso das testemunhas, dirigir as perguntas no interrogatório do indiciado, e a oitiva de testemunhas, proceder diligências em geral, além de adotar outras medidas imprescindíveis ao funcionamento da Comissão e instrução do respectivo procedimento;\nV - Emitir e assinar notificações, intimações, citações, editais, cartas pre e demais atos dirigidos ao indiciado ou acusado, testemunhas e terceiros interessados, e ainda coordenar a elaboração e assinar junto com os demais membros da comissão o relatório final e lavrar o termo de encerramento dos trabalhos; e\nVI - Encaminhar o processo ou a sindicância para a autoridade julgadora competente;\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º. O(a) Secretário(a) deverá possuir preferencialmente escolaridade superior completo ou em andamento, e terá como atribuições:\nI - Atender as diligências solicitadas pelo Presidente, preparar o local de trabalho e todo o material necessário para as atividades, reuniões e oitivas do acusado ou indiciado e das testemunhas;\nII - Organizar e montar os autos do processo administrativo ou da sindicância, numerando e rubricando todas as folhas;\nIII - Enviar, receber e juntar aos autos ofícios, notificações, intimações e cartas precatórias;\nIV - Redigir as atas das reuniões, transcrever depoimentos do indicado ou acusado e da(s) testemunha(s);\nV - Acompanhar o presidente nas diligências, assistindo-o em todos os atos do procedimento, auxiliando-o nas audiências, podendo, inclusive, formular perguntas;\nVI - Ter sob sua guarda os autos do processo administrativo ou da sindicância os quais ficarão à disposição do indiciado e/ou seu procurador para consulta e fornecimento de cópia;\nVII - Participar da elaboração do relatório final assinando e rubricando todas as folhas juntamente com os demais membros da comissão;\nVIII - Após a decisão final da autoridade julgadora, providenciar a Portaria de aplicação de penalidades, arquivamento ou outras providências, expedindo notificações às partes, bem como encaminhando cópia da Portaria para o Departamento de Pessoal para os devidos registros funcionais; e\nIX - Propor medidas para melhoria dos trabalhos da comissão;\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º. O(a) Vogal, terceiro membro titular da Comissão, exercerá a função de auxiliar, devendo possuir preferencialmente escolaridade superior completo ou em andamento, e terá como atribuições:\nI - Auxiliar o(a) Secretário(a) na preparação do local de trabalho e todo o material necessário para as atividades, reuniões e oitivas do acusado ou indiciado e das testemunhas;\nII - Assistir e assessorar o presidente e o Secretário no que for solicitado, acompanhando as reuniões, diligências, depoimentos e demais atos do processo administrativo ou da sindicância;\nIII - manter a ordem no local da audiência, evitando comunicação entre o acusado ou indiciado e as testemunhas, podendo, inclusive, formular perguntas;\nIV - Participar da elaboração do relatório final assinando e rubricando todas as folhas juntamente com os demais membros da comissão;\nV - Propor medidas para melhoria dos trabalhos da comissão; e\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º. Os membros titulares da Comissão Permanente de Sindicância e Processo Administrativo Disciplinar farão jus à gratificação, conforme definido abaixo:\nI - O(a) Presidente receberá o valor de R$ 1.548,00 (mil quinhentos e quarenta e oito reais);\nII - O(a) Secretário(a) perceberá o valor de R$ 1.348,00 (mil trezentos e quarenta e oito reais);\nIII - O(a) Vogal receberá a quantia de R$ 1.148,00 (mil cento e quarenta e oito reais);\nParágrafo único. Os membros suplentes da Comissão de Sindicância e Processo Administrativo Disciplinar e Especial somente terão direito à percepção da gratificação de que trata esta Lei, quando substituírem os titulares, em seus impedimentos legais e na proporção diária de sua efetiva participação.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º. O valor da gratificação dos membros da Comissão Permanente de Sindicância e Processo Administrativo Disciplinar será reajustado anualmente pelo Índice de Preços ao Consumidor Amplo - IPCA, ou outro índice que o substitua, sempre no mês de janeiro.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º. A gratificação prevista nesta Lei não constituirá base de cálculo para contribuições ao Regime Próprio de Previdência Social do Município do Cabo de Santo Agostinho, em razão da sua natureza transitória.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º. As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 Esta Lei entrará em vigor na data de sua publicação.\nPalácio Conde da Boa Vista, em 08 de outubro de 2019.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 3.463, de 8 de outubro de 2019; dated by its publication date in SAPL."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
